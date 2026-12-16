@@ -367,7 +367,10 @@ and 7 are the change gates below.
 Pilot Airplane ACS PDF (plan §39.2): discovery from the FAA ACS page's
 document table (exactly one row titled `Private Pilot for Airplane
 Category`, its document number, an FAA-origin PDF link, a publication
-date and an `Effective …` status date), strict PDF validation before
+date and an `Effective …` status date — or, in the layout served since
+2026-12-11, an `FAA Number` cell, a title ending `… Airman Certification
+Standards` and numeric `M/YYYY` and `M/D/YYYY` dates; a month-only
+effective date fails discovery), strict PDF validation before
 acceptance (`%PDF-` header, readable and unencrypted, ≥ 60 pages, a text
 layer whose cover page names the listed document number — the PDF link is
 edition-agnostic, so this is the cross-check that the file matches the

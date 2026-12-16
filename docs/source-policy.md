@@ -26,7 +26,11 @@ Full specification: plan §5 (sources), §6 (acquisition), §26 (etiquette).
   `https://www.faa.gov/training_testing/testing/acs` — whose document
   table lists each standard with its number (`Private Pilot for Airplane
   Category (FAA-S-ACS-6C)`), publication date and `Effective …` status;
-  the document number is the version. The FAA publishes the ACS **only as
+  the document number is the version. Since 2026-12-11 the table puts the
+  number in its own `FAA Number` column, titles end `… Airman
+  Certification Standards` and dates are numeric (`11/2023`,
+  `5/31/2024`); both layouts are read strictly and normalized to the same
+  label and ISO effective date, so the redesign alone is not a relisting. The FAA publishes the ACS **only as
   a PDF**, so this source is the plan's one bounded deviation from
   HTML-first ingestion (plan §39.2): the PDF must carry a text layer (no
   OCR, ever), its cover page must name the listed document number (the
