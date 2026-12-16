@@ -11,12 +11,26 @@ extractor of record is a pinned ``pypdf`` used only to validate the
 download here (page count, cover page, element-code floor) and, in
 ``parsers.acs``, to read it.
 
-Discovery: the row whose title is exactly the publication's
-(``Private Pilot for Airplane Category (FAA-S-ACS-6C)``) gives the document
-number — the **version** — the PDF URL and the status's effective date. The
-PDF link is edition-agnostic (``private_airplane_acs_6.pdf``), so the cover
-page is cross-checked against the listed document number before anything
-is accepted (the AIM's index-summary cross-check, §14.2).
+Discovery: the row whose title is exactly the publication's gives the
+document number — the **version** — the PDF URL and the effective date.
+The FAA has served the table in two layouts, and both are read strictly:
+
+- until 2026-12-11: ``Title | Publication Date | Change Date | Status`` —
+  the linked title carries the number
+  (``Private Pilot for Airplane Category (FAA-S-ACS-6C)``), the publication
+  date reads ``April 2024`` and the status ``Effective May 31, 2024``;
+- since 2026-12-11: ``FAA Number | Title | Publication Date | Effective
+  Date`` — the number has its own plain-text column, the linked title ends
+  ``… Airman Certification Standards``, and the dates are numeric
+  (``11/2023``, ``5/31/2024``).
+
+Either way the discovery is normalized to the same label
+(``{title} ({number})``), an ISO effective date and a ``Month YYYY``
+publication date, so a layout change alone never reads as a relisting of
+the accepted document. The PDF link is edition-agnostic
+(``private_airplane_acs_6.pdf``), so the cover page is cross-checked
+against the listed document number before anything is accepted (the AIM's
+index-summary cross-check, §14.2).
 
 Accepted snapshots live in the gitignored raw cache under
 ``data/raw/acs/{document-number}/`` as the PDF plus ``metadata.json``; the
@@ -95,6 +109,10 @@ _EFFECTIVE_RE = re.compile(
     r"^(?:Effective\s+)?(?P<month>[A-Za-z]+)\s+(?P<day>\d{1,2}),\s*(?P<year>\d{4})$"
 )
 _PUBLICATION_DATE_RE = re.compile(r"^[A-Z][a-z]+ \d{4}$")
+# The 2026-12 table layout: numeric dates and a title without the number.
+_NUMERIC_MONTH_RE = re.compile(r"^(?P<month>\d{1,2})/(?P<year>\d{4})$")
+_NUMERIC_DATE_RE = re.compile(r"^(?P<month>\d{1,2})/(?P<day>\d{1,2})/(?P<year>\d{4})$")
+_TITLE_SUFFIX = " Airman Certification Standards"
 _ELEMENT_CODE_RE = re.compile(r"\b[A-Z]{2,3}\.[IVX]+\.[A-Z]\.[KRS]\d+[a-z]?\b")
 _WS_RE = re.compile(r"\s+")
 _MONTHS = {
@@ -163,15 +181,90 @@ def _effective_date(status: str) -> str | None:
         return None
 
 
+def _numeric_publication_date(text: str) -> str | None:
+    """``11/2023`` → ``November 2023`` (the legacy layout's wording)."""
+    match = _NUMERIC_MONTH_RE.match(_flat(text))
+    if match is None:
+        return None
+    month = int(match.group("month"))
+    if not 1 <= month <= 12:
+        return None
+    names = {i: name for name, i in _MONTHS.items()}
+    return f"{names[month].capitalize()} {match.group('year')}"
+
+
+def _numeric_effective_date(text: str) -> str | None:
+    """``5/31/2024`` → ``2024-05-31``; a month-only date is not an effective date."""
+    match = _NUMERIC_DATE_RE.match(_flat(text))
+    if match is None:
+        return None
+    try:
+        return date(
+            int(match.group("year")), int(match.group("month")), int(match.group("day"))
+        ).isoformat()
+    except ValueError:
+        return None
+
+
+@dataclass(frozen=True)
+class _Listing:
+    """One table row in layout-neutral form, before validation."""
+
+    number: str
+    href: str
+    publication_date: str | None  # normalized; None when unparseable
+    publication_raw: str
+    effective_date: str | None  # ISO; None when unparseable
+    effective_raw: str
+
+
+def _row_listing(cells: list, title: str) -> _Listing | None:
+    """The row's listing when it is ``title``'s, in either table layout."""
+    # Legacy layout: the linked title carries the document number.
+    anchor = next((c for c in cells[0].elements() if c.tag == "a"), None)
+    if anchor is not None and anchor.get("href"):
+        match = _TITLE_RE.match(_flat(anchor.text()))
+        if match is None or match.group("title") != title:
+            return None
+        publication = _flat(cells[1].text())
+        return _Listing(
+            number=match.group("number"),
+            href=anchor.get("href") or "",
+            publication_date=(
+                publication if _PUBLICATION_DATE_RE.match(publication) is not None else None
+            ),
+            publication_raw=publication,
+            effective_date=_effective_date(cells[3].text()),
+            effective_raw=_flat(cells[3].text()),
+        )
+    # 2026-12 layout: FAA Number | linked Title | Publication Date | Effective Date.
+    anchor = next((c for c in cells[1].elements() if c.tag == "a"), None)
+    if anchor is None or not anchor.get("href"):
+        return None
+    listed = _flat(anchor.text())
+    if not listed.endswith(_TITLE_SUFFIX) or listed[: -len(_TITLE_SUFFIX)] != title:
+        return None
+    publication = _flat(cells[2].text())
+    return _Listing(
+        number=_flat(cells[0].text()),
+        href=anchor.get("href") or "",
+        publication_date=_numeric_publication_date(publication),
+        publication_raw=publication,
+        effective_date=_numeric_effective_date(cells[3].text()),
+        effective_raw=_flat(cells[3].text()),
+    )
+
+
 def parse_acs_page(
     html: str, base_url: str = ACS_PAGE_URL, title: str = PUBLICATION_TITLE
 ) -> AcsDiscovery:
     """The listing for ``title`` on the FAA ACS page, strictly.
 
-    Exactly one table row must carry the title with a parseable document
-    number, a PDF link on the FAA origin, a publication date and an
-    effective date, or discovery fails closed (a redesigned page must never
-    accept the wrong document).
+    Exactly one table row (in either known layout; see the module
+    docstring) must carry the title with a parseable document number, a PDF
+    link on the FAA origin, a publication date and an effective date, or
+    discovery fails closed (a redesigned page must never accept the wrong
+    document).
     """
     try:
         root = parse_html(html)
@@ -182,39 +275,34 @@ def parse_acs_page(
         cells = [c for c in row.elements() if c.tag == "td"]
         if len(cells) < 4:
             continue
-        anchor = next((c for c in cells[0].elements() if c.tag == "a"), None)
-        if anchor is None or not anchor.get("href"):
+        listing = _row_listing(cells, title)
+        if listing is None:
             continue
-        match = _TITLE_RE.match(_flat(anchor.text()))
-        if match is None or match.group("title") != title:
-            continue
-        number = match.group("number")
+        number = listing.number
         if DOCUMENT_NUMBER_RE.match(number) is None:
             raise FetchError(f"FAA ACS page lists {title!r} with document number {number!r}")
-        pdf_url = urljoin(base_url, anchor.get("href") or "")
+        pdf_url = urljoin(base_url, listing.href)
         if faa_publications.origin_defect(pdf_url) is not None:
             raise FetchError(
                 f"{title} listing resolves outside the approved FAA origin: {pdf_url!r}"
             )
         if not pdf_url.lower().endswith(".pdf"):
             raise FetchError(f"{title} listing does not link a PDF: {pdf_url!r}")
-        publication_date = _flat(cells[1].text())
-        if _PUBLICATION_DATE_RE.match(publication_date) is None:
+        if listing.publication_date is None:
             raise FetchError(
-                f"{title} listing has an unparseable publication date {publication_date!r}"
+                f"{title} listing has an unparseable publication date {listing.publication_raw!r}"
             )
-        effective = _effective_date(cells[3].text())
-        if effective is None:
+        if listing.effective_date is None:
             raise FetchError(
                 f"{title} listing has no parseable effective date in its status "
-                f"{_flat(cells[3].text())!r}"
+                f"{listing.effective_raw!r}"
             )
         found.append(
             AcsDiscovery(
                 title=title,
                 document_number=number,
-                publication_date=publication_date,
-                effective_date=effective,
+                publication_date=listing.publication_date,
+                effective_date=listing.effective_date,
                 pdf_url=pdf_url,
             )
         )

@@ -1,7 +1,9 @@
 """Phase 10a tests: ACS discovery and acquisition.
 
 Fixtures under ``tests/fixtures/acs/``: ``acs.html`` is the FAA ACS page's
-"ACS List" table verbatim (page chrome outside the table removed), and
+"ACS List" table verbatim (page chrome outside the table removed),
+``acs-2026-12.html`` the same table in the layout the FAA introduced on
+2026-12-11 (separate FAA Number column, numeric dates), and
 ``private_airplane_acs_6.pdf`` is a page subset of the accepted
 FAA-S-ACS-6C PDF (cover and front matter, Areas of Operation I, XI and
 XII, the three appendices) assembled with pypdf — page content streams are
@@ -30,6 +32,7 @@ from tests.test_aim_source import no_sleep
 
 FIXTURES = Path(__file__).parent / "fixtures" / "acs"
 ACS_HTML = (FIXTURES / "acs.html").read_text(encoding="utf-8")
+ACS_HTML_2026_12 = (FIXTURES / "acs-2026-12.html").read_text(encoding="utf-8")
 ACS_PDF = (FIXTURES / "private_airplane_acs_6.pdf").read_bytes()
 PDF_URL = "https://www.faa.gov/training_testing/testing/acs/private_airplane_acs_6.pdf"
 VERSION = "FAA-S-ACS-6C"
@@ -156,6 +159,82 @@ def test_parse_acs_page_requires_an_effective_date():
     )
     with pytest.raises(FetchError, match="no parseable effective date"):
         acs.parse_acs_page(broken)
+
+
+# The FAA redesigned the table on 2026-12-11 (FAA Number | Title | Publication
+# Date | Effective Date); discovery found 0 listings and every daily upstream
+# sync failed until the parser learned the layout.
+NEW_ROW_RE = re.compile(
+    r"<tr>\s*<td>FAA-S-ACS-6C</td>\s*<td><a[^>]*private_airplane_acs_6\.pdf.*?</tr>", re.S
+)
+
+
+def test_parse_acs_page_reads_the_2026_12_layout():
+    discovery = acs.parse_acs_page(ACS_HTML_2026_12)
+    assert discovery.version == VERSION
+    # Normalized to the legacy label so the accepted pins still match.
+    assert discovery.label == LABEL
+    assert discovery.title == "Private Pilot for Airplane Category"
+    assert discovery.publication_date == "November 2023"
+    assert discovery.effective_date == "2024-05-31"
+    assert discovery.pdf_url == PDF_URL
+
+
+def test_2026_12_layout_matches_the_pins_of_a_legacy_acceptance():
+    legacy = acs.parse_acs_page(ACS_HTML)
+    state = SourceState(
+        accepted_version=legacy.version,
+        edition_label=legacy.label,
+        source_url=legacy.pdf_url,
+        effective_date=legacy.effective_date,
+    )
+    assert acs.listing_matches_pins(state, acs.parse_acs_page(ACS_HTML_2026_12))
+
+
+def test_2026_12_layout_requires_exactly_one_listing():
+    row = NEW_ROW_RE.search(ACS_HTML_2026_12)
+    assert row is not None
+    with pytest.raises(FetchError, match="found 2"):
+        acs.parse_acs_page(ACS_HTML_2026_12.replace(row.group(0), row.group(0) * 2))
+    with pytest.raises(FetchError, match="found 0"):
+        acs.parse_acs_page(ACS_HTML_2026_12.replace(row.group(0), ""))
+
+
+def test_2026_12_layout_fails_closed_on_bad_cells():
+    row = NEW_ROW_RE.search(ACS_HTML_2026_12)
+    assert row is not None
+    cases = [
+        ("<td>FAA-S-ACS-6C</td>", "<td>ACS-6C</td>", "with document number 'ACS-6C'"),
+        ("<td>11/2023</td>", "<td>13/2023</td>", "unparseable publication date"),
+        ("<td>5/31/2024</td>", "<td>5/2024</td>", "no parseable effective date"),
+        ("<td>5/31/2024</td>", "<td>2/30/2024</td>", "no parseable effective date"),
+    ]
+    for old, new, message in cases:
+        broken = ACS_HTML_2026_12.replace(row.group(0), row.group(0).replace(old, new))
+        with pytest.raises(FetchError, match=message):
+            acs.parse_acs_page(broken)
+    # A title that only starts like the publication's is another standard.
+    renamed = ACS_HTML_2026_12.replace(
+        "Private Pilot for Airplane Category Airman Certification Standards",
+        "Private Pilot for Airplane Category Airman Certification Standards (Draft)",
+    )
+    with pytest.raises(FetchError, match="found 0"):
+        acs.parse_acs_page(renamed)
+
+
+def test_refetch_after_the_2026_12_redesign_is_a_verified_no_op(config, upstream):
+    first = fetch(config, upstream)
+    upstream.page = ACS_HTML_2026_12
+    second = fetch(config, upstream)
+    assert not second.downloaded
+    assert second.raw_hash == first.raw_hash
+    assert upstream.requests[AcsUpstream.PDF_PATH] == 1
+    state = SourceManifest.load(config.manifest_path).sources[acs.SOURCE_NAME]
+    assert (state.edition_label, state.source_url, state.effective_date) == (
+        LABEL,
+        PDF_URL,
+        "2024-05-31",
+    )
 
 
 def test_document_number_ordering():
