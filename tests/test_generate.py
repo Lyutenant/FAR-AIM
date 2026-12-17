@@ -997,3 +997,29 @@ def test_verify_plan_rejects_a_block_link_without_its_anchor():
     plan[path] = plan[path].replace(b"[[91.1#^def-night|", b"[[91.1#^def-nope|")
     with pytest.raises(BuildError, match=r"broken generated block link \[\[91.1#\^def-nope\]\]"):
         _verify_plan(plan, build_registry(docs), docs, None)
+
+
+def test_appendix_pending_amendment_link_rendered_in_source_notes():
+    # Part 1206's Appendix A to Subpart E carried an XREF in the 2026-12-11
+    # issue; the pointer is rendered, never dropped.
+    from far_aim.generate.notes import build_appendix_note
+
+    apx = {
+        "id": "cfr-14-part-1-appendix-A",
+        "document_type": "cfr_appendix",
+        "heading": "Appendix A to Part 1—Test",
+        "alternate_headings": [],
+        "part": "1",
+        "subpart": None,
+        "title_number": 14,
+        "reserved": False,
+        "content": [{"type": "text", "style": "paragraph", "text": "Appendix text."}],
+        "citations": [],
+        "section_authority": None,
+        "editorial_notes": [],
+        "amendment_notes": ["Link to an amendment published at 91 FR 70001, Dec. 11, 2026."],
+        "canonical_hash": "sha256:0",
+        "source": dict(SOURCE),
+    }
+    body = build_appendix_note(apx, [], set()).body
+    assert "## Source Notes\n\n**Amendment notes:**\n\nLink to an amendment published at" in body

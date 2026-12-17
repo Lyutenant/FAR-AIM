@@ -47,7 +47,9 @@ typed blocks. Sections numbered locally within their part (part 241's
 (`cfr_appendix`, `cfr-14-part-91-appendix-A` / `…-sfar-50-2` /
 `…-appendixes-B-C`) holds a flat block list — appendix material does not
 follow the section paragraph-label grammar, so labels stay inline in the
-text (and the vault therefore renders appendices as flat paragraphs while
+text; a pending-amendment `XREF` attached directly to an appendix (part
+1206's Appendix A to Subpart E, issue 2026-12-11) is kept apart from that
+text as an `amendment_notes` list, present only in that case (and the vault therefore renders appendices as flat paragraphs while
 sections render as nested list items, docs/vault.md).
 
 Block types: `paragraph` (label + optional italic run-in `subject` + text +

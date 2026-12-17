@@ -344,7 +344,10 @@ def build_appendix_note(
     ]
     source_notes = _source_notes_chunks(
         apx["section_authority"],
-        [("Citations", apx["citations"])],
+        [
+            ("Citations", apx["citations"]),
+            ("Amendment notes", apx.get("amendment_notes") or []),
+        ],
         apx["editorial_notes"],
     )
     if source_notes:
