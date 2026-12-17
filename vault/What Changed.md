@@ -11,6 +11,56 @@ Every edition transition this vault has accepted, newest first per source, as th
 
 ## FAR — Title 14 CFR
 
+### 2026-11-23 → 2026-12-11
+
+Edition [2026-12-11](https://www.ecfr.gov/on/2026-12-11/title-14): 6,544 published notes → 6,547 planned; content-changed 35, provenance-only 6,509, added 3, removed 0, moved 0.
+
+The eCFR amendment index (2026-11-23 → 2026-12-11) names 43 amended and 0 removed document(s); announced but unchanged: 14 CFR § 1206.507, 14 CFR § 1251.302, 14 CFR Part 1215, Appendix B, 14 CFR Part 1215, Appendix C, 14 CFR Part 1221, Appendix A.
+
+**Content changed (35)**
+
+- [[1206.100|14 CFR § 1206.100]] — announced · [compare on eCFR](https://www.ecfr.gov/compare/2026-12-11/to/2026-11-23/title-14/section-1206.100)
+- [[1206.101|14 CFR § 1206.101]] — announced · [compare on eCFR](https://www.ecfr.gov/compare/2026-12-11/to/2026-11-23/title-14/section-1206.101)
+- [[1206.200|14 CFR § 1206.200]] — announced · [compare on eCFR](https://www.ecfr.gov/compare/2026-12-11/to/2026-11-23/title-14/section-1206.200)
+- [[1206.201|14 CFR § 1206.201]] — announced · [compare on eCFR](https://www.ecfr.gov/compare/2026-12-11/to/2026-11-23/title-14/section-1206.201)
+- [[1206.202|14 CFR § 1206.202]] — announced · [compare on eCFR](https://www.ecfr.gov/compare/2026-12-11/to/2026-11-23/title-14/section-1206.202)
+- [[1206.203|14 CFR § 1206.203]] — announced · [compare on eCFR](https://www.ecfr.gov/compare/2026-12-11/to/2026-11-23/title-14/section-1206.203)
+- [[1206.300|14 CFR § 1206.300]] — announced · [compare on eCFR](https://www.ecfr.gov/compare/2026-12-11/to/2026-11-23/title-14/section-1206.300)
+- [[1206.301|14 CFR § 1206.301]] — announced · [compare on eCFR](https://www.ecfr.gov/compare/2026-12-11/to/2026-11-23/title-14/section-1206.301)
+- [[1206.302|14 CFR § 1206.302]] — announced · [compare on eCFR](https://www.ecfr.gov/compare/2026-12-11/to/2026-11-23/title-14/section-1206.302)
+- [[1206.303|14 CFR § 1206.303]] — announced · [compare on eCFR](https://www.ecfr.gov/compare/2026-12-11/to/2026-11-23/title-14/section-1206.303)
+- [[1206.304|14 CFR § 1206.304]] — announced · [compare on eCFR](https://www.ecfr.gov/compare/2026-12-11/to/2026-11-23/title-14/section-1206.304)
+- [[1206.305|14 CFR § 1206.305]] — announced · [compare on eCFR](https://www.ecfr.gov/compare/2026-12-11/to/2026-11-23/title-14/section-1206.305)
+- [[1206.306|14 CFR § 1206.306]] — announced · [compare on eCFR](https://www.ecfr.gov/compare/2026-12-11/to/2026-11-23/title-14/section-1206.306)
+- [[1206.307|14 CFR § 1206.307]] — announced · [compare on eCFR](https://www.ecfr.gov/compare/2026-12-11/to/2026-11-23/title-14/section-1206.307)
+- [[1206.308|14 CFR § 1206.308]] — announced · [compare on eCFR](https://www.ecfr.gov/compare/2026-12-11/to/2026-11-23/title-14/section-1206.308)
+- [[1206.400|14 CFR § 1206.400]] — announced · [compare on eCFR](https://www.ecfr.gov/compare/2026-12-11/to/2026-11-23/title-14/section-1206.400)
+- [[1206.401|14 CFR § 1206.401]] — announced · [compare on eCFR](https://www.ecfr.gov/compare/2026-12-11/to/2026-11-23/title-14/section-1206.401)
+- [[1206.402|14 CFR § 1206.402]] — announced · [compare on eCFR](https://www.ecfr.gov/compare/2026-12-11/to/2026-11-23/title-14/section-1206.402)
+- [[1206.403|14 CFR § 1206.403]] — announced · [compare on eCFR](https://www.ecfr.gov/compare/2026-12-11/to/2026-11-23/title-14/section-1206.403)
+- [[1206.500|14 CFR § 1206.500]] — announced · [compare on eCFR](https://www.ecfr.gov/compare/2026-12-11/to/2026-11-23/title-14/section-1206.500)
+- [[1206.501|14 CFR § 1206.501]] — announced · [compare on eCFR](https://www.ecfr.gov/compare/2026-12-11/to/2026-11-23/title-14/section-1206.501)
+- [[1206.600|14 CFR § 1206.600]] — announced · [compare on eCFR](https://www.ecfr.gov/compare/2026-12-11/to/2026-11-23/title-14/section-1206.600)
+- [[1206.601|14 CFR § 1206.601]] — announced · [compare on eCFR](https://www.ecfr.gov/compare/2026-12-11/to/2026-11-23/title-14/section-1206.601)
+- [[1206.602|14 CFR § 1206.602]] — announced · [compare on eCFR](https://www.ecfr.gov/compare/2026-12-11/to/2026-11-23/title-14/section-1206.602)
+- [[1206.603|14 CFR § 1206.603]] — announced · [compare on eCFR](https://www.ecfr.gov/compare/2026-12-11/to/2026-11-23/title-14/section-1206.603)
+- [[1206.700|14 CFR § 1206.700]] — announced · [compare on eCFR](https://www.ecfr.gov/compare/2026-12-11/to/2026-11-23/title-14/section-1206.700)
+- [[1206.701|14 CFR § 1206.701]] — announced · [compare on eCFR](https://www.ecfr.gov/compare/2026-12-11/to/2026-11-23/title-14/section-1206.701)
+- [[1206.702|14 CFR § 1206.702]] — announced · [compare on eCFR](https://www.ecfr.gov/compare/2026-12-11/to/2026-11-23/title-14/section-1206.702)
+- [[1206.800|14 CFR § 1206.800]] — announced · [compare on eCFR](https://www.ecfr.gov/compare/2026-12-11/to/2026-11-23/title-14/section-1206.800)
+- [[1206.801|14 CFR § 1206.801]] — announced · [compare on eCFR](https://www.ecfr.gov/compare/2026-12-11/to/2026-11-23/title-14/section-1206.801)
+- [[1206.802|14 CFR § 1206.802]] — announced · [compare on eCFR](https://www.ecfr.gov/compare/2026-12-11/to/2026-11-23/title-14/section-1206.802)
+- [[1206.803|14 CFR § 1206.803]] — announced · [compare on eCFR](https://www.ecfr.gov/compare/2026-12-11/to/2026-11-23/title-14/section-1206.803)
+- [[1206.804|14 CFR § 1206.804]] — announced · [compare on eCFR](https://www.ecfr.gov/compare/2026-12-11/to/2026-11-23/title-14/section-1206.804)
+- [[1206.805|14 CFR § 1206.805]] — announced · [compare on eCFR](https://www.ecfr.gov/compare/2026-12-11/to/2026-11-23/title-14/section-1206.805)
+- [[1206.900|14 CFR § 1206.900]] — announced · [compare on eCFR](https://www.ecfr.gov/compare/2026-12-11/to/2026-11-23/title-14/section-1206.900)
+
+**Added (3)**
+
+- [[1206.102|14 CFR § 1206.102]]
+- [[Appendix-A-to-Subpart-E-of-Part-1206|14 CFR Part 1206, Appendix-A-to-Subpart-E-of-Part-1206]]
+- [[Appendix-B-to-Subpart-E-of-Part-1206|14 CFR Part 1206, Appendix-B-to-Subpart-E-of-Part-1206]]
+
 ### 2026-11-10 → 2026-11-23
 
 Edition [2026-11-23](https://www.ecfr.gov/on/2026-11-23/title-14): 6,544 published notes → 6,544 planned; content-changed 24, provenance-only 6,520, added 0, removed 0, moved 0.

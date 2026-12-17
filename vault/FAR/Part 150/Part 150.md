@@ -5,7 +5,7 @@ citation: "14 CFR Part 150"
 title_number: 14
 part: 150
 source: "ecfr"
-source_version: "2026-11-23"
+source_version: "2026-12-11"
 canonical_hash: "sha256:dd488283892711364d90f1639102dc05f36d1fe76da1c0d53027619430c5c33b"
 generated: true
 title: "AIRPORT NOISE COMPATIBILITY PLANNING"
@@ -16,7 +16,7 @@ tags:
 # Part 150 — AIRPORT NOISE COMPATIBILITY PLANNING
 
 > [!info] Source
-> eCFR Title 14, issue 2026-11-23 — [view on eCFR](https://www.ecfr.gov/on/2026-11-23/title-14/part-150)
+> eCFR Title 14, issue 2026-12-11 — [view on eCFR](https://www.ecfr.gov/on/2026-12-11/title-14/part-150)
 > CHAPTER I—FEDERAL AVIATION ADMINISTRATION, DEPARTMENT OF TRANSPORTATION
 > SUBCHAPTER I—AIRPORTS
 

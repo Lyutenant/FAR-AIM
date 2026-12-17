@@ -5,7 +5,7 @@ citation: "14 CFR Part 157"
 title_number: 14
 part: 157
 source: "ecfr"
-source_version: "2026-11-23"
+source_version: "2026-12-11"
 canonical_hash: "sha256:e77d03e9fbfbd67ea6dad129694783abe9391111df5714b606731cad5040c757"
 generated: true
 title: "NOTICE OF CONSTRUCTION, ALTERATION, ACTIVATION, AND DEACTIVATION OF AIRPORTS"
@@ -16,7 +16,7 @@ tags:
 # Part 157 — NOTICE OF CONSTRUCTION, ALTERATION, ACTIVATION, AND DEACTIVATION OF AIRPORTS
 
 > [!info] Source
-> eCFR Title 14, issue 2026-11-23 — [view on eCFR](https://www.ecfr.gov/on/2026-11-23/title-14/part-157)
+> eCFR Title 14, issue 2026-12-11 — [view on eCFR](https://www.ecfr.gov/on/2026-12-11/title-14/part-157)
 > CHAPTER I—FEDERAL AVIATION ADMINISTRATION, DEPARTMENT OF TRANSPORTATION
 > SUBCHAPTER I—AIRPORTS
 

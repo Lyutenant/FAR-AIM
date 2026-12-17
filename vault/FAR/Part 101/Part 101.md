@@ -5,7 +5,7 @@ citation: "14 CFR Part 101"
 title_number: 14
 part: 101
 source: "ecfr"
-source_version: "2026-11-23"
+source_version: "2026-12-11"
 canonical_hash: "sha256:b0041235dc3c57cddb3420b5832a247aae04181f7bd07ab9fd5c71e3e73deb41"
 generated: true
 title: "MOORED BALLOONS, KITES, AMATEUR ROCKETS, AND UNMANNED FREE BALLOONS"
@@ -16,7 +16,7 @@ tags:
 # Part 101 — MOORED BALLOONS, KITES, AMATEUR ROCKETS, AND UNMANNED FREE BALLOONS
 
 > [!info] Source
-> eCFR Title 14, issue 2026-11-23 — [view on eCFR](https://www.ecfr.gov/on/2026-11-23/title-14/part-101)
+> eCFR Title 14, issue 2026-12-11 — [view on eCFR](https://www.ecfr.gov/on/2026-12-11/title-14/part-101)
 > CHAPTER I—FEDERAL AVIATION ADMINISTRATION, DEPARTMENT OF TRANSPORTATION
 > SUBCHAPTER F—AIR TRAFFIC AND GENERAL OPERATING RULES
 

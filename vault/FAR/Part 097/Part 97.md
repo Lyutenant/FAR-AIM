@@ -5,7 +5,7 @@ citation: "14 CFR Part 97"
 title_number: 14
 part: 97
 source: "ecfr"
-source_version: "2026-11-23"
+source_version: "2026-12-11"
 canonical_hash: "sha256:ed18a76648be12002652d05c6ba71bf3bf2acd2ef4ff0ed7789526a3840dcb1a"
 generated: true
 title: "STANDARD INSTRUMENT PROCEDURES"
@@ -16,7 +16,7 @@ tags:
 # Part 97 — STANDARD INSTRUMENT PROCEDURES
 
 > [!info] Source
-> eCFR Title 14, issue 2026-11-23 — [view on eCFR](https://www.ecfr.gov/on/2026-11-23/title-14/part-97)
+> eCFR Title 14, issue 2026-12-11 — [view on eCFR](https://www.ecfr.gov/on/2026-12-11/title-14/part-97)
 > CHAPTER I—FEDERAL AVIATION ADMINISTRATION, DEPARTMENT OF TRANSPORTATION
 > SUBCHAPTER F—AIR TRAFFIC AND GENERAL OPERATING RULES
 

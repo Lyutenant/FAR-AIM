@@ -5,7 +5,7 @@ citation: "14 CFR Part 15"
 title_number: 14
 part: 15
 source: "ecfr"
-source_version: "2026-11-23"
+source_version: "2026-12-11"
 canonical_hash: "sha256:41ec716a413a6909081e9929611740025c90495d40ae8584f6be02ed567ad989"
 generated: true
 title: "ADMINISTRATIVE CLAIMS UNDER FEDERAL TORT CLAIMS ACT"
@@ -16,7 +16,7 @@ tags:
 # Part 15 — ADMINISTRATIVE CLAIMS UNDER FEDERAL TORT CLAIMS ACT
 
 > [!info] Source
-> eCFR Title 14, issue 2026-11-23 — [view on eCFR](https://www.ecfr.gov/on/2026-11-23/title-14/part-15)
+> eCFR Title 14, issue 2026-12-11 — [view on eCFR](https://www.ecfr.gov/on/2026-12-11/title-14/part-15)
 > CHAPTER I—FEDERAL AVIATION ADMINISTRATION, DEPARTMENT OF TRANSPORTATION
 > SUBCHAPTER B—PROCEDURAL RULES
 

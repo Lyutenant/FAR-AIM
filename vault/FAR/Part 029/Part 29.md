@@ -5,7 +5,7 @@ citation: "14 CFR Part 29"
 title_number: 14
 part: 29
 source: "ecfr"
-source_version: "2026-11-23"
+source_version: "2026-12-11"
 canonical_hash: "sha256:8bed3e5bf39cabea5b9434bc3c618a5cbf91b73d9e504833b94b0a2af95e4efd"
 generated: true
 title: "AIRWORTHINESS STANDARDS: TRANSPORT CATEGORY ROTORCRAFT"
@@ -16,7 +16,7 @@ tags:
 # Part 29 — AIRWORTHINESS STANDARDS: TRANSPORT CATEGORY ROTORCRAFT
 
 > [!info] Source
-> eCFR Title 14, issue 2026-11-23 — [view on eCFR](https://www.ecfr.gov/on/2026-11-23/title-14/part-29)
+> eCFR Title 14, issue 2026-12-11 — [view on eCFR](https://www.ecfr.gov/on/2026-12-11/title-14/part-29)
 > CHAPTER I—FEDERAL AVIATION ADMINISTRATION, DEPARTMENT OF TRANSPORTATION
 > SUBCHAPTER C—AIRCRAFT
 

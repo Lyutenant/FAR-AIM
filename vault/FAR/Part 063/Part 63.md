@@ -5,7 +5,7 @@ citation: "14 CFR Part 63"
 title_number: 14
 part: 63
 source: "ecfr"
-source_version: "2026-11-23"
+source_version: "2026-12-11"
 canonical_hash: "sha256:373a979271d0ddbf3115789d49e523be9dbaa4f2a3cae95a548094a3de09b0bc"
 generated: true
 title: "CERTIFICATION: FLIGHT CREWMEMBERS OTHER THAN PILOTS"
@@ -16,7 +16,7 @@ tags:
 # Part 63 — CERTIFICATION: FLIGHT CREWMEMBERS OTHER THAN PILOTS
 
 > [!info] Source
-> eCFR Title 14, issue 2026-11-23 — [view on eCFR](https://www.ecfr.gov/on/2026-11-23/title-14/part-63)
+> eCFR Title 14, issue 2026-12-11 — [view on eCFR](https://www.ecfr.gov/on/2026-12-11/title-14/part-63)
 > CHAPTER I—FEDERAL AVIATION ADMINISTRATION, DEPARTMENT OF TRANSPORTATION
 > SUBCHAPTER D—AIRMEN
 

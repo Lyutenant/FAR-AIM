@@ -5,7 +5,7 @@ citation: "14 CFR Part 171"
 title_number: 14
 part: 171
 source: "ecfr"
-source_version: "2026-11-23"
+source_version: "2026-12-11"
 canonical_hash: "sha256:387a4347d5ebd4264e5bf2f9a0787b97ed9605b9af752e0a9ade8b3a19f622fa"
 generated: true
 title: "NON-FEDERAL NAVIGATION FACILITIES"
@@ -16,7 +16,7 @@ tags:
 # Part 171 — NON-FEDERAL NAVIGATION FACILITIES
 
 > [!info] Source
-> eCFR Title 14, issue 2026-11-23 — [view on eCFR](https://www.ecfr.gov/on/2026-11-23/title-14/part-171)
+> eCFR Title 14, issue 2026-12-11 — [view on eCFR](https://www.ecfr.gov/on/2026-12-11/title-14/part-171)
 > CHAPTER I—FEDERAL AVIATION ADMINISTRATION, DEPARTMENT OF TRANSPORTATION
 > SUBCHAPTER J—NAVIGATIONAL FACILITIES
 

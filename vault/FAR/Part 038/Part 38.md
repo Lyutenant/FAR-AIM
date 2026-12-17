@@ -5,7 +5,7 @@ citation: "14 CFR Part 38"
 title_number: 14
 part: 38
 source: "ecfr"
-source_version: "2026-11-23"
+source_version: "2026-12-11"
 canonical_hash: "sha256:f6e1ecde6fd1161645541ad89ccb4b69181648ce8e7c3fc1b6e2c61f33d5fe41"
 generated: true
 title: "AIRPLANE FUEL EFFICIENCY CERTIFICATION"
@@ -16,7 +16,7 @@ tags:
 # Part 38 — AIRPLANE FUEL EFFICIENCY CERTIFICATION
 
 > [!info] Source
-> eCFR Title 14, issue 2026-11-23 — [view on eCFR](https://www.ecfr.gov/on/2026-11-23/title-14/part-38)
+> eCFR Title 14, issue 2026-12-11 — [view on eCFR](https://www.ecfr.gov/on/2026-12-11/title-14/part-38)
 > CHAPTER I—FEDERAL AVIATION ADMINISTRATION, DEPARTMENT OF TRANSPORTATION
 > SUBCHAPTER C—AIRCRAFT
 

@@ -5,7 +5,7 @@ citation: "14 CFR Part 133"
 title_number: 14
 part: 133
 source: "ecfr"
-source_version: "2026-11-23"
+source_version: "2026-12-11"
 canonical_hash: "sha256:a9487c59ca94562175c7eb1b60ca55171d754dd9b29ffedb8ec689ee1a4f99d5"
 generated: true
 title: "ROTORCRAFT EXTERNAL-LOAD OPERATIONS"
@@ -16,7 +16,7 @@ tags:
 # Part 133 — ROTORCRAFT EXTERNAL-LOAD OPERATIONS
 
 > [!info] Source
-> eCFR Title 14, issue 2026-11-23 — [view on eCFR](https://www.ecfr.gov/on/2026-11-23/title-14/part-133)
+> eCFR Title 14, issue 2026-12-11 — [view on eCFR](https://www.ecfr.gov/on/2026-12-11/title-14/part-133)
 > CHAPTER I—FEDERAL AVIATION ADMINISTRATION, DEPARTMENT OF TRANSPORTATION
 > SUBCHAPTER G—AIR CARRIERS AND OPERATORS FOR COMPENSATION OR HIRE: CERTIFICATION AND OPERATIONS
 

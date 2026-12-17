@@ -5,7 +5,7 @@ citation: "14 CFR Part 5"
 title_number: 14
 part: 5
 source: "ecfr"
-source_version: "2026-11-23"
+source_version: "2026-12-11"
 canonical_hash: "sha256:91c8ebd3ff0ede3532098e05e48a6213c341eea04d0e1c25a8df519675924465"
 generated: true
 title: "SAFETY MANAGEMENT SYSTEMS"
@@ -16,7 +16,7 @@ tags:
 # Part 5 — SAFETY MANAGEMENT SYSTEMS
 
 > [!info] Source
-> eCFR Title 14, issue 2026-11-23 — [view on eCFR](https://www.ecfr.gov/on/2026-11-23/title-14/part-5)
+> eCFR Title 14, issue 2026-12-11 — [view on eCFR](https://www.ecfr.gov/on/2026-12-11/title-14/part-5)
 > CHAPTER I—FEDERAL AVIATION ADMINISTRATION, DEPARTMENT OF TRANSPORTATION
 > SUBCHAPTER A—DEFINITIONS AND GENERAL REQUIREMENTS
 

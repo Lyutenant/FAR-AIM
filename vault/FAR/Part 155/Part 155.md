@@ -5,7 +5,7 @@ citation: "14 CFR Part 155"
 title_number: 14
 part: 155
 source: "ecfr"
-source_version: "2026-11-23"
+source_version: "2026-12-11"
 canonical_hash: "sha256:83f97b5c00ef354c3ad99c1adbeb12bf9dbe73c3a08b96363fe72caa44bd9625"
 generated: true
 title: "RELEASE OF AIRPORT PROPERTY FROM SURPLUS PROPERTY DISPOSAL RESTRICTIONS"
@@ -16,7 +16,7 @@ tags:
 # Part 155 — RELEASE OF AIRPORT PROPERTY FROM SURPLUS PROPERTY DISPOSAL RESTRICTIONS
 
 > [!info] Source
-> eCFR Title 14, issue 2026-11-23 — [view on eCFR](https://www.ecfr.gov/on/2026-11-23/title-14/part-155)
+> eCFR Title 14, issue 2026-12-11 — [view on eCFR](https://www.ecfr.gov/on/2026-12-11/title-14/part-155)
 > CHAPTER I—FEDERAL AVIATION ADMINISTRATION, DEPARTMENT OF TRANSPORTATION
 > SUBCHAPTER I—AIRPORTS
 

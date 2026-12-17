@@ -5,7 +5,7 @@ citation: "14 CFR Part 23"
 title_number: 14
 part: 23
 source: "ecfr"
-source_version: "2026-11-23"
+source_version: "2026-12-11"
 canonical_hash: "sha256:b58964b2d5dd1656255a92107465b456969b7405e8f0c5881a6679041055cb72"
 generated: true
 title: "AIRWORTHINESS STANDARDS: NORMAL CATEGORY AIRPLANES"
@@ -16,7 +16,7 @@ tags:
 # Part 23 — AIRWORTHINESS STANDARDS: NORMAL CATEGORY AIRPLANES
 
 > [!info] Source
-> eCFR Title 14, issue 2026-11-23 — [view on eCFR](https://www.ecfr.gov/on/2026-11-23/title-14/part-23)
+> eCFR Title 14, issue 2026-12-11 — [view on eCFR](https://www.ecfr.gov/on/2026-12-11/title-14/part-23)
 > CHAPTER I—FEDERAL AVIATION ADMINISTRATION, DEPARTMENT OF TRANSPORTATION
 > SUBCHAPTER C—AIRCRAFT
 

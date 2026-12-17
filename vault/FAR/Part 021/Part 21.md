@@ -5,7 +5,7 @@ citation: "14 CFR Part 21"
 title_number: 14
 part: 21
 source: "ecfr"
-source_version: "2026-11-23"
+source_version: "2026-12-11"
 canonical_hash: "sha256:0291068d72ecd16a6edafbca610ed5f1be4f178d19dbadc1b2625fb1af9e7213"
 generated: true
 title: "CERTIFICATION PROCEDURES FOR PRODUCTS AND ARTICLES"
@@ -16,7 +16,7 @@ tags:
 # Part 21 — CERTIFICATION PROCEDURES FOR PRODUCTS AND ARTICLES
 
 > [!info] Source
-> eCFR Title 14, issue 2026-11-23 — [view on eCFR](https://www.ecfr.gov/on/2026-11-23/title-14/part-21)
+> eCFR Title 14, issue 2026-12-11 — [view on eCFR](https://www.ecfr.gov/on/2026-12-11/title-14/part-21)
 > CHAPTER I—FEDERAL AVIATION ADMINISTRATION, DEPARTMENT OF TRANSPORTATION
 > SUBCHAPTER C—AIRCRAFT
 

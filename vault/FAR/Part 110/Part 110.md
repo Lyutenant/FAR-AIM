@@ -5,7 +5,7 @@ citation: "14 CFR Part 110"
 title_number: 14
 part: 110
 source: "ecfr"
-source_version: "2026-11-23"
+source_version: "2026-12-11"
 canonical_hash: "sha256:ac8a962c659722be918c0567d049fd677352a4e97115f83677cb1db87cd8cbc5"
 generated: true
 title: "GENERAL REQUIREMENTS"
@@ -16,7 +16,7 @@ tags:
 # Part 110 — GENERAL REQUIREMENTS
 
 > [!info] Source
-> eCFR Title 14, issue 2026-11-23 — [view on eCFR](https://www.ecfr.gov/on/2026-11-23/title-14/part-110)
+> eCFR Title 14, issue 2026-12-11 — [view on eCFR](https://www.ecfr.gov/on/2026-12-11/title-14/part-110)
 > CHAPTER I—FEDERAL AVIATION ADMINISTRATION, DEPARTMENT OF TRANSPORTATION
 > SUBCHAPTER G—AIR CARRIERS AND OPERATORS FOR COMPENSATION OR HIRE: CERTIFICATION AND OPERATIONS
 

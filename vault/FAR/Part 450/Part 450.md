@@ -5,7 +5,7 @@ citation: "14 CFR Part 450"
 title_number: 14
 part: 450
 source: "ecfr"
-source_version: "2026-11-23"
+source_version: "2026-12-11"
 canonical_hash: "sha256:9ba33f0e789385492de85a510f0841f34991687ccfa4791bb36b8f90b79915d5"
 generated: true
 title: "LAUNCH AND REENTRY LICENSE REQUIREMENTS"
@@ -16,7 +16,7 @@ tags:
 # Part 450 — LAUNCH AND REENTRY LICENSE REQUIREMENTS
 
 > [!info] Source
-> eCFR Title 14, issue 2026-11-23 — [view on eCFR](https://www.ecfr.gov/on/2026-11-23/title-14/part-450)
+> eCFR Title 14, issue 2026-12-11 — [view on eCFR](https://www.ecfr.gov/on/2026-12-11/title-14/part-450)
 > CHAPTER III—COMMERCIAL SPACE TRANSPORTATION, FEDERAL AVIATION ADMINISTRATION, DEPARTMENT OF TRANSPORTATION
 > SUBCHAPTER C—LICENSING
 

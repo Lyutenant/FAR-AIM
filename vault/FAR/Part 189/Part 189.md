@@ -5,7 +5,7 @@ citation: "14 CFR Part 189"
 title_number: 14
 part: 189
 source: "ecfr"
-source_version: "2026-11-23"
+source_version: "2026-12-11"
 canonical_hash: "sha256:2fb03434d9bae843ec64bd615680d205defb088ee633b62e8d7865aef4dc307e"
 generated: true
 title: "USE OF FEDERAL AVIATION ADMINISTRATION COMMUNICATIONS SYSTEM"
@@ -16,7 +16,7 @@ tags:
 # Part 189 — USE OF FEDERAL AVIATION ADMINISTRATION COMMUNICATIONS SYSTEM
 
 > [!info] Source
-> eCFR Title 14, issue 2026-11-23 — [view on eCFR](https://www.ecfr.gov/on/2026-11-23/title-14/part-189)
+> eCFR Title 14, issue 2026-12-11 — [view on eCFR](https://www.ecfr.gov/on/2026-12-11/title-14/part-189)
 > CHAPTER I—FEDERAL AVIATION ADMINISTRATION, DEPARTMENT OF TRANSPORTATION
 > SUBCHAPTER K—ADMINISTRATIVE REGULATIONS
 

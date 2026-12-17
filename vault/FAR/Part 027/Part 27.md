@@ -5,7 +5,7 @@ citation: "14 CFR Part 27"
 title_number: 14
 part: 27
 source: "ecfr"
-source_version: "2026-11-23"
+source_version: "2026-12-11"
 canonical_hash: "sha256:3e2eb9e48ef60fa8bd2524740bfbb8fd5178f0f21ca7e496fe091270a8cf9577"
 generated: true
 title: "AIRWORTHINESS STANDARDS: NORMAL CATEGORY ROTORCRAFT"
@@ -16,7 +16,7 @@ tags:
 # Part 27 — AIRWORTHINESS STANDARDS: NORMAL CATEGORY ROTORCRAFT
 
 > [!info] Source
-> eCFR Title 14, issue 2026-11-23 — [view on eCFR](https://www.ecfr.gov/on/2026-11-23/title-14/part-27)
+> eCFR Title 14, issue 2026-12-11 — [view on eCFR](https://www.ecfr.gov/on/2026-12-11/title-14/part-27)
 > CHAPTER I—FEDERAL AVIATION ADMINISTRATION, DEPARTMENT OF TRANSPORTATION
 > SUBCHAPTER C—AIRCRAFT
 

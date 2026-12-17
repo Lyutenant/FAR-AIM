@@ -5,7 +5,7 @@ citation: "14 CFR Part 153"
 title_number: 14
 part: 153
 source: "ecfr"
-source_version: "2026-11-23"
+source_version: "2026-12-11"
 canonical_hash: "sha256:d9000e37714cbdc2a54b8b9a4f8bb9046c3d60e91a80b288087d7369f5d299df"
 generated: true
 title: "AIRPORT OPERATIONS"
@@ -16,7 +16,7 @@ tags:
 # Part 153 — AIRPORT OPERATIONS
 
 > [!info] Source
-> eCFR Title 14, issue 2026-11-23 — [view on eCFR](https://www.ecfr.gov/on/2026-11-23/title-14/part-153)
+> eCFR Title 14, issue 2026-12-11 — [view on eCFR](https://www.ecfr.gov/on/2026-12-11/title-14/part-153)
 > CHAPTER I—FEDERAL AVIATION ADMINISTRATION, DEPARTMENT OF TRANSPORTATION
 > SUBCHAPTER I—AIRPORTS
 

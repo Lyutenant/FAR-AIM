@@ -728,6 +728,222 @@
           "14 CFR Part 43, Appendix E"
         ]
       }
+    },
+    {
+      "corpus": "FAR",
+      "before": "2026-11-23",
+      "after": "2026-12-11",
+      "published": 6544,
+      "planned": 6547,
+      "unchanged": 0,
+      "provenance_only": 6509,
+      "content_changed": [
+        {
+          "stem": "1206.100",
+          "citation": "14 CFR § 1206.100",
+          "announced": true
+        },
+        {
+          "stem": "1206.101",
+          "citation": "14 CFR § 1206.101",
+          "announced": true
+        },
+        {
+          "stem": "1206.200",
+          "citation": "14 CFR § 1206.200",
+          "announced": true
+        },
+        {
+          "stem": "1206.201",
+          "citation": "14 CFR § 1206.201",
+          "announced": true
+        },
+        {
+          "stem": "1206.202",
+          "citation": "14 CFR § 1206.202",
+          "announced": true
+        },
+        {
+          "stem": "1206.203",
+          "citation": "14 CFR § 1206.203",
+          "announced": true
+        },
+        {
+          "stem": "1206.300",
+          "citation": "14 CFR § 1206.300",
+          "announced": true
+        },
+        {
+          "stem": "1206.301",
+          "citation": "14 CFR § 1206.301",
+          "announced": true
+        },
+        {
+          "stem": "1206.302",
+          "citation": "14 CFR § 1206.302",
+          "announced": true
+        },
+        {
+          "stem": "1206.303",
+          "citation": "14 CFR § 1206.303",
+          "announced": true
+        },
+        {
+          "stem": "1206.304",
+          "citation": "14 CFR § 1206.304",
+          "announced": true
+        },
+        {
+          "stem": "1206.305",
+          "citation": "14 CFR § 1206.305",
+          "announced": true
+        },
+        {
+          "stem": "1206.306",
+          "citation": "14 CFR § 1206.306",
+          "announced": true
+        },
+        {
+          "stem": "1206.307",
+          "citation": "14 CFR § 1206.307",
+          "announced": true
+        },
+        {
+          "stem": "1206.308",
+          "citation": "14 CFR § 1206.308",
+          "announced": true
+        },
+        {
+          "stem": "1206.400",
+          "citation": "14 CFR § 1206.400",
+          "announced": true
+        },
+        {
+          "stem": "1206.401",
+          "citation": "14 CFR § 1206.401",
+          "announced": true
+        },
+        {
+          "stem": "1206.402",
+          "citation": "14 CFR § 1206.402",
+          "announced": true
+        },
+        {
+          "stem": "1206.403",
+          "citation": "14 CFR § 1206.403",
+          "announced": true
+        },
+        {
+          "stem": "1206.500",
+          "citation": "14 CFR § 1206.500",
+          "announced": true
+        },
+        {
+          "stem": "1206.501",
+          "citation": "14 CFR § 1206.501",
+          "announced": true
+        },
+        {
+          "stem": "1206.600",
+          "citation": "14 CFR § 1206.600",
+          "announced": true
+        },
+        {
+          "stem": "1206.601",
+          "citation": "14 CFR § 1206.601",
+          "announced": true
+        },
+        {
+          "stem": "1206.602",
+          "citation": "14 CFR § 1206.602",
+          "announced": true
+        },
+        {
+          "stem": "1206.603",
+          "citation": "14 CFR § 1206.603",
+          "announced": true
+        },
+        {
+          "stem": "1206.700",
+          "citation": "14 CFR § 1206.700",
+          "announced": true
+        },
+        {
+          "stem": "1206.701",
+          "citation": "14 CFR § 1206.701",
+          "announced": true
+        },
+        {
+          "stem": "1206.702",
+          "citation": "14 CFR § 1206.702",
+          "announced": true
+        },
+        {
+          "stem": "1206.800",
+          "citation": "14 CFR § 1206.800",
+          "announced": true
+        },
+        {
+          "stem": "1206.801",
+          "citation": "14 CFR § 1206.801",
+          "announced": true
+        },
+        {
+          "stem": "1206.802",
+          "citation": "14 CFR § 1206.802",
+          "announced": true
+        },
+        {
+          "stem": "1206.803",
+          "citation": "14 CFR § 1206.803",
+          "announced": true
+        },
+        {
+          "stem": "1206.804",
+          "citation": "14 CFR § 1206.804",
+          "announced": true
+        },
+        {
+          "stem": "1206.805",
+          "citation": "14 CFR § 1206.805",
+          "announced": true
+        },
+        {
+          "stem": "1206.900",
+          "citation": "14 CFR § 1206.900",
+          "announced": true
+        }
+      ],
+      "added": [
+        {
+          "stem": "1206.102",
+          "citation": "14 CFR § 1206.102"
+        },
+        {
+          "stem": "Appendix-A-to-Subpart-E-of-Part-1206",
+          "citation": "14 CFR Part 1206, Appendix-A-to-Subpart-E-of-Part-1206"
+        },
+        {
+          "stem": "Appendix-B-to-Subpart-E-of-Part-1206",
+          "citation": "14 CFR Part 1206, Appendix-B-to-Subpart-E-of-Part-1206"
+        }
+      ],
+      "removed": [],
+      "moved": [],
+      "announcement": {
+        "record": "eCFR amendment index",
+        "since": "2026-11-23",
+        "until": "2026-12-11",
+        "amended": 43,
+        "removed": 0,
+        "unchanged": [
+          "14 CFR § 1206.507",
+          "14 CFR § 1251.302",
+          "14 CFR Part 1215, Appendix B",
+          "14 CFR Part 1215, Appendix C",
+          "14 CFR Part 1221, Appendix A"
+        ]
+      }
     }
   ]
 }

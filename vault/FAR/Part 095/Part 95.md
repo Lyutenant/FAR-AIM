@@ -5,7 +5,7 @@ citation: "14 CFR Part 95"
 title_number: 14
 part: 95
 source: "ecfr"
-source_version: "2026-11-23"
+source_version: "2026-12-11"
 canonical_hash: "sha256:f94282b59ac3c68ca661357c9bfb00f4a76f8bc942bb88e64f5552d0e6e1e5ed"
 generated: true
 title: "IFR ALTITUDES"
@@ -16,7 +16,7 @@ tags:
 # Part 95 — IFR ALTITUDES
 
 > [!info] Source
-> eCFR Title 14, issue 2026-11-23 — [view on eCFR](https://www.ecfr.gov/on/2026-11-23/title-14/part-95)
+> eCFR Title 14, issue 2026-12-11 — [view on eCFR](https://www.ecfr.gov/on/2026-12-11/title-14/part-95)
 > CHAPTER I—FEDERAL AVIATION ADMINISTRATION, DEPARTMENT OF TRANSPORTATION
 > SUBCHAPTER F—AIR TRAFFIC AND GENERAL OPERATING RULES
 
