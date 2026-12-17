@@ -5,7 +5,7 @@ citation: "14 CFR Part 91"
 title_number: 14
 part: 91
 source: "ecfr"
-source_version: "2026-11-23"
+source_version: "2026-12-11"
 canonical_hash: "sha256:9ecf3b5f92c559e511fe114625d72383d413451c93594859c143b561c07d4e09"
 generated: true
 title: "GENERAL OPERATING AND FLIGHT RULES"
@@ -16,7 +16,7 @@ tags:
 # Part 91 — GENERAL OPERATING AND FLIGHT RULES
 
 > [!info] Source
-> eCFR Title 14, issue 2026-11-23 — [view on eCFR](https://www.ecfr.gov/on/2026-11-23/title-14/part-91)
+> eCFR Title 14, issue 2026-12-11 — [view on eCFR](https://www.ecfr.gov/on/2026-12-11/title-14/part-91)
 > CHAPTER I—FEDERAL AVIATION ADMINISTRATION, DEPARTMENT OF TRANSPORTATION
 > SUBCHAPTER F—AIR TRAFFIC AND GENERAL OPERATING RULES
 

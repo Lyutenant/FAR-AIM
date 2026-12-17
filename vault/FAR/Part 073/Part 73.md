@@ -5,7 +5,7 @@ citation: "14 CFR Part 73"
 title_number: 14
 part: 73
 source: "ecfr"
-source_version: "2026-11-23"
+source_version: "2026-12-11"
 canonical_hash: "sha256:6b7e1e2c364afca0f6756f791a9740e01b94f7eda8ac4297c9c19904aa925b40"
 generated: true
 title: "SPECIAL USE AIRSPACE"
@@ -16,7 +16,7 @@ tags:
 # Part 73 — SPECIAL USE AIRSPACE
 
 > [!info] Source
-> eCFR Title 14, issue 2026-11-23 — [view on eCFR](https://www.ecfr.gov/on/2026-11-23/title-14/part-73)
+> eCFR Title 14, issue 2026-12-11 — [view on eCFR](https://www.ecfr.gov/on/2026-12-11/title-14/part-73)
 > CHAPTER I—FEDERAL AVIATION ADMINISTRATION, DEPARTMENT OF TRANSPORTATION
 > SUBCHAPTER E—AIRSPACE
 

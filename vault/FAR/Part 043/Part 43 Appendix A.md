@@ -6,7 +6,7 @@ title_number: 14
 part: 43
 appendix: "Appendix A"
 source: "ecfr"
-source_version: "2026-11-23"
+source_version: "2026-12-11"
 canonical_hash: "sha256:d6d45fed56133687e988c4d7f9711e550df44f391bb3868811e380d53cee8d33"
 generated: true
 title: "Appendix A to Part 43—Major Alterations, Major Repairs, and Preventive Maintenance"
@@ -22,7 +22,7 @@ cssclasses:
 # Appendix A to Part 43—Major Alterations, Major Repairs, and Preventive Maintenance
 
 > [!info] Source
-> eCFR Title 14, issue 2026-11-23 — [view on eCFR](https://www.ecfr.gov/on/2026-11-23/title-14/part-43)
+> eCFR Title 14, issue 2026-12-11 — [view on eCFR](https://www.ecfr.gov/on/2026-12-11/title-14/part-43)
 
 ## Official Text
 

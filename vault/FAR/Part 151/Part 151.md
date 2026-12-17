@@ -5,7 +5,7 @@ citation: "14 CFR Part 151"
 title_number: 14
 part: 151
 source: "ecfr"
-source_version: "2026-11-23"
+source_version: "2026-12-11"
 canonical_hash: "sha256:6e41c526bab691e98e3ba51fd308896ccb858d55003f2042359248b399970f74"
 generated: true
 title: "FEDERAL AID TO AIRPORTS"
@@ -16,7 +16,7 @@ tags:
 # Part 151 — FEDERAL AID TO AIRPORTS
 
 > [!info] Source
-> eCFR Title 14, issue 2026-11-23 — [view on eCFR](https://www.ecfr.gov/on/2026-11-23/title-14/part-151)
+> eCFR Title 14, issue 2026-12-11 — [view on eCFR](https://www.ecfr.gov/on/2026-12-11/title-14/part-151)
 > CHAPTER I—FEDERAL AVIATION ADMINISTRATION, DEPARTMENT OF TRANSPORTATION
 > SUBCHAPTER I—AIRPORTS
 

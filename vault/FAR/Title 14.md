@@ -4,8 +4,8 @@ type: "index"
 citation: "14 CFR"
 title_number: 14
 source: "ecfr"
-source_version: "2026-11-23"
-canonical_hash: "sha256:2c1c448c61c16afba1dca391704f184eb33928b4d7507129b3f7672cdb817dda"
+source_version: "2026-12-11"
+canonical_hash: "sha256:1a9ae73f5b79f0c47abaffbe277a7bda087f4e784a323383ff4559083a422197"
 generated: true
 title: "Aeronautics and Space"
 tags:
@@ -15,7 +15,7 @@ tags:
 # Title 14 — Aeronautics and Space
 
 > [!info] Source
-> eCFR Title 14, issue 2026-11-23 — [view on eCFR](https://www.ecfr.gov/on/2026-11-23/title-14)
+> eCFR Title 14, issue 2026-12-11 — [view on eCFR](https://www.ecfr.gov/on/2026-12-11/title-14)
 
 ## CHAPTER I—FEDERAL AVIATION ADMINISTRATION, DEPARTMENT OF TRANSPORTATION
 

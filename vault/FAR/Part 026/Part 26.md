@@ -5,7 +5,7 @@ citation: "14 CFR Part 26"
 title_number: 14
 part: 26
 source: "ecfr"
-source_version: "2026-11-23"
+source_version: "2026-12-11"
 canonical_hash: "sha256:b6c57ba11677918b02dff7831963ff0f78ca661a92d6f88892832b92fcd8a6c5"
 generated: true
 title: "CONTINUED AIRWORTHINESS AND SAFETY IMPROVEMENTS FOR TRANSPORT CATEGORY AIRPLANES"
@@ -16,7 +16,7 @@ tags:
 # Part 26 — CONTINUED AIRWORTHINESS AND SAFETY IMPROVEMENTS FOR TRANSPORT CATEGORY AIRPLANES
 
 > [!info] Source
-> eCFR Title 14, issue 2026-11-23 — [view on eCFR](https://www.ecfr.gov/on/2026-11-23/title-14/part-26)
+> eCFR Title 14, issue 2026-12-11 — [view on eCFR](https://www.ecfr.gov/on/2026-12-11/title-14/part-26)
 > CHAPTER I—FEDERAL AVIATION ADMINISTRATION, DEPARTMENT OF TRANSPORTATION
 > SUBCHAPTER C—AIRCRAFT
 

@@ -5,7 +5,7 @@ citation: "14 CFR Part 43"
 title_number: 14
 part: 43
 source: "ecfr"
-source_version: "2026-11-23"
+source_version: "2026-12-11"
 canonical_hash: "sha256:93aaea078758bd0accaa306275c875f0737a811e292eb88e1381ceb4256fa56f"
 generated: true
 title: "MAINTENANCE, PREVENTIVE MAINTENANCE, REBUILDING, AND ALTERATION"
@@ -16,7 +16,7 @@ tags:
 # Part 43 — MAINTENANCE, PREVENTIVE MAINTENANCE, REBUILDING, AND ALTERATION
 
 > [!info] Source
-> eCFR Title 14, issue 2026-11-23 — [view on eCFR](https://www.ecfr.gov/on/2026-11-23/title-14/part-43)
+> eCFR Title 14, issue 2026-12-11 — [view on eCFR](https://www.ecfr.gov/on/2026-12-11/title-14/part-43)
 > CHAPTER I—FEDERAL AVIATION ADMINISTRATION, DEPARTMENT OF TRANSPORTATION
 > SUBCHAPTER C—AIRCRAFT
 

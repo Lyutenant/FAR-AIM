@@ -5,7 +5,7 @@ citation: "14 CFR Part 137"
 title_number: 14
 part: 137
 source: "ecfr"
-source_version: "2026-11-23"
+source_version: "2026-12-11"
 canonical_hash: "sha256:f7594195e914af22c5816a921092d04a9a363c8c8cbb67c4dacfb5035dac020d"
 generated: true
 title: "AGRICULTURAL AIRCRAFT OPERATIONS"
@@ -16,7 +16,7 @@ tags:
 # Part 137 — AGRICULTURAL AIRCRAFT OPERATIONS
 
 > [!info] Source
-> eCFR Title 14, issue 2026-11-23 — [view on eCFR](https://www.ecfr.gov/on/2026-11-23/title-14/part-137)
+> eCFR Title 14, issue 2026-12-11 — [view on eCFR](https://www.ecfr.gov/on/2026-12-11/title-14/part-137)
 > CHAPTER I—FEDERAL AVIATION ADMINISTRATION, DEPARTMENT OF TRANSPORTATION
 > SUBCHAPTER G—AIR CARRIERS AND OPERATORS FOR COMPENSATION OR HIRE: CERTIFICATION AND OPERATIONS
 

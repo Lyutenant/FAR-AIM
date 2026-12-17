@@ -5,7 +5,7 @@ citation: "14 CFR Part 77"
 title_number: 14
 part: 77
 source: "ecfr"
-source_version: "2026-11-23"
+source_version: "2026-12-11"
 canonical_hash: "sha256:1e3dd6372f058355e077ca2dc28290585b4e7458633940a6b2cf4322c8d8fce3"
 generated: true
 title: "SAFE, EFFICIENT USE, AND PRESERVATION OF THE NAVIGABLE AIRSPACE"
@@ -16,7 +16,7 @@ tags:
 # Part 77 — SAFE, EFFICIENT USE, AND PRESERVATION OF THE NAVIGABLE AIRSPACE
 
 > [!info] Source
-> eCFR Title 14, issue 2026-11-23 — [view on eCFR](https://www.ecfr.gov/on/2026-11-23/title-14/part-77)
+> eCFR Title 14, issue 2026-12-11 — [view on eCFR](https://www.ecfr.gov/on/2026-12-11/title-14/part-77)
 > CHAPTER I—FEDERAL AVIATION ADMINISTRATION, DEPARTMENT OF TRANSPORTATION
 > SUBCHAPTER E—AIRSPACE
 

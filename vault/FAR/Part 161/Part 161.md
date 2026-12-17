@@ -5,7 +5,7 @@ citation: "14 CFR Part 161"
 title_number: 14
 part: 161
 source: "ecfr"
-source_version: "2026-11-23"
+source_version: "2026-12-11"
 canonical_hash: "sha256:c190607b1a266ad327573433bee9576282098b1d8f312cb60a5b7bc6773232f7"
 generated: true
 title: "NOTICE AND APPROVAL OF AIRPORT NOISE AND ACCESS RESTRICTIONS"
@@ -16,7 +16,7 @@ tags:
 # Part 161 — NOTICE AND APPROVAL OF AIRPORT NOISE AND ACCESS RESTRICTIONS
 
 > [!info] Source
-> eCFR Title 14, issue 2026-11-23 — [view on eCFR](https://www.ecfr.gov/on/2026-11-23/title-14/part-161)
+> eCFR Title 14, issue 2026-12-11 — [view on eCFR](https://www.ecfr.gov/on/2026-12-11/title-14/part-161)
 > CHAPTER I—FEDERAL AVIATION ADMINISTRATION, DEPARTMENT OF TRANSPORTATION
 > SUBCHAPTER I—AIRPORTS
 

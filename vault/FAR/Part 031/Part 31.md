@@ -5,7 +5,7 @@ citation: "14 CFR Part 31"
 title_number: 14
 part: 31
 source: "ecfr"
-source_version: "2026-11-23"
+source_version: "2026-12-11"
 canonical_hash: "sha256:90305f30c3db88e069591bf744c6b8347f6913f9e61866b0fb4356fca57edce1"
 generated: true
 title: "AIRWORTHINESS STANDARDS: MANNED FREE BALLOONS"
@@ -16,7 +16,7 @@ tags:
 # Part 31 — AIRWORTHINESS STANDARDS: MANNED FREE BALLOONS
 
 > [!info] Source
-> eCFR Title 14, issue 2026-11-23 — [view on eCFR](https://www.ecfr.gov/on/2026-11-23/title-14/part-31)
+> eCFR Title 14, issue 2026-12-11 — [view on eCFR](https://www.ecfr.gov/on/2026-12-11/title-14/part-31)
 > CHAPTER I—FEDERAL AVIATION ADMINISTRATION, DEPARTMENT OF TRANSPORTATION
 > SUBCHAPTER C—AIRCRAFT
 

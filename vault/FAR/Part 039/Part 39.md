@@ -5,7 +5,7 @@ citation: "14 CFR Part 39"
 title_number: 14
 part: 39
 source: "ecfr"
-source_version: "2026-11-23"
+source_version: "2026-12-11"
 canonical_hash: "sha256:a1283145d55b9ad1ff98c78394eefc28847d35dca1def661191f2030a41aebe3"
 generated: true
 title: "AIRWORTHINESS DIRECTIVES"
@@ -16,7 +16,7 @@ tags:
 # Part 39 — AIRWORTHINESS DIRECTIVES
 
 > [!info] Source
-> eCFR Title 14, issue 2026-11-23 — [view on eCFR](https://www.ecfr.gov/on/2026-11-23/title-14/part-39)
+> eCFR Title 14, issue 2026-12-11 — [view on eCFR](https://www.ecfr.gov/on/2026-12-11/title-14/part-39)
 > CHAPTER I—FEDERAL AVIATION ADMINISTRATION, DEPARTMENT OF TRANSPORTATION
 > SUBCHAPTER C—AIRCRAFT
 

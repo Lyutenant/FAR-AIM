@@ -5,7 +5,7 @@ citation: "14 CFR Part 169"
 title_number: 14
 part: 169
 source: "ecfr"
-source_version: "2026-11-23"
+source_version: "2026-12-11"
 canonical_hash: "sha256:1b2ccab2bb8f407961b57b2183bccace076dbc294a9b56eaa13bc0c92ecd7c4d"
 generated: true
 title: "EXPENDITURE OF FEDERAL FUNDS FOR NONMILITARY AIRPORTS OR AIR NAVIGATION FACILITIES THEREON"
@@ -16,7 +16,7 @@ tags:
 # Part 169 — EXPENDITURE OF FEDERAL FUNDS FOR NONMILITARY AIRPORTS OR AIR NAVIGATION FACILITIES THEREON
 
 > [!info] Source
-> eCFR Title 14, issue 2026-11-23 — [view on eCFR](https://www.ecfr.gov/on/2026-11-23/title-14/part-169)
+> eCFR Title 14, issue 2026-12-11 — [view on eCFR](https://www.ecfr.gov/on/2026-12-11/title-14/part-169)
 > CHAPTER I—FEDERAL AVIATION ADMINISTRATION, DEPARTMENT OF TRANSPORTATION
 > SUBCHAPTER I—AIRPORTS
 

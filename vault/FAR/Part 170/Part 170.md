@@ -5,7 +5,7 @@ citation: "14 CFR Part 170"
 title_number: 14
 part: 170
 source: "ecfr"
-source_version: "2026-11-23"
+source_version: "2026-12-11"
 canonical_hash: "sha256:03d24eba1357f1a55ed419bb96fa02b1c243cb8df12c9ce581d99a5cc4a0ab08"
 generated: true
 title: "ESTABLISHMENT AND DISCONTINUANCE CRITERIA FOR AIR TRAFFIC CONTROL SERVICES AND NAVIGATIONAL FACILITIES"
@@ -16,7 +16,7 @@ tags:
 # Part 170 — ESTABLISHMENT AND DISCONTINUANCE CRITERIA FOR AIR TRAFFIC CONTROL SERVICES AND NAVIGATIONAL FACILITIES
 
 > [!info] Source
-> eCFR Title 14, issue 2026-11-23 — [view on eCFR](https://www.ecfr.gov/on/2026-11-23/title-14/part-170)
+> eCFR Title 14, issue 2026-12-11 — [view on eCFR](https://www.ecfr.gov/on/2026-12-11/title-14/part-170)
 > CHAPTER I—FEDERAL AVIATION ADMINISTRATION, DEPARTMENT OF TRANSPORTATION
 > SUBCHAPTER J—NAVIGATIONAL FACILITIES
 

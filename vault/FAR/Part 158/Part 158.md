@@ -5,7 +5,7 @@ citation: "14 CFR Part 158"
 title_number: 14
 part: 158
 source: "ecfr"
-source_version: "2026-11-23"
+source_version: "2026-12-11"
 canonical_hash: "sha256:1432058a923a1d0a17dd4297a6893c87a37c0382aa86036b938ee72e0ea6d53c"
 generated: true
 title: "PASSENGER FACILITY CHARGES (PFC'S)"
@@ -16,7 +16,7 @@ tags:
 # Part 158 — PASSENGER FACILITY CHARGES (PFC'S)
 
 > [!info] Source
-> eCFR Title 14, issue 2026-11-23 — [view on eCFR](https://www.ecfr.gov/on/2026-11-23/title-14/part-158)
+> eCFR Title 14, issue 2026-12-11 — [view on eCFR](https://www.ecfr.gov/on/2026-12-11/title-14/part-158)
 > CHAPTER I—FEDERAL AVIATION ADMINISTRATION, DEPARTMENT OF TRANSPORTATION
 > SUBCHAPTER I—AIRPORTS
 
