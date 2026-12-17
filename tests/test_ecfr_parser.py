@@ -21,6 +21,7 @@ from far_aim.parsers import ecfr as parser
 FIXTURES = Path(__file__).parent / "fixtures" / "ecfr"
 SLICE_PATH = FIXTURES / "part-91-slice.xml"
 PART_234_PATH = FIXTURES / "part-234-slice.xml"
+PART_1206_PATH = FIXTURES / "part-1206.xml"
 
 SOURCE = {
     "provider": "ecfr",
@@ -969,3 +970,54 @@ def test_appendix_without_pending_amendment_carries_no_amendment_key(part91):
         for c in part91["children"]
         if c.get("document_type") == model.DOCUMENT_TYPE_APPENDIX
     )
+
+
+# ---------------------------------------------------------------------------
+# Part 1206 as rewritten in the 2026-12-11 issue (verbatim fixture)
+# ---------------------------------------------------------------------------
+
+
+@pytest.fixture(scope="module")
+def part1206():
+    root = ET.parse(PART_1206_PATH).getroot()
+    return parser.build_part_docs(root, SOURCE, {"1206"})["1206"]
+
+
+def _all_documents(node: dict):
+    for child in node.get("children", []):
+        if child.get("document_type") in (
+            model.DOCUMENT_TYPE_SECTION,
+            model.DOCUMENT_TYPE_APPENDIX,
+        ):
+            yield child
+        yield from _all_documents(child)
+        yield from child.get("sections", [])
+
+
+def test_section_head_with_glued_marker_parses_losslessly(part1206):
+    """`<HEAD>§1206.102   xxx</HEAD>` (no space after the section sign) parses
+    into the usual marker and number, and the lossless check accepts it."""
+    s = next(d for d in _all_documents(part1206) if d.get("section") == "1206.102")
+    assert (s["head_marker"], s["section"], s["heading"]) == ("§", "1206.102", "xxx")
+    assert s["amendment_notes"] == [
+        "Link to an amendment published at 91 FR 81383, Dec. 11, 2026."
+    ]
+
+
+def test_part_1206_appendix_amendment_links(part1206):
+    appendices = [
+        d
+        for d in _all_documents(part1206)
+        if d["document_type"] == model.DOCUMENT_TYPE_APPENDIX
+    ]
+    assert [a["amendment_notes"] for a in appendices] == [
+        ["Link to an amendment published at 91 FR 81387, Dec. 11, 2026."]
+    ] * 2
+
+
+def test_glued_marker_in_body_text_still_counted():
+    # The split applies to both word streams alike, so dropping a glued
+    # section sign from stored text is still caught.
+    assert parser._split_glued_markers(["see", "§1.1", "§§91.1", "§", "x§1"]) == [
+        "see", "§", "1.1", "§§", "91.1", "§", "x§1",
+    ]

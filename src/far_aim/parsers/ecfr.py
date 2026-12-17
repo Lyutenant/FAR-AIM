@@ -1521,9 +1521,27 @@ def _is_structural_join(token: str, designators: frozenset[str]) -> bool:
     )
 
 
+# A section-sign marker glued to its citation ("§1206.102", issue
+# 2026-12-11) is parsed into ``head_marker`` and ``section`` like the usual
+# "§ 1206.102"; the word streams split such a token the same way on both
+# sides, so body text keeps its own spelling and no § can go missing.
+_GLUED_MARKER_RE = re.compile(r"^(§§|§)(?=[0-9])")
+
+
+def _split_glued_markers(tokens: list[str]) -> list[str]:
+    out: list[str] = []
+    for token in tokens:
+        match = _GLUED_MARKER_RE.match(token)
+        if match:
+            out.extend([match.group(1), token[match.end():]])
+        else:
+            out.append(token)
+    return out
+
+
 def _verify_lossless(div5: ET.Element, doc: dict) -> None:
-    source = _word_counts(_flatten(div5, lenient=True).split())
-    built = _word_counts(_built_words(doc))
+    source = _word_counts(_split_glued_markers(_flatten(div5, lenient=True).split()))
+    built = _word_counts(_split_glued_markers(_built_words(doc)))
     if source == built:
         return
     missing = _multiset_subtract(source, built)
