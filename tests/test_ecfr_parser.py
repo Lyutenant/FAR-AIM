@@ -921,3 +921,51 @@ def test_notes_without_pending_amendment_carry_no_amendment_key(part91):
     assert "amendment_notes" not in part91["authority"]
     assert all("amendment_notes" not in n for n in part91["editorial_notes"])
 
+
+
+# ---------------------------------------------------------------------------
+# Pending-amendment XREF directly inside an appendix (issue 2026-12-11)
+# ---------------------------------------------------------------------------
+
+# Part 1206's "Appendix A to Subpart E of Part 1206" carried an XREF as a
+# direct child of its DIV9 in the 2026-12-11 issue, which stopped every
+# full-title parse. The XREF below copies the shape and wording of the
+# eCFR's pending-amendment pointers (part 234, issue 2026-09-03).
+_APPENDIX_XREF_TEMPLATE = """<ECFR><DIV1 N="14" TYPE="TITLE"><HEAD>Title 14</HEAD>
+<DIV3 N="V" TYPE="CHAPTER"><HEAD>CHAPTER V—TEST</HEAD>
+<DIV5 N="1206" TYPE="PART"><HEAD>PART 1206—TEST PART</HEAD>
+<DIV8 N="1206.100" TYPE="SECTION"><HEAD>§ 1206.100   Test section.</HEAD>
+<P>(a) Section text.</P>
+</DIV8>
+<DIV9 N="Appendix A to Subpart E of Part 1206" TYPE="APPENDIX">
+<HEAD>Appendix A to Subpart E of Part 1206—Test Appendix</HEAD>
+{xref}<P>Appendix text.</P>
+</DIV9></DIV5></DIV3></DIV1></ECFR>"""
+_APPENDIX_XREF = (
+    '<XREF ID="20261211" REFID="3" AMDINSN="1">'
+    "Link to an amendment published at 91 FR 70001, Dec. 11, 2026.</XREF>\n"
+)
+
+
+def _part_1206(xref: str) -> dict:
+    root = ET.fromstring(_APPENDIX_XREF_TEMPLATE.format(xref=xref))
+    return parser.build_part_docs(root, SOURCE)["1206"]
+
+
+def test_appendix_pending_amendment_link_kept_apart_from_text():
+    appendix = _appendix(_part_1206(_APPENDIX_XREF), "1206")
+    assert appendix["amendment_notes"] == [
+        "Link to an amendment published at 91 FR 70001, Dec. 11, 2026."
+    ]
+    assert [b["text"] for b in appendix["content"]] == ["Appendix text."]
+
+
+def test_appendix_without_pending_amendment_carries_no_amendment_key(part91):
+    # Present only when the source attaches an XREF, so no other appendix's
+    # canonical hash moves.
+    assert "amendment_notes" not in _appendix(_part_1206(""), "1206")
+    assert all(
+        "amendment_notes" not in c
+        for c in part91["children"]
+        if c.get("document_type") == model.DOCUMENT_TYPE_APPENDIX
+    )

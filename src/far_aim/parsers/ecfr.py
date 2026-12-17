@@ -1129,6 +1129,7 @@ def parse_appendix(div9: ET.Element, context: _Context, source: dict) -> dict:
     blocks: list[dict] = []
     citations: list[str] = []
     editorial_notes: list[dict] = []
+    amendment_notes: list[str] = []
     section_authority = None
     for child in div9:
         tag = child.tag
@@ -1174,11 +1175,17 @@ def parse_appendix(div9: ET.Element, context: _Context, source: dict) -> dict:
             citations.append(_flatten(child))
         elif tag == "SECAUTH":
             section_authority = _flatten(child)
+        elif tag == "XREF":
+            # A pending-amendment pointer ("Link to an amendment published
+            # at …"), first seen on part 1206's Appendix A to Subpart E in
+            # the 2026-12-11 issue. Kept apart from the appendix text as
+            # ``amendment_notes``, like a section's.
+            amendment_notes.append(_flatten(child))
         elif tag in ("EDNOTE", "EFFDNOT"):
             editorial_notes.append(_parse_hed_pspace(child, context_name))
         else:
             raise ParseError(f"{context_name}: unhandled element {tag!r} in APPENDIX")
-    return {
+    doc = {
         "id": model.appendix_id(TITLE_NUMBER, context.part or "?", n_attribute, heading),
         "document_type": model.DOCUMENT_TYPE_APPENDIX,
         "title_number": TITLE_NUMBER,
@@ -1193,6 +1200,11 @@ def parse_appendix(div9: ET.Element, context: _Context, source: dict) -> dict:
         "editorial_notes": editorial_notes,
         "source": source,
     }
+    # Present only when the source attaches one, so every other appendix's
+    # canonical hash is untouched by the grammar extension.
+    if amendment_notes:
+        doc["amendment_notes"] = amendment_notes
+    return doc
 
 
 # ---------------------------------------------------------------------------
@@ -1447,8 +1459,8 @@ def _built_child_words(node: dict, words: list[str]) -> None:
     elif kind == model.DOCUMENT_TYPE_APPENDIX:
         words.extend(node["heading"].split())
         for key in ("alternate_headings", "content", "citations", "section_authority",
-                    "editorial_notes"):
-            _doc_words(node[key], words)
+                    "amendment_notes", "editorial_notes"):
+            _doc_words(node.get(key), words)
     else:
         raise ParseError(f"unknown child node type {kind!r} during verification")
 
