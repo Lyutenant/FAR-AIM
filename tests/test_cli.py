@@ -1371,7 +1371,11 @@ def test_full_title_vault_build(tmp_path, capsys):
         _MANIFEST.parent.parent / "links" / "part1-definitions-gate.json", config.part1_gate_path
     )
     aim_state = manifest.sources["aim"]
-    expected_total = 6774  # + Home.md (Phase 7) and What Changed.md
+    # Counted from the canonical layer, so an accepted eCFR issue that adds
+    # or removes sections or appendices (part 1206 in 2026-12-11) does not
+    # break the gate; + Source Status, Home.md (Phase 7) and What Changed.md.
+    far_notes = _far_file_count(_NORMALIZED)
+    expected_total = far_notes + 3
     if aim_state.canonical_hash is not None:
         # The AIM layer and its archived figures ride along (Phase 4).
         aim_raw = _NORMALIZED.parent.parent / "raw" / "aim"
@@ -1424,7 +1428,7 @@ def test_full_title_vault_build(tmp_path, capsys):
     assert len(part_folders) == 226
     # Every part has an index note (Phase 3 exit criterion).
     assert all(any(p.name.startswith("Part ") for p in d.glob("*.md")) for d in part_folders)
-    assert len(list(far.rglob("*.md"))) + 3 == 6774  # + Source Status, Home, What Changed
+    assert len(list(far.rglob("*.md"))) == far_notes
     assert (far / "Title 14.md").exists()
     assert (config.vault_dir / "Source Status.md").exists()
     assert (config.vault_dir / "Home.md").exists()
@@ -1490,6 +1494,32 @@ def _aim_file_count(layer_dir) -> int:
         for section in doc.get("sections", []):
             notes += 1 + len(section["paragraphs"])
     return notes + len(aim_asset_hashes(docs)) + 1  # + asset ledger
+
+
+def _far_file_count(layer_dir) -> int:
+    """FAR notes under vault/FAR/: the Title 14 index, one index per part,
+    and one note per section and appendix."""
+    from far_aim.models import cfr as model
+
+    notes = 1  # Title 14.md
+
+    def visit(node: dict) -> None:
+        nonlocal notes
+        if node.get("document_type") in (
+            model.DOCUMENT_TYPE_SECTION,
+            model.DOCUMENT_TYPE_APPENDIX,
+        ):
+            notes += 1
+        for value in node.values():
+            if isinstance(value, list):
+                for item in value:
+                    if isinstance(item, dict):
+                        visit(item)
+
+    for path in layer_dir.glob("part-*.json"):
+        notes += 1  # Part NNN.md
+        visit(json.loads(path.read_text(encoding="utf-8")))
+    return notes
 
 
 def _acs_file_count(layer_dir) -> int:
