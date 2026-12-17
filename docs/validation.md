@@ -91,7 +91,10 @@ losslessly:
   published.
 - **Text integrity** — every part must pass a lossless-capture check (word
   multiset of the source subtree = word multiset of the built document).
-  The comparison is strict on whitespace tokens first; a residual mismatch
+  Both streams first split a section sign glued to a citation
+  (`§1206.102`, a section head in the 2026-12-11 issue) into `§` and the
+  number, the way the head parser stores it; the split is symmetric, so a
+  dropped `§` still fails. The comparison is strict on whitespace tokens first; a residual mismatch
   is accepted only when the word pieces still balance after splitting on
   the structural glyphs the parser legitimately reshapes — label
   parentheses, joining em/en dashes, range hyphens — **and** every residue
