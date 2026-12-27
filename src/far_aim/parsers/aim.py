@@ -92,6 +92,22 @@ _INLINE_TAGS = frozenset({"strong", "em", "sup", "sub", "span", "abbr", "b", "i"
 _XREF_PARAGRAPH_RE = re.compile(
     r"^(?:\./)?chap(?P<c>\d{1,2})_section_(?P<s>\d{1,2})\.html#(?P<p>\d{1,2}-\d{1,2}-\d{1,3})$"
 )
+# The 2026-12-24 edition's site template wraps each paragraph in its own
+# <article> whose id is a heading slug (cut at the FAA's length limit) plus
+# the paragraph number, ``c_general_1_1_1``; links name that id, and figure /
+# table links append ``__<slug>-fig_N`` / ``-tbl_N`` to it. The number alone
+# identifies the paragraph — the slug is FAA layout, checked only for shape —
+# but every such fragment must also be an element id on its page (checked
+# at resolution), so a stale or mistyped anchor still fails the parse.
+_ARTICLE_ANCHOR = r"c_[a-z0-9_]+?_(?P<ac>\d{1,2})_(?P<as>\d{1,2})_(?P<ap>\d{1,3})"
+_ARTICLE_ID_RE = re.compile(rf"^{_ARTICLE_ANCHOR}$")
+_XREF_ARTICLE_RE = re.compile(
+    rf"^(?:\./)?chap(?P<c>\d{{1,2}})_section_(?P<s>\d{{1,2}})\.html#(?P<anchor>{_ARTICLE_ANCHOR})$"
+)
+_XREF_ARTICLE_OBJECT_RE = re.compile(
+    rf"^(?:\./)?chap(?P<c>\d{{1,2}})_section_(?P<s>\d{{1,2}})\.html#(?P<anchor>{_ARTICLE_ANCHOR})"
+    r"__[a-z0-9_-]+$"
+)
 _XREF_SECTION_RE = re.compile(
     r"^(?:\./)?chap(?P<c>\d{1,2})_section_(?P<s>\d{1,2})\.html(?:#chap(?P=c)_section_(?P=s))?$"
 )
@@ -112,17 +128,23 @@ _EXTERNAL_SCHEMES = ("http://", "https://", "mailto:", "ftp://")
 
 
 def _paragraph_href(href: str, page: _Page | None = None) -> str | None:
-    """The paragraph number a ``chapN_section_M.html#N-M-K`` href denotes.
+    """The paragraph number a paragraph href denotes.
 
-    Returns None for any other href. A paragraph href whose fragment names a
+    Both anchor styles are understood: ``chapN_section_M.html#N-M-K`` (the
+    editions to 2026-07-09 Change 3) and the per-paragraph article id
+    ``chapN_section_M.html#c_<slug>_N_M_K`` (2026-12-24 onwards). Returns
+    None for any other href. A paragraph href whose fragment names a
     different chapter/section than its page is internally inconsistent — the
     link cannot mean both — and is rejected as malformed source rather than
     resolved to either reading.
     """
     match = _XREF_PARAGRAPH_RE.match(href)
-    if match is None:
+    if match is not None:
+        number = match.group("p")
+    elif (match := _XREF_ARTICLE_RE.match(href)) is not None:
+        number = f"{int(match.group('ac'))}-{int(match.group('as'))}-{int(match.group('ap'))}"
+    else:
         return None
-    number = match.group("p")
     fragment = model.PARAGRAPH_RE.match(number)
     assert fragment is not None
     if (int(fragment.group("chapter")), int(fragment.group("section"))) != (
@@ -132,6 +154,24 @@ def _paragraph_href(href: str, page: _Page | None = None) -> str | None:
         message = f"paragraph link {href!r} names a paragraph outside its own page"
         raise page.error(message) if page is not None else ParseError(message)
     return number
+
+
+_ANCHOR_HREF_RE = re.compile(r"^(?:\./)?chap\d{1,2}_section_\d{1,2}\.html#c_")
+
+
+def anchor_key(href: str) -> str:
+    """``./chap1_section_1.html#c_general_1_1_1`` → ``chap1_section_1.html#c_general_1_1_1``."""
+    return href[2:] if href.startswith("./") else href
+
+
+def _paragraph_object_href(href: str) -> str | None:
+    """The paragraph holding the figure or table a ``…#c_<slug>_N_M_K__…-fig_1`` href names."""
+    match = _XREF_ARTICLE_OBJECT_RE.match(href)
+    if match is None:
+        return None
+    return _paragraph_href(
+        f"chap{match.group('c')}_section_{match.group('s')}.html#{match.group('anchor')}"
+    )
 
 
 # ---------------------------------------------------------------------------
@@ -181,7 +221,13 @@ def _source_words(node: Node) -> list[str]:
             if isinstance(child, str):
                 parts.append(child)
             else:
-                boundary = child.tag in _BOUNDARY_TAGS
+                # A DITA phrase (``span.ph``) is inline text: the built text
+                # joins it to its neighbours (``<span class="ph">§91.144</span>(b)``
+                # reads ``§91.144(b)``, 2026-12-24 Explanation of Changes), so
+                # it must not split words here either.
+                boundary = child.tag in _BOUNDARY_TAGS and not (
+                    child.tag == "span" and child.has_class("ph")
+                )
                 if boundary:
                     parts.append(" ")
                 walk(child)
@@ -318,8 +364,48 @@ def _collect_blocks(container: Node, page: _Page) -> list[dict]:
     return blocks
 
 
+_DEPTH_CLASS_RE = re.compile(r"^depth-(?P<n>[1-6])$")
+
+
+def _authored_item(li: Node, page: _Page) -> tuple[str, Node]:
+    """Split an ``ol.authored-marker`` item into its marker text and its body.
+
+    The item's first child (after whitespace) must be ``span.li-number``
+    holding the marker the FAA wrote (``1.``); the rest is the item body.
+    """
+    body = Node("li", dict(li.attrs), None)
+    marker: str | None = None
+    for child in li.children:
+        if marker is None:
+            if isinstance(child, str):
+                if child.strip():
+                    raise page.error("authored list item text before its number")
+                continue
+            if not (child.tag == "span" and child.has_class("li-number")):
+                raise page.error("authored list item without a leading li-number")
+            parts: list[str] = []
+            _inline(child, page, parts)
+            marker = normalize_text("".join(parts))
+            if not marker:
+                raise page.error("authored list item with an empty li-number")
+            continue
+        body.children.append(child)
+    if marker is None:
+        raise page.error("authored list item without a leading li-number")
+    return marker, body
+
+
 def _list_block(ol: Node, page: _Page) -> dict:
     level = next((_LIST_LEVELS[c] for c in ol.classes if c in _LIST_LEVELS), None)
+    authored = "authored-marker" in ol.classes
+    if authored:
+        # 2026-12-24 onwards: a list whose markers the FAA wrote as text
+        # (``span.li-number``), not CSS-generated by level. The marker is
+        # stored verbatim on each item; ``depth-N`` gives the nesting level.
+        depths = [m for c in ol.classes if (m := _DEPTH_CLASS_RE.match(c))]
+        if level is not None or len(depths) != 1:
+            raise page.error(f"authored-marker list without exactly one depth: {ol.classes!r}")
+        level = int(depths[0].group("n"))
     if level is None:
         raise page.error(f"ordered list without a level class: {ol.classes!r}")
     # Markers are derived from level and position (CSS convention) and are
@@ -338,7 +424,11 @@ def _list_block(ol: Node, page: _Page) -> dict:
             raise page.error(f"unexpected <{child.tag}> inside <ol>")
         if "value" in child.attrs:
             raise page.error("list item with unsupported numbering control 'value'")
-        items.append({"blocks": _collect_blocks(child, page)})
+        if authored:
+            marker, body = _authored_item(child, page)
+            items.append({"marker": marker, "blocks": _collect_blocks(body, page)})
+        else:
+            items.append({"blocks": _collect_blocks(child, page)})
     block: dict = {"type": "list", "level": level, "items": items}
     html_type = ol.get("type")
     if html_type:
@@ -396,6 +486,7 @@ def _figure_block(figure: Node, page: _Page) -> dict:
     number: str | None = None
     title: str | None = None
     image: dict | None = None
+    tables: list[dict] | None = None
     for child in figure.children:
         if isinstance(child, str):
             if child.strip():
@@ -409,8 +500,29 @@ def _figure_block(figure: Node, page: _Page) -> dict:
             image = _image_block(child, page)
         elif child.tag == "br":
             continue
+        elif child.tag == "div" and child.has_class("div") and tables is None:
+            # 2026-12-24 onwards: a figure that is a set of tables (FIG
+            # 5-4-12, FIG 7-1-22) wraps them in one ``div.div``.
+            tables = []
+            for inner in child.children:
+                if isinstance(inner, str):
+                    if inner.strip():
+                        raise page.error("text directly inside a figure's table wrapper")
+                    continue
+                if inner.tag == "table":
+                    tables.append(_table_block(inner, page))
+                elif inner.tag == "div" and inner.has_class("table-scroll-box"):
+                    tables.extend(_block(inner, page))  # tables only (checked there)
+                else:
+                    raise page.error(f"unexpected <{inner.tag}> inside a figure's table wrapper")
+            if not tables:
+                raise page.error("figure table wrapper without a table")
         else:
             raise page.error(f"unexpected <{child.tag}> inside <figure>")
+    if tables is not None:
+        if image is not None:
+            raise page.error("figure with both an image and tables")
+        return {"type": "figure", "number": number, "title": title, "blocks": tables}
     if image is None:
         raise page.error("figure without an image")
     return {
@@ -508,6 +620,10 @@ def _block(node: Node, page: _Page) -> list[dict]:
         return _paragraph_blocks(node, page)
     if tag == "div" and node.has_class("p"):
         return _paragraph_blocks(node, page)
+    if tag == "div" and node.has_class("div"):
+        # 2026-12-24 onwards: a generic DITA ``div`` wrapping a paragraph's
+        # text (AIM 9-1-2 puts one inside its ``p.p``); read as that text.
+        return _paragraph_blocks(node, page)
     if tag == "div" and node.has_class("table-scroll-box"):
         blocks: list[dict] = []
         for child in node.children:
@@ -560,6 +676,87 @@ def _conbody(root: Node, page: _Page) -> Node:
     )
 
 
+def _is_paragraph_article(node: Node) -> bool:
+    return node.tag == "article" and node.has_class("nested1")
+
+
+def _section_body(root: Node, page: _Page, chapter: int, section: int) -> Node:
+    """The section's content as one body: section preamble, then each paragraph.
+
+    Editions to 2026-07-09 Change 3 put the whole section in one
+    ``div.conbody``: the preamble, then each paragraph's ``h4`` title
+    followed by its blocks. From 2026-12-24 the FAA template keeps the
+    section's own (usually empty) ``div.conbody`` and wraps every paragraph
+    in ``article.nested1`` — exactly its ``h4`` title and its own
+    ``div.conbody`` — whose id is the paragraph's link anchor. Both read as
+    the same sequence, so the newer layout is flattened into the older one
+    here; every wrapper is checked (nothing else in it, id agreeing with the
+    paragraph number) so no source text can fall outside the flattened body.
+    """
+    articles = root.find_all(_is_paragraph_article)
+    if not articles:
+        return _conbody(root, page)
+    section_article = _single(
+        root,
+        page,
+        lambda n: n.tag == "article" and n.has_class("nested0"),
+        "section article",
+    )
+    expected_id = f"chap{chapter}_section_{section}"
+    if section_article.get("id") != expected_id:
+        raise page.error(
+            f"section article id {section_article.get('id')!r} is not {expected_id!r}"
+        )
+    body = Node("div", {"class": "body conbody"}, None)
+    seen_body = False
+    for child in section_article.children:
+        if isinstance(child, str):
+            if child.strip():
+                raise page.error("text outside the section body")
+            continue
+        if child.tag in {"h1", "h2"} and not seen_body and not body.children:
+            continue  # titles, checked by the caller
+        if child.tag == "div" and child.has_class("conbody") and not seen_body:
+            seen_body = True
+            body.children.extend(child.children)
+            continue
+        if not _is_paragraph_article(child) or not seen_body:
+            raise page.error(
+                f"unexpected <{child.tag}> (class={child.get('class')!r}) in section article"
+            )
+        anchor = child.get("id") or ""
+        anchor_match = _ARTICLE_ID_RE.match(anchor)
+        parts = [c for c in child.children if not (isinstance(c, str) and not c.strip())]
+        if (
+            len(parts) != 2
+            or not isinstance(parts[0], Node)
+            or parts[0].tag != "h4"
+            or not isinstance(parts[1], Node)
+            or parts[1].tag != "div"
+            or not parts[1].has_class("conbody")
+        ):
+            raise page.error(f"paragraph article {anchor!r} is not a title plus one body")
+        title, content = parts
+        number = (
+            None
+            if anchor_match is None
+            else f"{int(anchor_match.group('ac'))}-{int(anchor_match.group('as'))}"
+            f"-{int(anchor_match.group('ap'))}"
+        )
+        if number is None or number != title.get("id"):
+            raise page.error(
+                f"paragraph article id {anchor!r} does not name paragraph {title.get('id')!r}"
+            )
+        body.children.append(title)
+        body.children.extend(content.children)
+    if root.find_all(lambda n: n.tag == "div" and n.has_class("conbody")) and not seen_body:
+        raise page.error("section article has no section body")
+    nested = [a for a in articles if a.parent is None or a.parent is not section_article]
+    if nested:
+        raise page.error("paragraph article outside the section article")
+    return body
+
+
 @dataclass
 class SectionPage:
     chapter: int
@@ -570,6 +767,7 @@ class SectionPage:
     paragraphs: list[dict]  # partial paragraph docs (no source/hash yet)
     refs: list[dict]  # references owned by the section-level content
     source_words: list[str]
+    anchors: frozenset[str] = frozenset()  # every element id on the page
 
 
 def parse_section_page(name: str, html: str, figure_hashes: dict[str, str]) -> SectionPage:
@@ -606,7 +804,7 @@ def parse_section_page(name: str, html: str, figure_hashes: dict[str, str]) -> S
         )
         heading = _heading_text(h1, page)
 
-    body = _conbody(root, page)
+    body = _section_body(root, page, chapter, section)
     source_words = _source_words(body)
     content: list[dict] = []
     paragraphs: list[dict] = []
@@ -688,6 +886,7 @@ def parse_section_page(name: str, html: str, figure_hashes: dict[str, str]) -> S
         paragraphs=paragraphs,
         refs=content_refs,
         source_words=source_words,
+        anchors=frozenset(n.get("id") for n in root.iter() if n.get("id")),
     )
 
 
@@ -996,6 +1195,8 @@ def _block_words(blocks: list[dict], out: list[str]) -> None:
             out.extend(_words(block["text"]))
         elif kind == "list":
             for item in block["items"]:
+                if "marker" in item:
+                    out.extend(_words(item["marker"]))
                 _block_words(item["blocks"], out)
         elif kind == "note":
             out.extend(_words(block["title"]))
@@ -1004,6 +1205,7 @@ def _block_words(blocks: list[dict], out: list[str]) -> None:
             for key in ("number", "title"):
                 if block.get(key):
                     out.extend(_words(block[key]))
+            _block_words(block.get("blocks", []), out)
         elif kind == "image":
             continue
         elif kind == "table":
@@ -1062,7 +1264,22 @@ def _resolve_refs(refs: list[dict], known_ids: set[str], owner: str = "") -> lis
         seen.add((href, ref["text"]))
         target: str | None = None
         entry: dict = {"text": ref["text"], "target": None, "source": {"href": href}}
+        # A 2026-12-24-style fragment must name an element of its page.
+        if (
+            _ANCHOR_HREF_RE.match(href)
+            and REQUIRE_RESOLVED_REFERENCES
+            and anchor_key(href) not in known_ids
+        ):
+            raise ParseError(
+                f"{owner}: link {href!r} ({ref['text']!r}) names an anchor its page "
+                "does not have; corpus is broken or incomplete"
+            )
         if (number := _paragraph_href(href)) is not None:
+            target = model.paragraph_id(number)
+        elif (number := _paragraph_object_href(href)) is not None:
+            # A figure or table inside a paragraph (2026-12-24 onwards): the
+            # canonical model holds figures and tables in their paragraph,
+            # so the link targets that paragraph; the href stays provenance.
             target = model.paragraph_id(number)
         elif m := _XREF_SECTION_RE.match(href):
             target = model.section_id(int(m.group("c")), int(m.group("s")))
@@ -1155,8 +1372,9 @@ def build_aim_docs(snapshot_dir: Path, metadata: dict, source: dict) -> dict[str
     known_ids: set[str] = set()
     for chapter in chapters:
         known_ids.add(model.chapter_id(chapter))
-    for (chapter, section), (_, parsed) in sections.items():
+    for (chapter, section), (page_name, parsed) in sections.items():
         known_ids.add(model.section_id(chapter, section))
+        known_ids.update(f"{page_name}#{anchor}" for anchor in parsed.anchors)
         for para in parsed.paragraphs:
             if para["id"] in known_ids:
                 raise ParseError(f"duplicate paragraph id {para['id']}")
