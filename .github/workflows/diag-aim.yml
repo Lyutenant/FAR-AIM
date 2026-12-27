@@ -1,0 +1,41 @@
+# TEMPORARY diagnostic (2026-12-27): dump the new FAA AIM/PCG editions
+# (effective 2026-12-24) into the job log. Delete this branch when done.
+name: diag aim 2026-12-24
+
+on:
+  push:
+    branches: [claude/diag-aim-2026-12-24]
+
+permissions:
+  contents: read
+
+jobs:
+  diag:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: |
+          python -m venv .venv
+          .venv/bin/python -m pip install -e ".[dev]"
+      - name: Fetch AIM and PCG
+        run: |
+          .venv/bin/far-aim fetch aim
+          .venv/bin/far-aim fetch pcg
+      - name: Try parsers
+        run: |
+          .venv/bin/far-aim parse aim || true
+          .venv/bin/far-aim parse pcg || true
+      - name: Dump HTML (tar.gz, base64)
+        run: |
+          cd data/raw
+          find aim pcg -type f \( -name '*.html' -o -name '*.json' \) | sort > /tmp/list.txt
+          wc -l /tmp/list.txt
+          tar czf /tmp/pages.tgz -T /tmp/list.txt
+          sha256sum /tmp/pages.tgz
+          echo "BEGIN-PAGES-B64"
+          base64 -w 2000 /tmp/pages.tgz
+          echo "END-PAGES-B64"
