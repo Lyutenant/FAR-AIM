@@ -32,7 +32,4 @@ jobs:
       - name: Vault diff summary
         if: always()
         run: |
-          git status --short | head -50
-          git diff --stat | tail -5
-          git diff -- "vault/What Changed.md" | head -150
           .venv/bin/python .github/workflows/diag-compare.py 60

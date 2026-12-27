@@ -2,6 +2,7 @@
 import re
 import subprocess
 import sys
+from pathlib import Path
 
 TYPO = str.maketrans({"’": "'", "‘": "'", "−": "-", "‐": "-", "–": "-", "—": "-", "“": '"', "”": '"', "\xa0": " "})
 
@@ -13,11 +14,13 @@ def official(text: str) -> str:
 
 
 changed = subprocess.run(
-    ["git", "diff", "--name-only", "--", "vault/AIM", "vault/PCG"], capture_output=True, text=True
-).stdout.split()
+    ["git", "-c", "core.quotepath=off", "diff", "--name-only", "-z", "--", "vault/AIM", "vault/PCG"],
+    capture_output=True,
+    text=True,
+).stdout.split("\0")
 typo, real = [], []
 for path in changed:
-    if not path.endswith(".md"):
+    if not path.endswith(".md") or not Path(path).exists():
         continue
     old = subprocess.run(["git", "show", f"HEAD:{path}"], capture_output=True, text=True).stdout
     new = open(path, encoding="utf-8").read()
@@ -27,4 +30,9 @@ print(f"wording changes: {len(real)}")
 for path in real:
     print("WORDING", path)
 for path in real[: int(sys.argv[1]) if len(sys.argv) > 1 else 40]:
-    subprocess.run(["git", "--no-pager", "diff", "--word-diff=plain", "-U0", "--", path])
+    out = subprocess.run(
+        ["git", "--no-pager", "diff", "--word-diff=plain", "-U0", "--", path],
+        capture_output=True,
+        text=True,
+    ).stdout
+    print("\n".join(line for line in out.splitlines() if "[-" in line or "{+" in line)[:3000])
