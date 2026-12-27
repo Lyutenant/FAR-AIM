@@ -130,6 +130,17 @@ def _words(text: str) -> list[str]:
     return text.split()
 
 
+def _is_inline_span(node: Node) -> bool:
+    """A span that is plain text in the 2026-12-24 template.
+
+    ``span.ph`` is a DITA phrase; ``span.pcg-tag`` holds a term's bracketed
+    qualifier (``<span class="pcg-tag icao">[ICAO]</span>``), which earlier
+    editions wrote as plain text inside the ``dfn`` — the ``[ICAO]`` text is
+    kept either way, so term ids do not move.
+    """
+    return node.has_class("ph") or node.has_class("pcg-tag")
+
+
 def _flat_inline(node: Node, what: str, *, allow_anchor: bool = True) -> str:
     """Flattened inline text of ``node``'s children (chrome stripped)."""
     parts: list[str] = []
@@ -147,7 +158,7 @@ def _collect_inline(node: Node, what: str, out: list[str], *, allow_anchor: bool
             _collect_inline(child, what, out, allow_anchor=allow_anchor)
         elif child.tag == "span" and child.has_class("sr-only"):
             continue  # screen-reader chrome, not glossary content
-        elif child.tag == "a" and allow_anchor:
+        elif child.tag == "span" and _is_inline_span(child) or child.tag == "a" and allow_anchor:
             _collect_inline(child, what, out, allow_anchor=allow_anchor)
         else:
             raise ParseError(
@@ -181,7 +192,9 @@ def _source_words(node: Node) -> list[str]:
             elif child.tag == "span" and child.has_class("sr-only"):
                 continue
             else:
-                boundary = child.tag in _BOUNDARY_TAGS
+                boundary = child.tag in _BOUNDARY_TAGS and not (
+                    child.tag == "span" and _is_inline_span(child)
+                )
                 if boundary:
                     parts.append(" ")
                 walk(child)
@@ -264,7 +277,17 @@ def _content_article(root: Node, page: _Page) -> Node:
     )
 
 
-def _sub_list(ol: Node, page: _Page) -> dict:
+def _sub_list(ol: Node, page: _Page, hoisted: list[dict] | None = None) -> dict:
+    """A ``glossary-sub-list``; items are flat text, optionally with a nested list.
+
+    From the 2026-12-24 edition an item may hold a nested
+    ``ol.glossary-sub-list-2`` (kept as the item's ``list``), NOTE/REFERENCE
+    boxes (``aside.glossary-note``, kept as its ``notes``) and its own
+    ``See``/``Refer to`` rows (``p.glossary-cross-reference``). Reference rows
+    are never rendered in the official text — they feed See Also /
+    References — so a row found inside an item is appended to ``hoisted``
+    and the caller places it right after the list, keeping document order.
+    """
     style = (ol.get("type") or "").strip()
     if style not in ("a", "1"):
         raise page.error(f"glossary sub-list with unsupported type {style!r}")
@@ -281,7 +304,42 @@ def _sub_list(ol: Node, page: _Page) -> dict:
             raise page.error(f"unexpected <{child.tag}> inside a glossary sub-list")
         if "value" in child.attrs:
             raise page.error("list item with unsupported numbering control 'value'")
-        items.append({"text": _flat_inline(child, page.name)})
+        text_node = Node("li", dict(child.attrs), None)
+        nested: dict | None = None
+        notes: list[dict] = []
+        structured = False  # a nested list, note or row seen: no more item text
+        for part in child.children:
+            if isinstance(part, Node) and part.tag == "ol" and part.has_class("glossary-sub-list"):
+                if nested is not None or notes:
+                    raise page.error("glossary list item with a nested list after another block")
+                if hoisted is None:
+                    raise page.error("nested glossary sub-list where none is allowed")
+                nested = _sub_list(part, page, hoisted)
+                structured = True
+            elif isinstance(part, Node) and part.tag == "aside" and part.has_class("glossary-note"):
+                if nested is not None or hoisted is None:
+                    raise page.error("glossary note inside a list item where none is allowed")
+                notes.append(_aside_note(part, page))
+                structured = True
+            elif (
+                isinstance(part, Node)
+                and part.tag == "p"
+                and part.has_class("glossary-cross-reference")
+            ):
+                if hoisted is None:
+                    raise page.error("cross-reference inside a list where none is allowed")
+                hoisted.append(_cross_reference_row(part, page))
+                structured = True
+            elif structured and not (isinstance(part, str) and not part.strip()):
+                raise page.error("glossary list item text after a nested block")
+            else:
+                text_node.children.append(part)
+        item: dict = {"text": _flat_inline(text_node, page.name)}
+        if notes:
+            item["notes"] = notes
+        if nested is not None:
+            item["list"] = nested
+        items.append(item)
     return {"type": "list", "style": style, "items": items}
 
 
@@ -524,7 +582,11 @@ def parse_letter_page(name: str, html: str) -> tuple[str, list[dict], list[str]]
             if child.strip():
                 raise page.error("text directly inside the content article")
             continue
-        if child.tag == "p" and child.has_class("CLASS_12"):
+        # The letter heading: ``p.CLASS_12`` to 2026-07-09 Change 3,
+        # ``h1.pcg-letter-heading`` from the 2026-12-24 edition.
+        if (child.tag == "p" and child.has_class("CLASS_12")) or (
+            child.tag == "h1" and child.has_class("pcg-letter-heading")
+        ):
             if letter is not None:
                 raise page.error("letter page with two letter headings")
             letter = _flat_inline(child, page.name)
@@ -563,12 +625,22 @@ def parse_letter_page(name: str, html: str) -> tuple[str, list[dict], list[str]]
             builder.add(_cross_reference_row(child, page))
         elif child.tag == "p" and (child.has_class("CLASS_20") or child.has_class("CLASS_23")):
             builder.add(_parenthetical_reference(_flat_inline(child, page.name), page))
-        elif child.tag == "p" and (child.has_class("CLASS_19") or child.has_class("CLASS_22")):
+        elif child.tag == "p" and (
+            child.has_class("CLASS_19")
+            or child.has_class("CLASS_22")
+            # 2026-12-24 onwards: definition text after a sub-list or entry
+            # ("Types of icing are:") and the "OR" between duplicate entries.
+            or child.has_class("glossary-definition-continued")
+            or child.has_class("glossary-or")
+        ):
             builder.add({"type": "text", "text": _flat_inline(child, page.name)})
         elif child.tag == "p" and child.has_class("CLASS_4"):
             builder.add(_italic_note(child, page))
         elif child.tag == "ol" and child.has_class("glossary-sub-list"):
-            builder.add(_sub_list(child, page))
+            hoisted: list[dict] = []
+            builder.add(_sub_list(child, page, hoisted))
+            for row in hoisted:
+                builder.add(row)
         elif child.tag == "aside" and child.has_class("glossary-note"):
             builder.add(_aside_note(child, page))
         else:
@@ -672,6 +744,9 @@ def _block_words(blocks: list[dict], out: list[str]) -> None:
         elif kind == "list":
             for item in block["items"]:
                 out.extend(_words(item["text"]))
+                _block_words(item.get("notes", []), out)
+                if "list" in item:
+                    _block_words([item["list"]], out)
         elif kind == "note":
             if block.get("label"):
                 out.extend(_words(block["label"]))

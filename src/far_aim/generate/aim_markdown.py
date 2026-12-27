@@ -113,7 +113,7 @@ def _render_list(block: dict, asset_prefix: str) -> list[str]:
     for index, item in enumerate(block["items"]):
         # The marker sits inside ``**…**`` so it can never open a Markdown
         # list of its own; left unescaped, ``1.`` stays readable in the source.
-        marker = f"**{list_marker(level, index)}**"
+        marker = f"**{item.get('marker') or list_marker(level, index)}**"
         blocks = item["blocks"]
         if blocks and blocks[0]["type"] == "text":
             head = f"{marker} {text_md(blocks[0]['text'])}"
@@ -153,12 +153,17 @@ def _caption(number: str | None, title: str | None) -> list[str]:
     return parts
 
 
-def _render_figure(block: dict) -> list[str]:
+def _render_figure(block: dict, asset_prefix: str = "../assets", nested: bool = False) -> list[str]:
     caption_parts = _caption(block.get("number"), block.get("title"))
-    image = block["image"]
     chunks = []
     if caption_parts:
         chunks.append(" ".join(caption_parts))
+    if "blocks" in block:
+        # A figure made of tables (2026-12-24 onwards): caption, then each table.
+        for table in block["blocks"]:
+            chunks.extend(_render_table(table, asset_prefix, nested))
+        return chunks
+    image = block["image"]
     chunks.append(_embed(image["source"]["src"], block.get("title") or image.get("alt") or ""))
     return chunks
 
@@ -250,7 +255,7 @@ def _html_blocks(blocks: list[dict], asset_prefix: str) -> str:
         elif kind == "list":
             items = []
             for index, item in enumerate(block["items"]):
-                marker = html_escape(list_marker(block["level"], index))
+                marker = html_escape(item.get("marker") or list_marker(block["level"], index))
                 inner = _html_blocks(item["blocks"], asset_prefix)
                 if inner.startswith("<p>"):
                     inner = f"<p><b>{marker}</b> " + inner[len("<p>") :]
@@ -365,6 +370,9 @@ def render_aim_blocks(
         if kind == "note":
             chunks.extend(_render_note(block, asset_prefix, nested))
             continue
+        if kind == "figure":
+            chunks.extend(_render_figure(block, asset_prefix, nested))
+            continue
         renderer = _RENDERERS.get(kind)
         if renderer is None:
             raise BuildError(f"no renderer for AIM block type {kind!r}")
@@ -375,7 +383,6 @@ def render_aim_blocks(
 _RENDERERS = {
     "text": _render_text,
     "heading": _render_heading,
-    "figure": _render_figure,
     "image": _render_image,
 }
 
@@ -405,6 +412,8 @@ def collect_text(blocks: list[dict]) -> Iterator[str]:
                 yield block["number"]
             if block.get("title"):
                 yield block["title"]
+            if kind == "figure":
+                yield from collect_text(block.get("blocks", []))
             if kind == "table":
                 for rows in (block["header_rows"], block["rows"], block["foot_rows"]):
                     for row in rows:
@@ -418,7 +427,10 @@ def collect_asset_names(blocks: list[dict], out: set[str]) -> None:
     for block in blocks:
         kind = block["type"]
         if kind == "figure":
-            out.add(asset_name(block["image"]["source"]["src"]))
+            if "blocks" in block:
+                collect_asset_names(block["blocks"], out)
+            else:
+                out.add(asset_name(block["image"]["source"]["src"]))
         elif kind == "image":
             out.add(asset_name(block["source"]["src"]))
         elif kind == "list":
