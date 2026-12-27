@@ -5,7 +5,7 @@ name: Upstream sync (accept mass change, 2026-12-24 editions)
 
 on:
   push:
-    branches: [claude/diag-aim-2026-12-24]
+    branches: [claude/sync-aim-2026-12-24]
 
 permissions:
   contents: write
