@@ -4,9 +4,9 @@ type: "glossary"
 term: "URGENCY [ICAO]"
 letter: "U"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:cbd50e7ec31639a2db9c30486911c24e1103be1ed81c157e9ecbd18917bc6853"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:1c4d5933db15e9296501a417e7c1c5af45ab7b8968543879b727ab1aaff9b226"
 generated: true
 title: "URGENCY [ICAO]"
 aliases:
@@ -20,8 +20,8 @@ cssclasses:
 # URGENCY \[ICAO]
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-u.html#URGENCY)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-u.html#pcg-urgency-icao)
 
 ## Official Text
 
-URGENCY \[ICAO]- A condition concerning the safety of an aircraft or other vehicle, or of person on board or in sight, but which does not require immediate assistance.
+URGENCY \[ICAO]– A condition concerning the safety of an aircraft or other vehicle, or of person on board or in sight, but which does not require immediate assistance.

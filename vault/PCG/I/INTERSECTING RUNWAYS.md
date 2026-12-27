@@ -4,9 +4,9 @@ type: "glossary"
 term: "INTERSECTING RUNWAYS"
 letter: "I"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:f699da989b98ded1411c52396887f3fb7d33d14bbbeb843df03ffe96a4f66048"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:00e42b11ae45ab0c72fb25006d241028bcfa043e52cb891ec6cedf51b3a183de"
 generated: true
 title: "INTERSECTING RUNWAYS"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # INTERSECTING RUNWAYS
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-i.html#INTERSECTING_RUNWAYS)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-i.html#pcg-intersecting-runways)
 
 ## Official Text
 
-INTERSECTING RUNWAYS- Two or more runways which cross or meet within their lengths.
+INTERSECTING RUNWAYS– Two or more runways which cross or meet within their lengths.
 
 ## See Also
 

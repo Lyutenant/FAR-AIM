@@ -4,9 +4,9 @@ type: "glossary"
 term: "TODA"
 letter: "T"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:67bf9cd4fecd500f0a7cbbe4cf4d8381bed2c7a9e556c789b397f86871557d8e"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:6971a09098598a1f887de6d55b1fa838bf78a6fdc4ef861ed21a531d5d47013c"
 generated: true
 title: "TODA"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # TODA
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#TODA)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#pcg-toda)
 
 ## Official Text
 
-TODA-
+TODA– –
 
 ## See Also
 

@@ -5,9 +5,9 @@ citation: "AIM Chapter 5, Section 3"
 chapter: 5
 section: 3
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:3ddcc1ba84579ccc0e5083443fbfbc6f76021ff9c80bc09e9a9d6a65454475cb"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:bdab6fdb5e8e191b55b9b026aa190b3448a13d5b48e6f6cf23a25496c041b34f"
 generated: true
 title: "En Route Procedures"
 aliases:
@@ -21,7 +21,7 @@ cssclasses:
 # AIM Chapter 5, Section 3 — En Route Procedures
 
 > [!info] Source
-> FAA Aeronautical Information Manual, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_3.html)
+> FAA Aeronautical Information Manual, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_3.html)
 
 ## Paragraphs
 

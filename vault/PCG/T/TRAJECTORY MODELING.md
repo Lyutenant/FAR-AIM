@@ -4,9 +4,9 @@ type: "glossary"
 term: "TRAJECTORY MODELING"
 letter: "T"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:42f773547e65ca5679bf6fc404943c7bbcf08a63d27e5c19990bba93ad04fb4f"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:e365ce551225a67d0666485e8a5c8c54f3b4162f9e43e981c971232aca0c5f19"
 generated: true
 title: "TRAJECTORY MODELING"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # TRAJECTORY MODELING
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#TRAJECTORY_MODELING)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#pcg-trajectory-modeling)
 
 ## Official Text
 
-TRAJECTORY MODELING- The automated process of calculating a trajectory.
+TRAJECTORY MODELING– The automated process of calculating a trajectory.

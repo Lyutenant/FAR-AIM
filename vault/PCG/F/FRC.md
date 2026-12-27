@@ -4,9 +4,9 @@ type: "glossary"
 term: "FRC"
 letter: "F"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:779c67ae9851bcbcec04d386208fe6103a63bc4263245010d9ccb909dd88a021"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:3ecfa9952723498df8b2e530521ac98280fcb34c6d572e8033147cd8321c7f56"
 generated: true
 title: "FRC"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # FRC
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-f.html#FRC)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-f.html#pcg-frc)
 
 ## Official Text
 
-FRC-
+FRC–
 
 ## See Also
 

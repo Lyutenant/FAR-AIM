@@ -4,9 +4,9 @@ type: "glossary"
 term: "ABORT"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:7ad157d3b8b9a91cdefe83de23fd50142ebbfd513754e34b14756a4d65ad7432"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:cd9a8288d7a065280c6449343a26bdfa0f730724a3a6f982930312bd017ea4bd"
 generated: true
 title: "ABORT"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # ABORT
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#ABORT)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-abort)
 
 ## Official Text
 
-ABORT- To terminate a preplanned aircraft maneuver; e.g., an aborted takeoff.
+ABORT– To terminate a preplanned aircraft maneuver; e.g., an aborted takeoff.

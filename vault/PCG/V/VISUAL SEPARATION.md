@@ -4,9 +4,9 @@ type: "glossary"
 term: "VISUAL SEPARATION"
 letter: "V"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:808458f638ca8a778e4967b7fcfe18ab59a68b0220af3f24d8ae46663d3625c6"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:c5e6c076b59a4f0bb073bb0a20ac5dad402c06b012cf6dbebf8a07aba3806744"
 generated: true
 title: "VISUAL SEPARATION"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # VISUAL SEPARATION
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-v.html#VISUAL_SEPARATION)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-v.html#pcg-visual-separation)
 
 ## Official Text
 
-VISUAL SEPARATION- A means employed by ATC to separate aircraft in terminal areas and en route airspace in the NAS. There are two ways to effect this separation:
+VISUAL SEPARATION– A means employed by ATC to separate aircraft in terminal areas and en route airspace in the NAS. There are two ways to effect this separation:
 
 - **a.** The tower controller sees the aircraft involved and issues instructions, as necessary, to ensure that the aircraft avoid each other.
 

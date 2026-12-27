@@ -4,9 +4,9 @@ type: "glossary"
 term: "HAL"
 letter: "H"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:a764a8de244483cd732c70ce5f365d4e1d40e0b8654bcce4f60d8139ffa2fc89"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:eeff13dea2a8408f1096819b809aea35a2bc08b47098b7b98a18171802a3d891"
 generated: true
 title: "HAL"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # HAL
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-h.html#HAL)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-h.html#pcg-hal)
 
 ## Official Text
 
-HAL-
+HAL–
 
 ## See Also
 

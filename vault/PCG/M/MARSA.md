@@ -4,9 +4,9 @@ type: "glossary"
 term: "MARSA"
 letter: "M"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:e8590f5c8744737f5c5ee5ea5e52aaca09959f27f476a711d18844e77b518ec3"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:00e65a3f0c1eeab29585b2a8c35323e61f8235726fba407b3d80599a017ffe5f"
 generated: true
 title: "MARSA"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # MARSA
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-m.html#MARSA)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-m.html#pcg-marsa)
 
 ## Official Text
 
-MARSA-
+MARSA–
 
 ## See Also
 

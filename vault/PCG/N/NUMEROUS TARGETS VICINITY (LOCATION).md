@@ -4,9 +4,9 @@ type: "glossary"
 term: "NUMEROUS TARGETS VICINITY (LOCATION)"
 letter: "N"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:a09774843f5a0d3ea8396f563d401e54182bbf7b13c20df4d14d109b21234624"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:e6d593baa6fc3364d34d580131ddf01068859174b9863769038381522a75f431"
 generated: true
 title: "NUMEROUS TARGETS VICINITY (LOCATION)"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # NUMEROUS TARGETS VICINITY (LOCATION)
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-n.html#NUMEROUS_TARGETS_VICINITY_LOCATION)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-n.html#pcg-numerous-targets-vicinity-location)
 
 ## Official Text
 
-NUMEROUS TARGETS VICINITY (LOCATION)- A traffic advisory issued by ATC to advise pilots that targets on the radar scope are too numerous to issue individually.
+NUMEROUS TARGETS VICINITY (LOCATION)– A traffic advisory issued by ATC to advise pilots that targets on the radar scope are too numerous to issue individually.
 
 ## See Also
 

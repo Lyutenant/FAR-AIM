@@ -5,9 +5,9 @@ citation: "AIM Chapter 1, Section 2"
 chapter: 1
 section: 2
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:4df9816e9bed12fb79f897aefa4de046031d4ec7a0452e850d5f29cdb70a54fe"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:3d20aea2ba77c85f9b8e8916d92c526698f89ae2e5277347f85928b9bbef9047"
 generated: true
 title: "Performance-Based Navigation (PBN) and Area Navigation (RNAV)"
 aliases:
@@ -21,7 +21,7 @@ cssclasses:
 # AIM Chapter 1, Section 2 — Performance-Based Navigation (PBN) and Area Navigation (RNAV)
 
 > [!info] Source
-> FAA Aeronautical Information Manual, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_2.html)
+> FAA Aeronautical Information Manual, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_2.html)
 
 ## Paragraphs
 

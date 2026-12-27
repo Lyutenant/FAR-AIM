@@ -4,9 +4,9 @@ type: "glossary"
 term: "INSTRUMENT APPROACH PROCEDURE"
 letter: "I"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:5cf2977a22a86d9f377b1c13c8a49ef24fd3eeae08719d9fe08fc7863ae66097"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:de579ec40f45696f6e85978b7a5acef5484bb1b62447d5827f4d97869f960d37"
 generated: true
 title: "INSTRUMENT APPROACH PROCEDURE"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # INSTRUMENT APPROACH PROCEDURE
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-i.html#INSTRUMENT_APPROACH_PROCEDURE)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-i.html#pcg-instrument-approach-procedure)
 
 ## Official Text
 
-INSTRUMENT APPROACH PROCEDURE- A series of predetermined maneuvers for the orderly transfer of an aircraft under instrument flight conditions from the beginning of the initial approach to a landing or to a point from which a landing may be made visually. It is prescribed and approved for a specific airport by competent authority.
+INSTRUMENT APPROACH PROCEDURE– A series of predetermined maneuvers for the orderly transfer of an aircraft under instrument flight conditions from the beginning of the initial approach to a landing or to a point from which a landing may be made visually. It is prescribed and approved for a specific airport by competent authority.
 
 - **a.** U.S. civil standard instrument approach procedures are approved by the FAA as prescribed under 14 CFR part 97 and are available for public use.
 

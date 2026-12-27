@@ -4,9 +4,9 @@ type: "glossary"
 term: "TERMINAL AREA"
 letter: "T"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:c531537203283689a0224b16863976b1e69214541b44886ca9238b024bd74580"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:f7c43fbaf56197e0f64072780815864e989a50e6464cec83734eac440d5487ea"
 generated: true
 title: "TERMINAL AREA"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # TERMINAL AREA
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#TERMINAL_AREA)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#pcg-terminal-area)
 
 ## Official Text
 
-TERMINAL AREA- A general term used to describe airspace in which approach control service or airport traffic control service is provided.
+TERMINAL AREA– A general term used to describe airspace in which approach control service or airport traffic control service is provided.

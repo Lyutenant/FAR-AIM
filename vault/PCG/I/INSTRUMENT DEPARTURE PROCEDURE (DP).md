@@ -4,9 +4,9 @@ type: "glossary"
 term: "INSTRUMENT DEPARTURE PROCEDURE (DP)"
 letter: "I"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:d444b7fe59a47520d804e53655707c173d615840862395af45fe6eece87c8a5b"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:c1fde620823dc8da013de6a5e1cd1a3ed3989f501f5eaab1a6196b1b7c229668"
 generated: true
 title: "INSTRUMENT DEPARTURE PROCEDURE (DP)"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # INSTRUMENT DEPARTURE PROCEDURE (DP)
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-i.html#INSTRUMENT_DEPARTURE_PROCEDURE_DP)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-i.html#pcg-instrument-departure-procedure-dp)
 
 ## Official Text
 
-INSTRUMENT DEPARTURE PROCEDURE (DP)- A preplanned instrument flight rule (IFR) departure procedure published for pilot use, in graphic or textual format, that provides obstruction clearance from the terminal area to the appropriate en route structure. There are two types of DP, Obstacle Departure Procedure (ODP), printed either textually or graphically, and, Standard Instrument Departure (SID), which is always printed graphically.
+INSTRUMENT DEPARTURE PROCEDURE (DP)– A preplanned instrument flight rule (IFR) departure procedure published for pilot use, in graphic or textual format, that provides obstruction clearance from the terminal area to the appropriate en route structure. There are two types of DP, Obstacle Departure Procedure (ODP), printed either textually or graphically, and, Standard Instrument Departure (SID), which is always printed graphically.
 
 ## See Also
 

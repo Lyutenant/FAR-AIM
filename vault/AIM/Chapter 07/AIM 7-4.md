@@ -5,9 +5,9 @@ citation: "AIM Chapter 7, Section 4"
 chapter: 7
 section: 4
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:73f300dd7f2d4a9538999f7445f6829fdf6f46aad5f04f156709d238f2c06e29"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:c2bb268ecf95651e175329cdc0059282f4ef582442281bf4777b93cf70fefde6"
 generated: true
 title: "Wake Turbulence"
 tags:
@@ -19,7 +19,7 @@ cssclasses:
 # AIM Chapter 7, Section 4 — Wake Turbulence
 
 > [!info] Source
-> FAA Aeronautical Information Manual, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_4.html)
+> FAA Aeronautical Information Manual, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_4.html)
 
 ## Paragraphs
 

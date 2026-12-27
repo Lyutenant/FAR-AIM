@@ -4,9 +4,9 @@ type: "glossary"
 term: "ADVISORY SERVICE"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:20ea6d6a0048b73231f8ba3d5d7ed112c1da0efa290015e3daba1a7e19d28665"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:56f088fecfebd0fdd178b9207cd4260845d14e356526facca3df94f5a703e32d"
 generated: true
 title: "ADVISORY SERVICE"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # ADVISORY SERVICE
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#ADVISORY_SERVICE)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-advisory-service)
 
 ## Official Text
 
-ADVISORY SERVICE- Advice and information provided by a facility to assist pilots in the safe conduct of flight and aircraft movement.
+ADVISORY SERVICE– Advice and information provided by a facility to assist pilots in the safe conduct of flight and aircraft movement.
 
 ## See Also
 

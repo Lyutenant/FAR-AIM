@@ -4,9 +4,9 @@ type: "glossary"
 term: "LANDING SEQUENCE"
 letter: "L"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:54b78d0d312ffb66c13d37c4b13009ec6f5394f2529bc75657b9bd38c64b86a1"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:45f26e5c3c1a0f8cd78149c36b674b622014a19140f94cfae4c918c91c53bf09"
 generated: true
 title: "LANDING SEQUENCE"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # LANDING SEQUENCE
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-l.html#LANDING_SEQUENCE)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-l.html#pcg-landing-sequence)
 
 ## Official Text
 
-LANDING SEQUENCE- The order in which aircraft are positioned for landing.
+LANDING SEQUENCE– The order in which aircraft are positioned for landing.
 
 ## See Also
 

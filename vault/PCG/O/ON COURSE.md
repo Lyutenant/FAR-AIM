@@ -4,9 +4,9 @@ type: "glossary"
 term: "ON COURSE"
 letter: "O"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:ad53429c1b8326d8a3ac3d2914fdfae5610aa64f606921352007e6c9fda0dcb9"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:6b0475a0f6812bcfa411d97fc009de0f4c0b3a566baa72f9cafcd37a63aca142"
 generated: true
 title: "ON COURSE"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # ON COURSE
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-o.html#ON_COURSE)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-o.html#pcg-on-course)
 
 ## Official Text
 
-ON COURSE-
+ON COURSE–
 
 - **a.** Used to indicate that an aircraft is established on the route centerline.
 
@@ -30,4 +30,4 @@ ON COURSE-
 
 ## See Also
 
-- [[ON-COURSE INDICATION|ON‐COURSE INDICATION]]
+- [[ON-COURSE INDICATION|ON-COURSE INDICATION]]

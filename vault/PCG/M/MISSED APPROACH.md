@@ -4,9 +4,9 @@ type: "glossary"
 term: "MISSED APPROACH"
 letter: "M"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:bbffe12916a69d5aa424867ce2fe0240b040596095fe99dc9787118897e347ed"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:fb49d1c8a0a1511c2e69ee61d048a57dd58ce8722087e4b7cf8750e1510c3a57"
 generated: true
 title: "MISSED APPROACH"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # MISSED APPROACH
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-m.html#MISSED_APPROACH)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-m.html#pcg-missed-approach)
 
 ## Official Text
 
-MISSED APPROACH-
+MISSED APPROACH–
 
 - **a.** A maneuver conducted by a pilot when an instrument approach cannot be completed to a landing. The route of flight and altitude are shown on instrument approach procedure charts. A pilot executing a missed approach prior to the Missed Approach Point (MAP) must continue along the final approach to the MAP.
 

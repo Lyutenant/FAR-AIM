@@ -4,9 +4,9 @@ type: "glossary"
 term: "GPD"
 letter: "G"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:50215c7fdcfa021b674514bb6e909d4e5a9a6315f5b9e57d0edcc858d04309a2"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:d62d66a9efb7869a18302e1a83ef7506e137fdf4982ddb79cb96deaf4a2b5040"
 generated: true
 title: "GPD"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # GPD
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-g.html#GPD)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-g.html#pcg-gpd)
 
 ## Official Text
 
-GPD-
+GPD–
 
 ## See Also
 

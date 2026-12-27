@@ -4,9 +4,9 @@ type: "glossary"
 term: "CIRCLING APPROACH"
 letter: "C"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:b3669176678e352cd662cc3866f73eb39bcb7b04ee883272bd3bc2db35641679"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:01b3f183d3a6432984cc825685b306217ea1a5af48fe6a2f161d4ac4403d7c97"
 generated: true
 title: "CIRCLING APPROACH"
 tags:
@@ -18,12 +18,12 @@ cssclasses:
 # CIRCLING APPROACH
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html#CIRCLING_APPROACH)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html#pcg-circling-approach)
 
 ## Official Text
 
-CIRCLING APPROACH-
+CIRCLING APPROACH–
 
 ## See Also
 
-- [[CIRCLE-TO-LAND MANEUVER|CIRCLE‐TO‐LAND MANEUVER]]
+- [[CIRCLE-TO-LAND MANEUVER|CIRCLE-TO-LAND MANEUVER]]

@@ -4,9 +4,9 @@ type: "glossary"
 term: "ESTIMATED ELAPSED TIME [ICAO]"
 letter: "E"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:c7b9f4c974bd5e5c82adacf4da0028c1b8aeb7f379305af63d261b9263dbdc21"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:3a7ba7854ce494a23515f75d2c0d9310f38a0117db251c332e4a610a966f1abb"
 generated: true
 title: "ESTIMATED ELAPSED TIME [ICAO]"
 aliases:
@@ -20,11 +20,11 @@ cssclasses:
 # ESTIMATED ELAPSED TIME \[ICAO]
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-e.html)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-e.html#pcg-estimated-elapsed-time-icao)
 
 ## Official Text
 
-ESTIMATED ELAPSED TIME \[ICAO]- The estimated time required to proceed from one significant point to another.
+ESTIMATED ELAPSED TIME \[ICAO]– The estimated time required to proceed from one significant point to another.
 
 ## See Also
 

@@ -4,9 +4,9 @@ type: "glossary"
 term: "CAT"
 letter: "C"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:6c1732b6085c11c2a5d4be81ae9d88ad7fe3a0a73eed273cbe6678df8df68bac"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:1383c58eb8e253fd42c67ca0b6b6957b32932e191516188eb33b2e1211378b7b"
 generated: true
 title: "CAT"
 tags:
@@ -18,12 +18,12 @@ cssclasses:
 # CAT
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html#CAT)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html#pcg-cat)
 
 ## Official Text
 
-CAT-
+CAT–
 
 ## See Also
 
-- CLEAR‐AIR TURBULENCE
+- [[CLEAR AIR TURBULENCE (CAT)|CLEAR AIR TURBULENCE (CAT)]]

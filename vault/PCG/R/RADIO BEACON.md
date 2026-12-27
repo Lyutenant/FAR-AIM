@@ -4,9 +4,9 @@ type: "glossary"
 term: "RADIO BEACON"
 letter: "R"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:bf3a87800820d57fce4b59c5748d53560f599f137288679e741926547bf99968"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:b0337e5d0d2cb0dbb654acb0b830605a584d4f5895feac675162f5a342b9059d"
 generated: true
 title: "RADIO BEACON"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # RADIO BEACON
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#RADIO_BEACON)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#pcg-radio-beacon)
 
 ## Official Text
 
-RADIO BEACON-
+RADIO BEACON–
 
 ## See Also
 

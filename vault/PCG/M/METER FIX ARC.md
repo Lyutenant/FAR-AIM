@@ -4,9 +4,9 @@ type: "glossary"
 term: "METER FIX ARC"
 letter: "M"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:630ed2c27eb1041b7c4063ce6f0c713308e6f240cca827f6525b8b96fedefa56"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:1b258b8a8213e6f9adaa7ccaa4ac945d2f588c10ff31255a44580249cee30ec0"
 generated: true
 title: "METER FIX ARC"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # METER FIX ARC
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-m.html#METER_FIX_ARC)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-m.html#pcg-meter-fix-arc)
 
 ## Official Text
 
-METER FIX ARC- A semicircle, equidistant from a meter fix, usually in low altitude relatively close to the meter fix, used to help TBFM/ERAM calculate a meter time, and determine appropriate sector meter list assignments for aircraft not on an established arrival route or assigned a meter fix.
+METER FIX ARC– A semicircle, equidistant from a meter fix, usually in low altitude relatively close to the meter fix, used to help TBFM/ERAM calculate a meter time, and determine appropriate sector meter list assignments for aircraft not on an established arrival route or assigned a meter fix.

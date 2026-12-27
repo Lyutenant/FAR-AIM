@@ -4,9 +4,9 @@ type: "aim_chapter"
 citation: "AIM Chapter 0"
 chapter: 0
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:261b9b69b4ecd6faeafc6d0e50c2b507bb520b61a34bf7b620fd8fa31b87b360"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:ca4984d80cc73c1b6c61c7ebd679080c566c3920526f3ed11a92f4d0009d0f44"
 generated: true
 title: "General Information"
 aliases:
@@ -18,7 +18,7 @@ tags:
 # AIM Chapter 0 — General Information
 
 > [!info] Source
-> FAA Aeronautical Information Manual, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap_0.html)
+> FAA Aeronautical Information Manual, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap_0.html)
 
 ## Contents
 

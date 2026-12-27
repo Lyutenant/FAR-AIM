@@ -4,9 +4,9 @@ type: "glossary"
 term: "RADAR TRAFFIC INFORMATION SERVICE"
 letter: "R"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:55d8c8451f31199a1bcc4a4f49d1933c45fb86dcb8cf74b55cf0e83cf48c7850"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:503ce7daea2b585ae086423adb70f5f09e6ab79c29b0aee8b79fc66992a03516"
 generated: true
 title: "RADAR TRAFFIC INFORMATION SERVICE"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # RADAR TRAFFIC INFORMATION SERVICE
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#RADAR_TRAFFIC_INFORMATION_SERVICE)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#pcg-radar-traffic-information-service)
 
 ## Official Text
 
-RADAR TRAFFIC INFORMATION SERVICE-
+RADAR TRAFFIC INFORMATION SERVICE–
 
 ## See Also
 

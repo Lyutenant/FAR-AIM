@@ -4,9 +4,9 @@ type: "glossary"
 term: "UAM"
 letter: "U"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:2949ee73cc58cf316955e5c40ce5c8ab677b68b4cda1ce6d13e78849284f2579"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:e810bdfdc4e572aa49edaf916b59d4d91038c474bed6a55caf9a5ef572aedeb8"
 generated: true
 title: "UAM"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # UAM
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-u.html#UAM)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-u.html#pcg-uam)
 
 ## Official Text
 
-UAM-
+UAM–
 
 ## See Also
 

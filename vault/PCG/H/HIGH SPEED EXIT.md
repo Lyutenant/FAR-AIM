@@ -4,9 +4,9 @@ type: "glossary"
 term: "HIGH SPEED EXIT"
 letter: "H"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:87052cc5e7de68fa20ac28c4165b3ec7d78e6ba56cf14972ae71fc24d27b2e3b"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:40cdd0e13337ad03327613797828c5410196c3cb553ca76fe81394268653dce2"
 generated: true
 title: "HIGH SPEED EXIT"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # HIGH SPEED EXIT
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-h.html#HIGH_SPEED_EXIT)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-h.html#pcg-high-speed-exit)
 
 ## Official Text
 
-HIGH SPEED EXIT-
+HIGH SPEED EXIT–
 
 ## See Also
 

@@ -4,9 +4,9 @@ type: "glossary"
 term: "VOR TEST SIGNAL"
 letter: "V"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:a80c228c1bbaf1883ad158f764c74f7bedf4af95b4b30ec1cb0cca9ca5f1bac9"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:879870804af10d640477d932ccf0ae78489741cca39b7e69a059b85b936915ff"
 generated: true
 title: "VOR TEST SIGNAL"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # VOR TEST SIGNAL
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-v.html#VOR_TEST_SIGNAL)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-v.html#pcg-vor-test-signal)
 
 ## Official Text
 
-VOR TEST SIGNAL-
+VOR TEST SIGNAL–
 
 ## See Also
 

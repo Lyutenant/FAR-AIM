@@ -4,9 +4,9 @@ type: "glossary"
 term: "SN"
 letter: "S"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:fceb7e45c04704d550f54c9bb3eccd1c97eb28d99f8043ca9c57f049fd5239e3"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:5e8ecd57880b9a75fd9ab6804c22d199ad136d659bb0838dc9f0f675c0160d0d"
 generated: true
 title: "SN"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # SN
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-s.html#SN)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-s.html#pcg-sn)
 
 ## Official Text
 
-SN-
+SN–
 
 ## See Also
 

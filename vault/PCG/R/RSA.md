@@ -4,9 +4,9 @@ type: "glossary"
 term: "RSA"
 letter: "R"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:0bf5ec8a593769d5f927a1919445f9ba028d8d68fbc118ec2cb476b18bae1b5e"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:c04627f9fe298de8578286461080f15b7175a4209bbb9764de4d31507ebe6ec4"
 generated: true
 title: "RSA"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # RSA
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#RSA)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#pcg-rsa)
 
 ## Official Text
 
-RSA-
+RSA–
 
 ## See Also
 

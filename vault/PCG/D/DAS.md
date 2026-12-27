@@ -4,9 +4,9 @@ type: "glossary"
 term: "DAS"
 letter: "D"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:bef503f07a80b705947c438487611f8675fa69d94d887ef78980a36119e3a3b2"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:6a8ca9f61133533b9ee651f7a2a3795b4eb3273e9f59560b6a6bf22c4de45e5d"
 generated: true
 title: "DAS"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # DAS
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-d.html#DAS)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-d.html#pcg-das)
 
 ## Official Text
 
-DAS-
+DAS–
 
 ## See Also
 

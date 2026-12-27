@@ -4,9 +4,9 @@ type: "glossary"
 term: "TRANSPONDER"
 letter: "T"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:271c035fe17d1bc07b66853084ddfd17dad0264a0d5d524cb15e78765d306fa9"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:4137cf0241310e2f85bccbf52c9953e13de8fea957ce701910f08e0f4a4c0380"
 generated: true
 title: "TRANSPONDER"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # TRANSPONDER
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#TRANSPONDER)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#pcg-transponder)
 
 ## Official Text
 
-TRANSPONDER- The airborne radar beacon receiver/transmitter portion of the Air Traffic Control Radar Beacon System (ATCRBS) which automatically receives radio signals from interrogators on the ground, and selectively replies with a specific reply pulse or pulse group only to those interrogations being received on the mode to which it is set to respond.
+TRANSPONDER– The airborne radar beacon receiver/transmitter portion of the Air Traffic Control Radar Beacon System (ATCRBS) which automatically receives radio signals from interrogators on the ground, and selectively replies with a specific reply pulse or pulse group only to those interrogations being received on the mode to which it is set to respond.
 
 ## See Also
 

@@ -4,9 +4,9 @@ type: "glossary"
 term: "AIRCRAFT [ICAO]"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:4f2ce9bc5926ef23935a9cfc5601edab2be098c8405ff053318f1b6581e3b777"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:b6f813f00730070b09d04eb376d290bc92f6bf869cd617c17f6873063045a890"
 generated: true
 title: "AIRCRAFT [ICAO]"
 aliases:
@@ -20,8 +20,8 @@ cssclasses:
 # AIRCRAFT \[ICAO]
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#AIRCRAFT)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-aircraft-icao)
 
 ## Official Text
 
-AIRCRAFT \[ICAO]- Any machine that can derive support in the atmosphere from the reactions of the air other than the reactions of the air against the earth's surface.
+AIRCRAFT \[ICAO]– Any machine that can derive support in the atmosphere from the reactions of the air other than the reactions of the air against the earth's surface.

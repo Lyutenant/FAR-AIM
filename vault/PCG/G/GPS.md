@@ -4,9 +4,9 @@ type: "glossary"
 term: "GPS"
 letter: "G"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:2ddeaf208fcc4ee192ba5b9900c89403cf7d7ab472f470c89c62a5de4045d9ee"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:db9597afa5e82f985fed3c4c8322ab2c04bf5ff23802566a92deb88bf4a7011f"
 generated: true
 title: "GPS"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # GPS
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-g.html#GPS)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-g.html#pcg-gps)
 
 ## Official Text
 
-GPS-
+GPS–
 
 ## See Also
 

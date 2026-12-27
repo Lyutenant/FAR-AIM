@@ -4,9 +4,9 @@ type: "glossary"
 term: "CRUISING ALTITUDE"
 letter: "C"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:b73a214d6ef62f1043ea48224b538b77cdc4a8e1943fbfd118d4e75dc9018933"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:af2ecfb46e9f4a00188c27a598cf26e26b33e25635b42bedfb3be809094ca289"
 generated: true
 title: "CRUISING ALTITUDE"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # CRUISING ALTITUDE
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html#CRUISING_ALTITUDE)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html#pcg-cruising-altitude)
 
 ## Official Text
 
-CRUISING ALTITUDE- An altitude or flight level maintained during en route level flight. This is a constant altitude and should not be confused with a cruise clearance.
+CRUISING ALTITUDE– An altitude or flight level maintained during en route level flight. This is a constant altitude and should not be confused with a cruise clearance.
 
 ## See Also
 

@@ -4,9 +4,9 @@ type: "glossary"
 term: "FMA"
 letter: "F"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:8be58891a0b0f3b32eb0ca274b1ae57639a59d502029a79b4be4d4a3bb61e83f"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:4e4c908f10b250a0401494ab9f1b843da8b1edfe9d9d81ff0e5ecd4cc9f37727"
 generated: true
 title: "FMA"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # FMA
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-f.html#FMA)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-f.html#pcg-fma)
 
 ## Official Text
 
-FMA-
+FMA–
 
 ## See Also
 

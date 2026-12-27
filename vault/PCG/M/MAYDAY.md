@@ -4,9 +4,9 @@ type: "glossary"
 term: "MAYDAY"
 letter: "M"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:e2961280ffc236df8bed92b0f4c2ff35eece29bdeea18c4250375d9bce59ac03"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:21295d117f7b8898ec623752e57bab03d98247c084c17d318bc46fc07c1c31cf"
 generated: true
 title: "MAYDAY"
 tags:
@@ -18,15 +18,15 @@ cssclasses:
 # MAYDAY
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-m.html#MAYDAY)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-m.html#pcg-mayday)
 
 ## Official Text
 
-MAYDAY- The international radiotelephony distress signal. When repeated three times, it indicates imminent and grave danger and that immediate assistance is requested.
+MAYDAY– The international radiotelephony distress signal. When repeated three times, it indicates imminent and grave danger and that immediate assistance is requested.
 
 ## See Also
 
-- [[PAN-PAN|PAN‐PAN]]
+- [[PAN-PAN|PAN-PAN]]
 
 ## References
 

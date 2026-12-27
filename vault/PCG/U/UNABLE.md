@@ -4,9 +4,9 @@ type: "glossary"
 term: "UNABLE"
 letter: "U"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:e98fa228d7a8eb2b58bbe2971e4b19ec05f9b9d80ef3c8821083fd7327893242"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:4f5c33801e5a745d3c0b49f597949044cf66a1371c8d976ad71c9fea0f4aa658"
 generated: true
 title: "UNABLE"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # UNABLE
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-u.html#UNABLE)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-u.html#pcg-unable)
 
 ## Official Text
 
-UNABLE- Indicates inability to comply with a specific instruction, request, or clearance.
+UNABLE– Indicates inability to comply with a specific instruction, request, or clearance.

@@ -4,9 +4,9 @@ type: "glossary"
 term: "AIRBORNE DELAY"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:e88491b8517a717535e92d88dfd9cb3616a4a7ee639b24e12be029428c7a2f0d"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:df109948ee77392e9663bc4ef79b4704fdee52af1da10e25fd9212a120ef19b6"
 generated: true
 title: "AIRBORNE DELAY"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # AIRBORNE DELAY
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#AIRBORNE_DELAY)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-airborne-delay)
 
 ## Official Text
 
-AIRBORNE DELAY- Amount of delay to be encountered in airborne holding.
+AIRBORNE DELAY– Amount of delay to be encountered in airborne holding.

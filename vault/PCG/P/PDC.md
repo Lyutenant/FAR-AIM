@@ -4,9 +4,9 @@ type: "glossary"
 term: "PDC"
 letter: "P"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:c87927c986ffcb9b15a1f09e652becbebecdf8975ecfc4afb1473a93b7280403"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:fdb96ad1a5a0f04499c276b8bd671050e67a9f46e31636c1acffd22e88d1b751"
 generated: true
 title: "PDC"
 tags:
@@ -18,12 +18,12 @@ cssclasses:
 # PDC
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-p.html#PDC)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-p.html#pcg-pdc)
 
 ## Official Text
 
-PDC-
+PDC–
 
 ## See Also
 
-- [[PRE-DEPARTURE CLEARANCE|PRE-DEPARTURE CLEARANCE]]
+- [[PRE-DEPARTURE CLEARANCE|PRE–DEPARTURE CLEARANCE]]

@@ -4,9 +4,9 @@ type: "glossary"
 term: "ATC PREFERRED ROUTES"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:331f9eb4025ce09689f8c51baf6f404958d47e3deb98ad81745f5277c95875e6"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:1f0466c6efa8a92c056c8b4c8d05e90c9732779fea262033681e78fa1d2e605a"
 generated: true
 title: "ATC PREFERRED ROUTES"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # ATC PREFERRED ROUTES
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#ATC_PREFERRED_ROUTES)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-atc-preferred-routes)
 
 ## Official Text
 
-ATC PREFERRED ROUTES- Preferred routes that are not automatically applied by Host.
+ATC PREFERRED ROUTES– Preferred routes that are not automatically applied by Host.

@@ -4,9 +4,9 @@ type: "glossary"
 term: "SAR"
 letter: "S"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:29695f2822f1eb9893765a75edb0c35bfe657f49685b80786df7b1c0999bc1d0"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:f750e571989cdaf987324a5ef8e721e7447e66c6fc13cc3e32bec611e37a2421"
 generated: true
 title: "SAR"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # SAR
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-s.html#SAR)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-s.html#pcg-sar)
 
 ## Official Text
 
-SAR-
+SAR–
 
 ## See Also
 

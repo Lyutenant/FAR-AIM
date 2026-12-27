@@ -4,9 +4,9 @@ type: "glossary"
 term: "APB"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:0018d2c2fa5e68cd78288ac8644f6f7cadcea8b17d621aeb37f86050e9ecfa57"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:07293dc6ccfb4ee52f89705813eee199790359de358b0ad4cad81f2fe85b510a"
 generated: true
 title: "APB"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # APB
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#APB)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-apb)
 
 ## Official Text
 
-APB-
+APB–
 
 ## See Also
 

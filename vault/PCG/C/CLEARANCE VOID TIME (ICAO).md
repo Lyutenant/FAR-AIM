@@ -4,9 +4,9 @@ type: "glossary"
 term: "CLEARANCE VOID TIME [ICAO]"
 letter: "C"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:e0e69dd822d319f45689db0e66115b8b3919f88962498fafc8bd1bfdfa7d17d1"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:05aa249e659deb6c777e794b0074b51c004a58f5a1208a2016b8d94ed54e2762"
 generated: true
 title: "CLEARANCE VOID TIME [ICAO]"
 aliases:
@@ -20,8 +20,8 @@ cssclasses:
 # CLEARANCE VOID TIME \[ICAO]
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html#pcg-clearance-void-time-icao)
 
 ## Official Text
 
-CLEARANCE VOID TIME \[ICAO]- A time specified by an air traffic control unit at which a clearance ceases to be valid unless the aircraft concerned has already taken action to comply therewith.
+CLEARANCE VOID TIME \[ICAO]– A time specified by an air traffic control unit at which a clearance ceases to be valid unless the aircraft concerned has already taken action to comply therewith.

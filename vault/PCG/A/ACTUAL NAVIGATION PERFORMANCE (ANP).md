@@ -4,9 +4,9 @@ type: "glossary"
 term: "ACTUAL NAVIGATION PERFORMANCE (ANP)"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:6a268b28e427ca558f30607e8a2b8897956269cb5efbba9028f015d53f658c02"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:463fae3d28f34ea968d09290a77e17fd2fc276d0cf444c05f5038e9173a5a7df"
 generated: true
 title: "ACTUAL NAVIGATION PERFORMANCE (ANP)"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # ACTUAL NAVIGATION PERFORMANCE (ANP)
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#ACTUAL_NAVIGATION_PERFORMANCE_ANP)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-actual-navigation-performance-anp)
 
 ## Official Text
 
-ACTUAL NAVIGATION PERFORMANCE (ANP)-
+ACTUAL NAVIGATION PERFORMANCE (ANP)–
 
 ## See Also
 

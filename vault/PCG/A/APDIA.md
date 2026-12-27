@@ -4,9 +4,9 @@ type: "glossary"
 term: "APDIA"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:23db9d8f0cc2ceebc0b733dba5cabe73e3ab6b8146fc2ed1ced09e487008eff7"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:c598f4fcddc137e818ba0c2158db649a11bcf9020e6e23fa444e092dd8ae395c"
 generated: true
 title: "APDIA"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # APDIA
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#APDIA)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-apdia)
 
 ## Official Text
 
-APDIA-
+APDIA–
 
 ## See Also
 

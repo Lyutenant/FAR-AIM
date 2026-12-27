@@ -4,9 +4,9 @@ type: "glossary"
 term: "CPL [ICAO]"
 letter: "C"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:313a307aaa31452b7ddc8079af858804276f1618817e7badfae88f3e48a7d532"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:f9eb82e0d1d5e6df33da207c499c6f6dce39c38026e8179f20e6461f58dddff7"
 generated: true
 title: "CPL [ICAO]"
 aliases:
@@ -20,11 +20,11 @@ cssclasses:
 # CPL \[ICAO]
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html#pcg-cpl-icao)
 
 ## Official Text
 
-CPL \[ICAO]-
+CPL \[ICAO]–
 
 ## See Also
 

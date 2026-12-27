@@ -4,9 +4,9 @@ type: "glossary"
 term: "AERIAL REFUELING"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:9d7ab123d6b5454f1ce75503c8c19cea5eee274c010d31566bdf9f21da6925f8"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:edf22a55ede0e6d86143aeff2e52d0d5fffb145b28f96503780aed4d953b9319"
 generated: true
 title: "AERIAL REFUELING"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # AERIAL REFUELING
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#AERIAL_REFUELING)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-aerial-refueling)
 
 ## Official Text
 
-AERIAL REFUELING- A procedure used by the military to transfer fuel from one aircraft to another during flight.
+AERIAL REFUELING– A procedure used by the military to transfer fuel from one aircraft to another during flight.
 
 ## References
 

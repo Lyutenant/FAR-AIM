@@ -4,9 +4,9 @@ type: "glossary"
 term: "DCT"
 letter: "D"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:f4b0d530d73d6608e198b25f8608de25c11a70e74fe79714129c329f5195a5b7"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:c3f76e3e678cc042ce1c6602a137bf6d9e605319a94db4402f87c83d31a13b76"
 generated: true
 title: "DCT"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # DCT
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-d.html#DCT)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-d.html#pcg-dct)
 
 ## Official Text
 
-DCT-
+DCT–
 
 ## See Also
 

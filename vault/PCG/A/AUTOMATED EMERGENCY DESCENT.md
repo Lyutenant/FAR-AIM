@@ -4,9 +4,9 @@ type: "glossary"
 term: "AUTOMATED EMERGENCY DESCENT"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:e0c783bf3a7735934b227e778768acf90817fe1f3b794012126e6174bfa4689e"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:090a899e1810fcf116857c9f935f35817a6e7f28520241261ed3f6ff29027737"
 generated: true
 title: "AUTOMATED EMERGENCY DESCENT"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # AUTOMATED EMERGENCY DESCENT
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#AUTOMATED_EMERGENCY_DESCENT)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-automated-emergency-descent)
 
 ## Official Text
 
-AUTOMATED EMERGENCY DESCENT-
+AUTOMATED EMERGENCY DESCENT–
 
 ## See Also
 

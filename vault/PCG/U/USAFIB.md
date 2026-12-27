@@ -4,9 +4,9 @@ type: "glossary"
 term: "USAFIB"
 letter: "U"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:48492c4e1d0d408a3521c8a4607dc9ec97e4f0a2c5e448c7aaf78935a70b61ac"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:45119275206904bfc6702833a9db48d72489589a5b0594f4cbe69f0e58153484"
 generated: true
 title: "USAFIB"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # USAFIB
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-u.html#USAFIB)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-u.html#pcg-usafib)
 
 ## Official Text
 
-USAFIB-
+USAFIB–
 
 ## See Also
 

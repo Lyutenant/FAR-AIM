@@ -4,9 +4,9 @@ type: "glossary"
 term: "ADIZ"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:588978da83e50f9e11d754d738f74bbf5bb617cdee66b2ce907f0dbe82137cd3"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:8868eae22aa0ab8f2d2b8f6089d99078952ed4fab25fc985e3737c70fa92298e"
 generated: true
 title: "ADIZ"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # ADIZ
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#ADIZ)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-adiz)
 
 ## Official Text
 
-ADIZ-
+ADIZ–
 
 ## See Also
 

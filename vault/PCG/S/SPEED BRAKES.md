@@ -4,9 +4,9 @@ type: "glossary"
 term: "SPEED BRAKES"
 letter: "S"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:af4b2c6d9baad4a75f7b3f4064955e8a28c45435abc7c45da4da046c50a439c7"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:200ddfb60a67fa0321a95f4226abdc61ad964503dc821c747c171a4850cf9217"
 generated: true
 title: "SPEED BRAKES"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # SPEED BRAKES
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-s.html#SPEED_BRAKES)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-s.html#pcg-speed-brakes)
 
 ## Official Text
 
-SPEED BRAKES- Moveable aerodynamic devices on aircraft that reduce airspeed during descent and landing.
+SPEED BRAKES– Moveable aerodynamic devices on aircraft that reduce airspeed during descent and landing.

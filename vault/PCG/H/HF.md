@@ -4,9 +4,9 @@ type: "glossary"
 term: "HF"
 letter: "H"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:c730c1917d21e51a784b716e210e5b833f9de25d0ff588b86bd5bb2ef1845aa1"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:8b8f66239852483058e99afceed16ea8fd627cde589e1629ee0c618385ca87ae"
 generated: true
 title: "HF"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # HF
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-h.html#HF)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-h.html#pcg-hf)
 
 ## Official Text
 
-HF-
+HF–
 
 ## See Also
 

@@ -4,9 +4,9 @@ type: "glossary"
 term: "INSTRUMENT APPROACH"
 letter: "I"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:d4efb687a3a40fb8daafda05f06be75df5b116f7eb818992158cbaa300a179d9"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:c2bc7e2a3e06fc7e393dba6342ead2243361822dcfe16047b0b34c8c53c35059"
 generated: true
 title: "INSTRUMENT APPROACH"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # INSTRUMENT APPROACH
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-i.html#INSTRUMENT_APPROACH)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-i.html#pcg-instrument-approach)
 
 ## Official Text
 
-INSTRUMENT APPROACH-
+INSTRUMENT APPROACH–
 
 ## See Also
 

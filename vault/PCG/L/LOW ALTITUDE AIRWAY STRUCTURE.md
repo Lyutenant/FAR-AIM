@@ -4,9 +4,9 @@ type: "glossary"
 term: "LOW ALTITUDE AIRWAY STRUCTURE"
 letter: "L"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:a1c0764b00ff2cd66fd238e64d9efb9a147da6d65e17fc77bb55ea67b47ebcaa"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:b8a3f11cb77d3ea593d8223e2ebf4e1d90dcbcfe3e45333a946a621effbda7db"
 generated: true
 title: "LOW ALTITUDE AIRWAY STRUCTURE"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # LOW ALTITUDE AIRWAY STRUCTURE
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-l.html#LOW_ALTITUDE_AIRWAY_STRUCTURE)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-l.html#pcg-low-altitude-airway-structure)
 
 ## Official Text
 
-LOW ALTITUDE AIRWAY STRUCTURE- The network of airways serving aircraft operations up to but not including 18,000 feet MSL.
+LOW ALTITUDE AIRWAY STRUCTURE– The network of airways serving aircraft operations up to but not including 18,000 feet MSL.
 
 ## See Also
 

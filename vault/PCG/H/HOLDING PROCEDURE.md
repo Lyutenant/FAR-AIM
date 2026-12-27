@@ -4,9 +4,9 @@ type: "glossary"
 term: "HOLDING PROCEDURE"
 letter: "H"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:24ec47bf5b2e8e1651f40dfc78210bce5a416bb657351c291d507ee5ee6fb78d"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:1b7ebd4c9b417a30e3057e06b399624cfea5cb12993552a2231c16ebeb295a5e"
 generated: true
 title: "HOLDING PROCEDURE"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # HOLDING PROCEDURE
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-h.html#HOLDING_PROCEDURE)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-h.html#pcg-holding-procedure)
 
 ## Official Text
 
-HOLDING PROCEDURE-
+HOLDING PROCEDURE–
 
 ## See Also
 

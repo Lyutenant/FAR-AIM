@@ -1,27 +1,25 @@
 ---
 id: "pcg-powered-lift"
 type: "glossary"
-term: "POWERED‐LIFT"
+term: "POWERED-LIFT"
 letter: "P"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:5e397baaef9caf28bf363ab5bbbdf9faae7876189c5817d0c4341093c0d293d6"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:eda814bc637ebdcfd68251e7a540d70b288e643a47e30ba52972239617f468ea"
 generated: true
-title: "POWERED‐LIFT"
-aliases:
-  - "POWERED‐LIFT"
+title: "POWERED-LIFT"
 tags:
   - "pcg"
 cssclasses:
   - "far-aim-text"
 ---
 
-# POWERED‐LIFT
+# POWERED-LIFT
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-p.html)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-p.html#pcg-powered-lift)
 
 ## Official Text
 
-POWERED‐LIFT- A heavier‐than‐air aircraft capable of vertical takeoff, vertical landing, and low‐speed flight that depends principally on engine‐driven lift devices during these flight regimes and on nonrotating airfoil(s) for lift during horizontal flight. Powered‐lift aircraft can operate on routes or altitudes specifically prescribed for powered‐lift by the FAA.
+POWERED-LIFT– A heavier-than-air aircraft capable of vertical takeoff, vertical landing, and low-speed flight that depends principally on engine-driven lift devices during these flight regimes and on nonrotating airfoil(s) for lift during horizontal flight. Powered-lift aircraft can operate on routes or altitudes specifically prescribed for powered-lift by the FAA.

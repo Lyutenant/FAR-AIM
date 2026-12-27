@@ -4,9 +4,9 @@ type: "glossary"
 term: "DYNAMIC"
 letter: "D"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:5efdcf9828b55b929d9028b963cd50e33bfa392678fdae83d2c35ee6ec0e4b32"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:1f6b0a9693a347487fb2f82a72a4c410fce83d3f5867035d80ccee9d5ca8b38e"
 generated: true
 title: "DYNAMIC"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # DYNAMIC
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-d.html#DYNAMIC)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-d.html#pcg-dynamic)
 
 ## Official Text
 
-DYNAMIC- Continuous review, evaluation, and change to meet demands.
+DYNAMIC– Continuous review, evaluation, and change to meet demands.

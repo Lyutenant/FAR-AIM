@@ -4,9 +4,9 @@ type: "glossary"
 term: "QNE"
 letter: "Q"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:42c94f191e706282693fe1bd23a4ebc6745f1663a10b25e93f85a14bea8bc452"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:dcb8767de3cb90798707e7b7c5685252308cb2671fa63e64a8b5064c341cb32f"
 generated: true
 title: "QNE"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # QNE
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-q.html#QNE)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-q.html#pcg-qne)
 
 ## Official Text
 
-QNE- The barometric pressure used for the standard altimeter setting (29.92 inches Hg.).
+QNE– The barometric pressure used for the standard altimeter setting (29.92 inches Hg.).

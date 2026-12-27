@@ -4,9 +4,9 @@ type: "glossary"
 term: "OPERATIONS OVER PEOPLE (OOP)"
 letter: "O"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:21f16b2578b67281a5df4e433704715a227c9349186d3ea1c3601c2198dd9e09"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:a4ecc52352f4fd6cdaca2eb18f2ce7bd307390b5095467eec1c57e3294afccd0"
 generated: true
 title: "OPERATIONS OVER PEOPLE (OOP)"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # OPERATIONS OVER PEOPLE (OOP)
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-o.html#OPERATIONS_OVER_PEOPLE_OOP)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-o.html#pcg-operations-over-people-oop)
 
 ## Official Text
 
-OPERATIONS OVER PEOPLE (OOP)- Operations of small unmanned aircraft over people.
+OPERATIONS OVER PEOPLE (OOP)– Operations of small unmanned aircraft over people.
 
 ## References
 

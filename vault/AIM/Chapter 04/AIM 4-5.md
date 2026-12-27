@@ -5,9 +5,9 @@ citation: "AIM Chapter 4, Section 5"
 chapter: 4
 section: 5
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:e9dac6d646df4a20a052d2d2ea8235731ab88b984c04261b9b587d98a47e4767"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:f041e9a2fd7f7561088a1d9d7263d6a54d2e68c186cbcf7c24428e7a96de78a3"
 generated: true
 title: "Surveillance Systems"
 aliases:
@@ -21,7 +21,7 @@ cssclasses:
 # AIM Chapter 4, Section 5 — Surveillance Systems
 
 > [!info] Source
-> FAA Aeronautical Information Manual, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_5.html)
+> FAA Aeronautical Information Manual, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_5.html)
 
 ## Paragraphs
 

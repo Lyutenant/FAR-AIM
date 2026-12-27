@@ -4,9 +4,9 @@ type: "glossary"
 term: "VR"
 letter: "V"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:9b79dfc52f0b16632bd24ce05b77168f01a1caafed16971c0a1b40a0356b5268"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:28b6409f70d7599c6eb4d4907342984f4bcd1b096431f6613354319b7d2cd53d"
 generated: true
 title: "VR"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # VR
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-v.html#VR)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-v.html#pcg-vr)
 
 ## Official Text
 
-VR-
+VR–
 
 ## See Also
 

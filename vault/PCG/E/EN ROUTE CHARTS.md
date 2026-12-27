@@ -4,9 +4,9 @@ type: "glossary"
 term: "EN ROUTE CHARTS"
 letter: "E"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:1363fbeca838bed3094aebcf9de7b1399b5156a1449fd08819828089cf92cf2a"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:a83d5e1675a0b63a133b4c06dad53e18594aad86f864c3f89e4490833d2fe758"
 generated: true
 title: "EN ROUTE CHARTS"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # EN ROUTE CHARTS
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-e.html#EN_ROUTE_CHARTS)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-e.html#pcg-en-route-charts)
 
 ## Official Text
 
-EN ROUTE CHARTS-
+EN ROUTE CHARTS–
 
 ## See Also
 

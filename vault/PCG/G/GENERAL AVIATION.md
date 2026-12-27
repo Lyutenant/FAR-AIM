@@ -4,9 +4,9 @@ type: "glossary"
 term: "GENERAL AVIATION"
 letter: "G"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:3f9398acbd8c83dd8a10be00c4b71f4028f2c95e2b8dc8eab3c6ee95e7921c20"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:a0c79d55d5c40abb40b06f6ed60038e700c67dff3ecc98646a82b2e85476212e"
 generated: true
 title: "GENERAL AVIATION"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # GENERAL AVIATION
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-g.html#GENERAL_AVIATION)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-g.html#pcg-general-aviation)
 
 ## Official Text
 
-GENERAL AVIATION- That portion of civil aviation that does not include scheduled or unscheduled air carriers or commercial space operations.
+GENERAL AVIATION– That portion of civil aviation that does not include scheduled or unscheduled air carriers or commercial space operations.
 
 ## See Also
 

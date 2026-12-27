@@ -5,9 +5,9 @@ citation: "AIM Chapter 2, Section 3"
 chapter: 2
 section: 3
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:616901cfcff2ea911e03aab192d097a4c4f64a836d3319e8b91aad36eeb32b18"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:dc11da47c2dd263f67d6ea418b1cac591e5f16bd12d9eb2e400846b5e105e193"
 generated: true
 title: "Airport Marking Aids and Signs"
 aliases:
@@ -21,7 +21,7 @@ cssclasses:
 # AIM Chapter 2, Section 3 — Airport Marking Aids and Signs
 
 > [!info] Source
-> FAA Aeronautical Information Manual, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap2_section_3.html)
+> FAA Aeronautical Information Manual, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap2_section_3.html)
 
 ## Paragraphs
 

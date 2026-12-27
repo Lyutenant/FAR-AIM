@@ -4,9 +4,9 @@ type: "glossary"
 term: "METEOROLOGICAL IMPACT STATEMENT"
 letter: "M"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:5ed8973cb930b9f9321d3c53bca8b8db974e82b23e0b4c7343ef384aeb9761bf"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:cdcdc61b10731b0935973e818077227d86293dc27322bcc88b307a5a462fa9d0"
 generated: true
 title: "METEOROLOGICAL IMPACT STATEMENT"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # METEOROLOGICAL IMPACT STATEMENT
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-m.html#METEOROLOGICAL_IMPACT_STATEMENT)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-m.html#pcg-meteorological-impact-statement)
 
 ## Official Text
 
-METEOROLOGICAL IMPACT STATEMENT- An unscheduled planning forecast describing conditions expected to begin within 4 to 12 hours which may impact the flow of air traffic in a specific center's (ARTCC) area.
+METEOROLOGICAL IMPACT STATEMENT– An unscheduled planning forecast describing conditions expected to begin within 4 to 12 hours which may impact the flow of air traffic in a specific center's (ARTCC) area.

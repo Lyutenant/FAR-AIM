@@ -4,9 +4,9 @@ type: "glossary"
 term: "VDP"
 letter: "V"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:de07a07d17c9e86f7be7d905f6f04e99449619bd3ae2211ae385f932e350844f"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:96fe73835f0b17a509c2da55ffb2a18d9cc72e8ebcbaf4f3b58deada5a8a3e75"
 generated: true
 title: "VDP"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # VDP
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-v.html#VDP)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-v.html#pcg-vdp)
 
 ## Official Text
 
-VDP-
+VDP–
 
 ## See Also
 

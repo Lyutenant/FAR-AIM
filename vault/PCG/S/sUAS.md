@@ -4,9 +4,9 @@ type: "glossary"
 term: "sUAS"
 letter: "S"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:2e37b73970651eaaeb0509bd95c8ef4b7c9087dbadb7bcd8a6bd4db2e54aa0b8"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:ec3d7d46b986d509739b008a1b4939e6613298346de5fe211739f1f9b27d4c10"
 generated: true
 title: "sUAS"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # sUAS
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-s.html)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-s.html#pcg-suas)
 
 ## Official Text
 
-sUAS-
+sUAS–
 
 ## See Also
 

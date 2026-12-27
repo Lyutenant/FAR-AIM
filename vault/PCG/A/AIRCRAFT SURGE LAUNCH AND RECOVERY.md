@@ -4,9 +4,9 @@ type: "glossary"
 term: "AIRCRAFT SURGE LAUNCH AND RECOVERY"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:c7ba2c1f99e39c4def7ff497d0ee1bb2814b8d79f51c7f4d7c1a742802aec3db"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:cb8391c0b69beffd6086c2b496b6b57a4b3cbf22cf6d165e56563c3c5e2b34ef"
 generated: true
 title: "AIRCRAFT SURGE LAUNCH AND RECOVERY"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # AIRCRAFT SURGE LAUNCH AND RECOVERY
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#AIRCRAFT_SURGE_LAUNCH_AND_RECOVERY)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-aircraft-surge-launch-and-recovery)
 
 ## Official Text
 
-AIRCRAFT SURGE LAUNCH AND RECOVERY- Procedures used at USAF bases to provide increased launch and recovery rates in instrument flight rules conditions. ASLAR is based on:
+AIRCRAFT SURGE LAUNCH AND RECOVERY– Procedures used at USAF bases to provide increased launch and recovery rates in instrument flight rules conditions. ASLAR is based on:
 
 - **a.** Reduced separation between aircraft which is based on time or distance. Standard arrival separation applies between participants including multiple flights until the DRAG point. The DRAG point is a published location on an ASLAR approach where aircraft landing second in a formation slows to a predetermined airspeed. The DRAG point is the reference point at which MARSA applies as expanding elements effect separation within a flight or between subsequent participating flights.
 

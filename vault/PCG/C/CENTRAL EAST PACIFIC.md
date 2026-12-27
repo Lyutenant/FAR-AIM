@@ -4,9 +4,9 @@ type: "glossary"
 term: "CENTRAL EAST PACIFIC"
 letter: "C"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:d957c04e2c66f9304a517d8515b631f99435bcc4d975a03604ef6868d83d9507"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:e3dba69bb85cf4ab6207cea3799e1db96361adda71bcfe1aa7ccc91721373a96"
 generated: true
 title: "CENTRAL EAST PACIFIC"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # CENTRAL EAST PACIFIC
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html#CENTRAL_EAST_PACIFIC)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html#pcg-central-east-pacific)
 
 ## Official Text
 
-CENTRAL EAST PACIFIC- An organized route system between the U.S. West Coast and Hawaii.
+CENTRAL EAST PACIFIC– An organized route system between the U.S. West Coast and Hawaii.

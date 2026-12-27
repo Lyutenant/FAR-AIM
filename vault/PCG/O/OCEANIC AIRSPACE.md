@@ -4,9 +4,9 @@ type: "glossary"
 term: "OCEANIC AIRSPACE"
 letter: "O"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:1dd353cfb84fd64109f65f6ebd2f905c9d2d8559e199beb9e9baee09d203858f"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:91b87509de1d736e55afe5cf83a5c0e678b5a6cc57384f893ed2add1aa934c6b"
 generated: true
 title: "OCEANIC AIRSPACE"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # OCEANIC AIRSPACE
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-o.html#OCEANIC_AIRSPACE)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-o.html#pcg-oceanic-airspace)
 
 ## Official Text
 
-OCEANIC AIRSPACE- Airspace over the oceans of the world, considered international airspace, where oceanic separation and procedures per the International Civil Aviation Organization are applied. Responsibility for the provisions of air traffic control service in this airspace is delegated to various countries, based generally upon geographic proximity and the availability of the required resources.
+OCEANIC AIRSPACE– Airspace over the oceans of the world, considered international airspace, where oceanic separation and procedures per the International Civil Aviation Organization are applied. Responsibility for the provisions of air traffic control service in this airspace is delegated to various countries, based generally upon geographic proximity and the availability of the required resources.

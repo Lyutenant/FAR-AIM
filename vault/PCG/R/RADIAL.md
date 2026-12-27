@@ -4,9 +4,9 @@ type: "glossary"
 term: "RADIAL"
 letter: "R"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:6f306aa4c9e20e53807856dbfe4f8a6725a08ffde3803808c3e4d947e3010de1"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:cf67010164b1e6d7e1548ddd35c0f479203cb3ef9741175f91c4d7ac39247b27"
 generated: true
 title: "RADIAL"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # RADIAL
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#RADIAL)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#pcg-radial)
 
 ## Official Text
 
-RADIAL- A magnetic bearing extending from a VOR/VORTAC/TACAN navigation facility.
+RADIAL– A magnetic bearing extending from a VOR/VORTAC/TACAN navigation facility.

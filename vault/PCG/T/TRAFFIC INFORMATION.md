@@ -4,9 +4,9 @@ type: "glossary"
 term: "TRAFFIC INFORMATION"
 letter: "T"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:f0759daac24b30e22ab588b2216fc2230e90a2ba505e20b44915b18b5917f31b"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:b3ea22eb4a1d0081133df7eef5e0295ab0e0b9dd3e55ba7dbbbdbe5e19838076"
 generated: true
 title: "TRAFFIC INFORMATION"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # TRAFFIC INFORMATION
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#TRAFFIC_INFORMATION)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#pcg-traffic-information)
 
 ## Official Text
 
-TRAFFIC INFORMATION-
+TRAFFIC INFORMATION– –
 
 ## See Also
 

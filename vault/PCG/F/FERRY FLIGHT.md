@@ -4,9 +4,9 @@ type: "glossary"
 term: "FERRY FLIGHT"
 letter: "F"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:a30e74ce703621c55c7181db51aa51cbfe5e6cf6ca8eeef81ef53df52f1931aa"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:58a9c439d67ef351cbd2d9be14ecae91021a55c7b2f07855f0a4c0dd1c83fe54"
 generated: true
 title: "FERRY FLIGHT"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # FERRY FLIGHT
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-f.html#FERRY_FLIGHT)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-f.html#pcg-ferry-flight)
 
 ## Official Text
 
-FERRY FLIGHT- A flight for the purpose of:
+FERRY FLIGHT– A flight for the purpose of:
 
 - **a.** Returning an aircraft to base.
 

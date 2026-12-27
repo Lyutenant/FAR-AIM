@@ -4,9 +4,9 @@ type: "glossary"
 term: "PTS"
 letter: "P"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:f7ef958565ae0f4bc2e316645a88e669d08cfe0fc882297f00e344fbd04ad98c"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:86a7e559d47e4a0041522ae5b1579cdd8afcec79e622d85a32f124c3f0723318"
 generated: true
 title: "PTS"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # PTS
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-p.html#PTS)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-p.html#pcg-pts)
 
 ## Official Text
 
-PTS-
+PTS–
 
 ## See Also
 

@@ -4,9 +4,9 @@ type: "glossary"
 term: "AERODROME"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:5dc82fbf4a10baf748a0fab8932397464ec3192150760f30d0bc711cab02bfa4"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:dd77f08b35f38830875b8c0f0713002e93cfa18510a715b729299157978a22f0"
 generated: true
 title: "AERODROME"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # AERODROME
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#AERODROME)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-aerodrome)
 
 ## Official Text
 
-AERODROME- A defined area on land or water (including any buildings, installations and equipment) intended to be used either wholly or in part for the arrival, departure, and movement of aircraft.
+AERODROME– A defined area on land or water (including any buildings, installations and equipment) intended to be used either wholly or in part for the arrival, departure, and movement of aircraft.

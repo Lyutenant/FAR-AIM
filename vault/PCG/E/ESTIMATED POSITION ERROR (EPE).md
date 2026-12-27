@@ -4,9 +4,9 @@ type: "glossary"
 term: "ESTIMATED POSITION ERROR (EPE)"
 letter: "E"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:0cb66ed1cd6752e8f825eaeb898e00c234e40dfc56d2cd62d47124478ea0cd4d"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:dfc8b04f75356208c668d2657d61d6dd047426b56f964c0457080a3efe75ef3f"
 generated: true
 title: "ESTIMATED POSITION ERROR (EPE)"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # ESTIMATED POSITION ERROR (EPE)
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-e.html#ESTIMATED_POSITION_ERROR_EPE)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-e.html#pcg-estimated-position-error-epe)
 
 ## Official Text
 
-ESTIMATED POSITION ERROR (EPE)-
+ESTIMATED POSITION ERROR (EPE)–
 
 ## See Also
 

@@ -4,9 +4,9 @@ type: "glossary"
 term: "MAINTAIN"
 letter: "M"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:0110de4445b1845a4f91a1096ac65a3780077ebc9f87418344f93aa7035a4271"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:94d44b0123ea78939c6122536a651326e26718339f6f1a8a3b9b8dfcf9ba1452"
 generated: true
 title: "MAINTAIN"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # MAINTAIN
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-m.html#MAINTAIN)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-m.html#pcg-maintain)
 
 ## Official Text
 
-MAINTAIN-
+MAINTAIN–
 
 - **a.** Concerning altitude/flight level, the term means to remain at the altitude/flight level specified. The phrase “climb and” or “descend and” normally precedes “maintain” and the altitude assignment; e.g., “descend and maintain 5,000.”
 

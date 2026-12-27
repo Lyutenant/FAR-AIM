@@ -4,8 +4,8 @@ type: "glossary"
 term: "AREA NAVIGATION (RNAV) GLOBAL POSITIONING SYSTEM (GPS) PRECISION RUNWAY MONITORING (PRM) APPROACH"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
+effective_date: "2026-12-24"
+change: 0
 canonical_hash: "sha256:9f6f7a2033d75275d5ac77b7ee68d50b5365c55e3010f74e156a2beb2913f7b6"
 generated: true
 title: "AREA NAVIGATION (RNAV) GLOBAL POSITIONING SYSTEM (GPS) PRECISION RUNWAY MONITORING (PRM) APPROACH"
@@ -18,7 +18,7 @@ cssclasses:
 # AREA NAVIGATION (RNAV) GLOBAL POSITIONING SYSTEM (GPS) PRECISION RUNWAY MONITORING (PRM) APPROACH
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-area-navigation-rnav-global-positioning-system-gps-precision-runway-monitoring-prm-approach)
 
 ## Official Text
 

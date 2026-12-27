@@ -4,9 +4,9 @@ type: "glossary"
 term: "AIRCRAFT WAKE CATEGORIES"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:fc411c970ac48a1d439af85ddd8c3ee63d19b1063f3a5e5583f9dbe45dbc6317"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:16a71a8d08d9fefa8a67b4e7655dedeb5d8d735738849a136e208768ab215e98"
 generated: true
 title: "AIRCRAFT WAKE CATEGORIES"
 tags:
@@ -18,13 +18,13 @@ cssclasses:
 # AIRCRAFT WAKE CATEGORIES
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#AIRCRAFT_WAKE_CATEGORIES)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-aircraft-wake-categories)
 
 ## Official Text
 
-AIRCRAFT WAKE CATEGORIES- For the purposes of Terminal Wake Turbulence Separation Minima, ATC classifies aircraft as Category A through Category I as follows:
+AIRCRAFT WAKE CATEGORIES– For the purposes of Terminal Wake Turbulence Separation Minima, ATC classifies aircraft as Category A through Category I as follows:
 
-- **a.** CATEGORY A. The Airbus A-380-800 (A388) is classified as a super aircraft.
+- **a.** CATEGORY A. The Airbus A–380–800 (A388) is classified as a super aircraft.
 
 - **b.** CATEGORY B, C, and D. Aircraft capable of takeoff weights of 300,000 pounds or more whether or not they are operating at this weight during a particular phase of flight. These are categorized as heavy aircraft.
 

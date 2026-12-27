@@ -4,9 +4,9 @@ type: "glossary"
 term: "RVFP"
 letter: "R"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:823072150e19542bbaa34183fc7d31c804940a9000482e76fe4e0d4f5e8837d3"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:da65381fc56f182e44f34ca4ffa896dee015414d51b6e99a722779ddf8fb50da"
 generated: true
 title: "RVFP"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # RVFP
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#RVFP)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#pcg-rvfp)
 
 ## Official Text
 
-RVFP-
+RVFP–
 
 ## See Also
 

@@ -4,9 +4,9 @@ type: "glossary"
 term: "TMPA"
 letter: "T"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:f35d53f3421c445e74781bc35238ba91fab337b8d3b2fa21a95bc7758636c752"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:5769f936c9a6266ba0cddf91e40776223d75cdc0999efe9dac3fbf370cbab161"
 generated: true
 title: "TMPA"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # TMPA
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#TMPA)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#pcg-tmpa)
 
 ## Official Text
 
-TMPA-
+TMPA– –
 
 ## See Also
 

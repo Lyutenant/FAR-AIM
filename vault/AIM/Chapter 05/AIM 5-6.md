@@ -5,9 +5,9 @@ citation: "AIM Chapter 5, Section 6"
 chapter: 5
 section: 6
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:a838e0177b0f26548e968b477101c4b701ad8dad2d11ab73583ff4a941687538"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:17dca7a24a63367905ddc318e7f69dd737576ab2297195d1a0a9868c56b9d7ae"
 generated: true
 title: "National Security and Interception Procedures"
 aliases:
@@ -21,7 +21,7 @@ cssclasses:
 # AIM Chapter 5, Section 6 — National Security and Interception Procedures
 
 > [!info] Source
-> FAA Aeronautical Information Manual, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_6.html)
+> FAA Aeronautical Information Manual, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_6.html)
 
 ## Paragraphs
 

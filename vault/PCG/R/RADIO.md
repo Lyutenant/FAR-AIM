@@ -4,9 +4,9 @@ type: "glossary"
 term: "RADIO"
 letter: "R"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:cf022318c980bd624f063fbfe7535613b09e45df9331dfc5a18a8e4dddaa1fc8"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:f2abd3012ec44087ba348051506d6e013e688eacf861c68bf46ad4c4d5a9c7b2"
 generated: true
 title: "RADIO"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # RADIO
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#RADIO)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#pcg-radio)
 
 ## Official Text
 
-RADIO-
+RADIO–
 
 - **a.** A device used for communication.
 

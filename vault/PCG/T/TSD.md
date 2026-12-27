@@ -4,9 +4,9 @@ type: "glossary"
 term: "TSD"
 letter: "T"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:cbabaaf21e41d5d84427aeca3b175594aa3d4d5ee0f76ccbf11e3885cd465dd0"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:0778761a40bae0752f6e30835911e084db341e3fc6fb2bbd462a95f2bf303404"
 generated: true
 title: "TSD"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # TSD
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#TSD)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#pcg-tsd)
 
 ## Official Text
 
-TSD-
+TSD–
 
 ## See Also
 

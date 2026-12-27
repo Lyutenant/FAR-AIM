@@ -4,9 +4,9 @@ type: "glossary"
 term: "IRREGULAR SURFACE"
 letter: "I"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:4e65da5e87a2bb1b925506e6210be698930f38c5470294ac34749e127914caa7"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:16f34a2d0db9950e9f03c299e0e11598020965e0fc2eb91a149cafd7ee0ca29f"
 generated: true
 title: "IRREGULAR SURFACE"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # IRREGULAR SURFACE
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-i.html#IRREGULAR_SURFACE)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-i.html#pcg-irregular-surface)
 
 ## Official Text
 
-IRREGULAR SURFACE- A surface that is open for use but not per regulations.
+IRREGULAR SURFACE– A surface that is open for use but not per regulations.

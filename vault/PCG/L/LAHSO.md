@@ -4,9 +4,9 @@ type: "glossary"
 term: "LAHSO"
 letter: "L"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:f41d0814b54fad7f632ec37048941f6623277d0c5e747ad96a328058c46dfefa"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:4945577ddb77f290670d2fe4298040f607dfa50a11ec77ba9c163a55a3e73bad"
 generated: true
 title: "LAHSO"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # LAHSO
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-l.html#LAHSO)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-l.html#pcg-lahso)
 
 ## Official Text
 
-LAHSO-
+LAHSO–
 
 ## See Also
 

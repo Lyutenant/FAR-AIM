@@ -4,9 +4,9 @@ type: "glossary"
 term: "SLOW TAXI"
 letter: "S"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:f0d04df908baa3cfd53881b63218136e6ae73b30664211fd0ba851ad8629cf3e"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:9a49bf60dae8ee984308698d515a9cc5a0cc78de33c6626bcb9bc558a2a688c6"
 generated: true
 title: "SLOW TAXI"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # SLOW TAXI
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-s.html#SLOW_TAXI)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-s.html#pcg-slow-taxi)
 
 ## Official Text
 
-SLOW TAXI- To taxi a float plane at low power or low RPM.
+SLOW TAXI– To taxi a float plane at low power or low RPM.

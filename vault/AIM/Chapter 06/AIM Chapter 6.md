@@ -4,9 +4,9 @@ type: "aim_chapter"
 citation: "AIM Chapter 6"
 chapter: 6
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:f16240236474bd6f688c0bbd858942fdc14c28e2bc9d42eb6e66c9fc75669c38"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:d37d716d0eb15e88c140ef2561cb5efcdb42f7994e2b513a2d57e1c0b319a092"
 generated: true
 title: "Emergency Procedures"
 aliases:
@@ -18,7 +18,7 @@ tags:
 # AIM Chapter 6 — Emergency Procedures
 
 > [!info] Source
-> FAA Aeronautical Information Manual, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap_6.html)
+> FAA Aeronautical Information Manual, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap_6.html)
 
 ## Contents
 

@@ -4,9 +4,9 @@ type: "glossary"
 term: "REMOTE AIRPORT INFORMATION SERVICE (RAIS)"
 letter: "R"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:488a984e7d4ad048564f0c983b6c3de782a11989ef06b363f675b2e3863758b3"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:13f191697ebee369cc4ec6945ac0a2df03d8131f39d15a9b91b836c4ce40db1a"
 generated: true
 title: "REMOTE AIRPORT INFORMATION SERVICE (RAIS)"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # REMOTE AIRPORT INFORMATION SERVICE (RAIS)
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#REMOTE_AIRPORT_INFORMATION_SERVICE_RAIS)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#pcg-remote-airport-information-service-rais)
 
 ## Official Text
 
-REMOTE AIRPORT INFORMATION SERVICE (RAIS)- A temporary service provided by facilities, which are not located on the landing airport, but have communication capability and automated weather reporting available to the pilot at the landing airport.
+REMOTE AIRPORT INFORMATION SERVICE (RAIS)– A temporary service provided by facilities, which are not located on the landing airport, but have communication capability and automated weather reporting available to the pilot at the landing airport.

@@ -4,9 +4,9 @@ type: "glossary"
 term: "NAVIGATIONAL AID"
 letter: "N"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:2fc977980c2abac51493668f960803d80c10e633474c313ce603b4ae47e114eb"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:1088c53b34b20b852b461b8531ba9fcd8d4c0b71a432bb9119e548530b695a1a"
 generated: true
 title: "NAVIGATIONAL AID"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # NAVIGATIONAL AID
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-n.html#NAVIGATIONAL_AID)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-n.html#pcg-navigational-aid)
 
 ## Official Text
 
-NAVIGATIONAL AID- Any visual or electronic device airborne or on the surface which provides point‐to‐point guidance information or position data to aircraft in flight.
+NAVIGATIONAL AID– Any visual or electronic device airborne or on the surface which provides point-to-point guidance information or position data to aircraft in flight.
 
 ## See Also
 

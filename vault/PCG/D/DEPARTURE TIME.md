@@ -4,9 +4,9 @@ type: "glossary"
 term: "DEPARTURE TIME"
 letter: "D"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:df77c5caee07345eff34266383ae968428e6893585219ba07fa0a888db844f4a"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:62344128e39be80182bfc4aebd0208c5d95b454912695abacb12cd73ee6ca12c"
 generated: true
 title: "DEPARTURE TIME"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # DEPARTURE TIME
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-d.html#DEPARTURE_TIME)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-d.html#pcg-departure-time)
 
 ## Official Text
 
-DEPARTURE TIME- The time an aircraft becomes airborne.
+DEPARTURE TIME– The time an aircraft becomes airborne.

@@ -4,9 +4,9 @@ type: "glossary"
 term: "ADF"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:b650903b37548a0356f11fa4235c705555b5fcbc38c35eab52d5a8667b03c852"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:e7e6b642865b50a763d7dc37afeab21be958861a19ba6908b61cfbead0513743"
 generated: true
 title: "ADF"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # ADF
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#ADF)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-adf)
 
 ## Official Text
 
-ADF-
+ADF–
 
 ## See Also
 

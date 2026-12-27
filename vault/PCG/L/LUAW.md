@@ -4,9 +4,9 @@ type: "glossary"
 term: "LUAW"
 letter: "L"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:4f9872dca1fd83e518b6db6eaeaf6e353c146efa69acfa46805df37494a63f90"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:524c23e5abcb38e9b56d918dc75e0e018cd9ebc27bd7b1b4df3fd51d5b2b9970"
 generated: true
 title: "LUAW"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # LUAW
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-l.html#LUAW)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-l.html#pcg-luaw)
 
 ## Official Text
 
-LUAW-
+LUAW–
 
 ## See Also
 

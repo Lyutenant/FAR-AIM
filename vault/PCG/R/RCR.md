@@ -4,9 +4,9 @@ type: "glossary"
 term: "RCR"
 letter: "R"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:445f44a5cc692de067a757e2419d5f7710748bb2d20c658670bae4b77e967ec3"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:011ddb869aa791c9f634009cf847edc5fa967cfc59bcf99008f12e7b8ff8a2b1"
 generated: true
 title: "RCR"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # RCR
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#RCR)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#pcg-rcr)
 
 ## Official Text
 
-RCR-
+RCR–
 
 ## See Also
 

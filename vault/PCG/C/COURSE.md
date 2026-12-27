@@ -4,9 +4,9 @@ type: "glossary"
 term: "COURSE"
 letter: "C"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:be14a54fd707d87e17f4ef150107e9615fb73d602bfc9e800b8bce85fc6b88d6"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:6be04e495b78ab72a7304ed824180fa5368023ed3fe40876da63b7fdb5962089"
 generated: true
 title: "COURSE"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # COURSE
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html#COURSE)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html#pcg-course)
 
 ## Official Text
 
-COURSE-
+COURSE–
 
 - **a.** The intended direction of flight in the horizontal plane measured in degrees from north.
 

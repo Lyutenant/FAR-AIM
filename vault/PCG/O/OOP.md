@@ -4,9 +4,9 @@ type: "glossary"
 term: "OOP"
 letter: "O"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:512fb75e5e008e8d12b5e327ec07b9f26ab1747764f905ce993572e78d6e9d3f"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:e8d9acad490b19eeb00e7daec68a2e936e06a7c1246ef437d48e63d0b2d590e0"
 generated: true
 title: "OOP"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # OOP
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-o.html#OOP)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-o.html#pcg-oop)
 
 ## Official Text
 
-OOP-
+OOP–
 
 ## See Also
 

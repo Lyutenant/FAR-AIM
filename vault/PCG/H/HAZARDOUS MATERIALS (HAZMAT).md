@@ -4,9 +4,9 @@ type: "glossary"
 term: "HAZARDOUS MATERIALS (HAZMAT)"
 letter: "H"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:ab168b5d38efe25dbf4b4f33cfe62ec48ab242fa911d18fb02418035b8d2d761"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:2bdf55fb736c4d03ebd19f27c57eb4fc8dd1fcf68e9fd5190d0487cdcefbfb23"
 generated: true
 title: "HAZARDOUS MATERIALS (HAZMAT)"
 tags:
@@ -18,10 +18,10 @@ cssclasses:
 # HAZARDOUS MATERIALS (HAZMAT)
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-h.html)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-h.html#pcg-hazardous-materials-hazmat)
 
 ## Official Text
 
-HAZARDOUS MATERIALS (HAZMAT)- Hazardous materials as defined by 49 Code of Federal Regulations (CFR) §171.8.\
+HAZARDOUS MATERIALS (HAZMAT)– Hazardous materials as defined by 49 Code of Federal Regulations (CFR) §171.8.\
 (Refer to 49 CFR part 171.8)\
 (Refer to AIM)

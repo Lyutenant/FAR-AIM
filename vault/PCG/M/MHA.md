@@ -4,9 +4,9 @@ type: "glossary"
 term: "MHA"
 letter: "M"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:fe28e10c47d9f003b20b6706925bb7444c45f7ae002b305b243ee84374136352"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:abdb6e896055425174540bf42cb45ed7efa1e0e6f282476c83a2c8f8811da99d"
 generated: true
 title: "MHA"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # MHA
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-m.html#MHA)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-m.html#pcg-mha)
 
 ## Official Text
 
-MHA-
+MHA–
 
 ## See Also
 

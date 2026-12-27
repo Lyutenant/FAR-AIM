@@ -4,9 +4,9 @@ type: "glossary"
 term: "RHA"
 letter: "R"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:c7f1958a4448319cbd93dd879a1086d660501812878c110cecf5f217f98943e5"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:efcbb7d8ea4142eb9c9c49e130a7c32bb597aebe74dd42e008a57530f918ee1a"
 generated: true
 title: "RHA"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # RHA
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#RHA)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#pcg-rha)
 
 ## Official Text
 
-RHA-
+RHA–
 
 ## See Also
 

@@ -4,9 +4,9 @@ type: "glossary"
 term: "MRP"
 letter: "M"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:2ffde67a0b198da5d4d4f8e38a546c62b54d701c432c15d4f3213c042b4b1548"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:825aa6da91dce411d65aca25749a700dbe3cfc5fc1e7eea06ba562b8b9b03b40"
 generated: true
 title: "MRP"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # MRP
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-m.html)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-m.html#pcg-mrp)
 
 ## Official Text
 
-MRP
+MRP–
 
 ## See Also
 

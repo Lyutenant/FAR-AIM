@@ -4,9 +4,9 @@ type: "glossary"
 term: "DH [ICAO]"
 letter: "D"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:10d736a13e03aef298422c44eaad29f0ee2159a7d876da169f565174ad161767"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:5dbd114415da7a911aac11d8658aaa45634319288c7e866e9e38b370c8a72a98"
 generated: true
 title: "DH [ICAO]"
 aliases:
@@ -20,12 +20,12 @@ cssclasses:
 # DH \[ICAO]
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-d.html#DH)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-d.html#pcg-dh-icao)
 
 ## Official Text
 
-DH \[ICAO]-
+DH \[ICAO]–
 
 ## See Also
 
-- ICAO Term DECISION ALTITUDE/ DECISION HEIGHT
+- [[DECISION ALTITUDE-DECISION HEIGHT (ICAO Annex 6)|DECISION ALTITUDE/DECISION HEIGHT (ICAO Annex 6)]]

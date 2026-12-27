@@ -4,9 +4,9 @@ type: "glossary"
 term: "RUNWAY CONDITION REPORT (RwyCR)"
 letter: "R"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:29641b9aed5cc1d798851d18d5389744a82407907706fd9fece559f1381f1a5d"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:013dfcecfbaba989d6533dd979ad0d6638fdc7f366c7d4e593a907a93d68ead8"
 generated: true
 title: "RUNWAY CONDITION REPORT (RwyCR)"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # RUNWAY CONDITION REPORT (RwyCR)
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#pcg-runway-condition-report-rwycr)
 
 ## Official Text
 
-RUNWAY CONDITION REPORT (RwyCR)- A data collection worksheet used by airport operators that correlates the runway percentage of coverage along with the depth and type of contaminant for the purpose of creating a FICON NOTAM.
+RUNWAY CONDITION REPORT (RwyCR)– A data collection worksheet used by airport operators that correlates the runway percentage of coverage along with the depth and type of contaminant for the purpose of creating a FICON NOTAM.
 
 ## See Also
 

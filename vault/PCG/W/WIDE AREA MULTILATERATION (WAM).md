@@ -4,8 +4,8 @@ type: "glossary"
 term: "WIDE AREA MULTILATERATION (WAM)"
 letter: "W"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
+effective_date: "2026-12-24"
+change: 0
 canonical_hash: "sha256:dd1399bdbc3388ebdac275e27c0fff4d37dfac2eb645e0f0dba595e0d85e6bf2"
 generated: true
 title: "WIDE AREA MULTILATERATION (WAM)"
@@ -18,7 +18,7 @@ cssclasses:
 # WIDE AREA MULTILATERATION (WAM)
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-w.html)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-w.html#pcg-wide-area-multilateration-wam)
 
 ## Official Text
 

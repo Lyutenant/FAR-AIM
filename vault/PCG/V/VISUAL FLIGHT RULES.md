@@ -4,9 +4,9 @@ type: "glossary"
 term: "VISUAL FLIGHT RULES"
 letter: "V"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:2e27bb9a3250a545ed72bcd84d3f891ac1daf47b9a7548554dd30726faac6d9c"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:f8203f9f35e66ca363a9be52a41baa394c51332060e5e5aec72287a933d824c3"
 generated: true
 title: "VISUAL FLIGHT RULES"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # VISUAL FLIGHT RULES
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-v.html#VISUAL_FLIGHT_RULES)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-v.html#pcg-visual-flight-rules)
 
 ## Official Text
 
-VISUAL FLIGHT RULES- Rules that govern the procedures for conducting flight under visual conditions. The term “VFR” is also used in the United States to indicate weather conditions that are equal to or greater than minimum VFR requirements. In addition, it is used by pilots and controllers to indicate type of flight plan.
+VISUAL FLIGHT RULES– Rules that govern the procedures for conducting flight under visual conditions. The term “VFR” is also used in the United States to indicate weather conditions that are equal to or greater than minimum VFR requirements. In addition, it is used by pilots and controllers to indicate type of flight plan.
 
 ## See Also
 

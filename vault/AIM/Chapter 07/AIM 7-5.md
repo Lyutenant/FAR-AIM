@@ -5,9 +5,9 @@ citation: "AIM Chapter 7, Section 5"
 chapter: 7
 section: 5
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:6a73d50f215e52ce88c0c60ad9f4478af883db6d3f04c1a123a137657a5694c2"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:d521f878e2a15a3a6a20f94185537fe06cc6029413d07782d7f3c815518cb79b"
 generated: true
 title: "Bird Hazards and Flight Over National Refuges, Parks, and Forests"
 aliases:
@@ -21,7 +21,7 @@ cssclasses:
 # AIM Chapter 7, Section 5 — Bird Hazards and Flight Over National Refuges, Parks, and Forests
 
 > [!info] Source
-> FAA Aeronautical Information Manual, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_5.html)
+> FAA Aeronautical Information Manual, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_5.html)
 
 ## Paragraphs
 

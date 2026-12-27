@@ -4,9 +4,9 @@ type: "glossary"
 term: "WING TIP VORTICES"
 letter: "W"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:f71a06a3c76670967462d9ac9b11ffdadcceb17973d538514be7e735e695c070"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:7403ae81f7d35dcb6ea1a568ff42134ba001217ee597c7a5de5860e21ec98cff"
 generated: true
 title: "WING TIP VORTICES"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # WING TIP VORTICES
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-w.html#WING_TIP_VORTICES)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-w.html#pcg-wing-tip-vortices)
 
 ## Official Text
 
-WING TIP VORTICES-
+WING TIP VORTICES–
 
 ## See Also
 

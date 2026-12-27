@@ -4,9 +4,9 @@ type: "glossary"
 term: "FLIGHT LEVEL [ICAO]"
 letter: "F"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:ef8ea0c66e0ca8bb453b2942bacc6c253c32f65495db49107b222e266b00a47b"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:f7c47b6119162ae6c6e3847c1b4ed25a5ad8788a1a88482fb95522defbe6b158"
 generated: true
 title: "FLIGHT LEVEL [ICAO]"
 aliases:
@@ -20,11 +20,11 @@ cssclasses:
 # FLIGHT LEVEL \[ICAO]
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-f.html#FLIGHT_LEVEL)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-f.html#pcg-flight-level-icao)
 
 ## Official Text
 
-FLIGHT LEVEL \[ICAO]- A surface of constant atmospheric pressure which is related to a specific pressure datum, 1013.2 hPa (1013.2 mb), and is separated from other such surfaces by specific pressure intervals.
+FLIGHT LEVEL \[ICAO]– A surface of constant atmospheric pressure which is related to a specific pressure datum, 1013.2 hPa (1013.2 mb), and is separated from other such surfaces by specific pressure intervals.
 
 > [!note] Note 1:
 > A pressure type altimeter calibrated in accordance with the standard atmosphere:\

@@ -4,9 +4,9 @@ type: "glossary"
 term: "SPECIAL VFR FLIGHT [ICAO]"
 letter: "S"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:b5a220c572693b60c086f68006e9d22240fbddf8f55a2c4e60470e5382f3ff9e"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:6c2cf8c6f9c562a3a5a5b17f16bc77ccbb859d8e46ccddddb43e26d3d20b98f9"
 generated: true
 title: "SPECIAL VFR FLIGHT [ICAO]"
 aliases:
@@ -20,8 +20,8 @@ cssclasses:
 # SPECIAL VFR FLIGHT \[ICAO]
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-s.html)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-s.html#pcg-special-vfr-flight-icao)
 
 ## Official Text
 
-SPECIAL VFR FLIGHT \[ICAO]- A VFR flight cleared by air traffic control to operate within Class B, C, D, and E surface areas in meteorological conditions below VMC.
+SPECIAL VFR FLIGHT \[ICAO]– A VFR flight cleared by air traffic control to operate within Class B, C, D, and E surface areas in meteorological conditions below VMC.

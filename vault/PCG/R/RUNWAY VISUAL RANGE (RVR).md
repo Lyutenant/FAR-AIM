@@ -4,9 +4,9 @@ type: "glossary"
 term: "RUNWAY VISUAL RANGE (RVR)"
 letter: "R"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:9be4ef0b2a94808bfe090113718170208fbec8f0d1c5921e9fc776ef138b25d3"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:ea7e9e0e9d59e53e39b093168a88fbb92196398d158560eaabcf2b4627daf261"
 generated: true
 title: "RUNWAY VISUAL RANGE (RVR)"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # RUNWAY VISUAL RANGE (RVR)
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#RUNWAY_VISUAL_RANGE_RVR)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#pcg-runway-visual-range-rvr)
 
 ## Official Text
 
-RUNWAY VISUAL RANGE (RVR)-
+RUNWAY VISUAL RANGE (RVR)–
 
 ## See Also
 

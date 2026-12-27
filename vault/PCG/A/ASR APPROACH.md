@@ -4,9 +4,9 @@ type: "glossary"
 term: "ASR APPROACH"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:557a1a161233312d691b93d635eb7e122eb244d0689d9e79a1c662ce3c2bb47a"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:ff8dac731eb168b5d977020b9e9899852f89dc6e8a5ebdbb6cd041761a06ab93"
 generated: true
 title: "ASR APPROACH"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # ASR APPROACH
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#ASR_APPROACH)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-asr-approach)
 
 ## Official Text
 
-ASR APPROACH-
+ASR APPROACH–
 
 ## See Also
 

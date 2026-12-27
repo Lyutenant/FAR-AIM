@@ -4,9 +4,9 @@ type: "glossary"
 term: "PROGRESS REPORT"
 letter: "P"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:265a402511a8427f1c2dd7b59c19fe53ce51bc1932314fbcafd5ff3c173958b6"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:7d777953a14d32dc85e9e8fdec6f8044a9f24b9da3b44503ec9f057e4a19335c"
 generated: true
 title: "PROGRESS REPORT"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # PROGRESS REPORT
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-p.html#PROGRESS_REPORT)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-p.html#pcg-progress-report)
 
 ## Official Text
 
-PROGRESS REPORT-
+PROGRESS REPORT–
 
 ## See Also
 

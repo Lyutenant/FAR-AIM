@@ -4,9 +4,9 @@ type: "glossary"
 term: "SWAP"
 letter: "S"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:2c1bc2b241e5b3ff9967a0d9f0efe165114b09b322ed97392909f146e6337d97"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:f4843d6dceefe4780d4c2043cb71b2f796313c6a97007201bb8f526775dc7f6f"
 generated: true
 title: "SWAP"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # SWAP
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-s.html#SWAP)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-s.html#pcg-swap)
 
 ## Official Text
 
-SWAP-
+SWAP–
 
 ## See Also
 

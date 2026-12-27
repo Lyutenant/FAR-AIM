@@ -4,9 +4,9 @@ type: "glossary"
 term: "TRUST"
 letter: "T"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:084fa04906e0ac27fb44316b5e6f4bb8330520ce747c480b9243b6dd7d78737b"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:b48f339306ca497fb94c7fc440e55e5cc10cda6792fb9d035316668b3c3a8114"
 generated: true
 title: "TRUST"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # TRUST
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#TRUST)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#pcg-trust)
 
 ## Official Text
 
-TRUST-
+TRUST–
 
 ## See Also
 

@@ -4,9 +4,9 @@ type: "glossary"
 term: "CTOP"
 letter: "C"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:beaded4e81c8b6987bc93d8b1df21e7cb518222b534f792f64f60b1eaef50ae1"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:f46712897a948ba811427f28f15de46f8e5c7ab4027c35b78b0113e534c175d2"
 generated: true
 title: "CTOP"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # CTOP
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html#CTOP)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html#pcg-ctop)
 
 ## Official Text
 
-CTOP-
+CTOP–
 
 ## See Also
 

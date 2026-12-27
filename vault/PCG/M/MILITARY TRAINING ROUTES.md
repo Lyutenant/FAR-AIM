@@ -4,9 +4,9 @@ type: "glossary"
 term: "MILITARY TRAINING ROUTES"
 letter: "M"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:e9b5b183d59c695f258cf24e40e04ebe512f9417cb9af5b0e88e16c516a595b4"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:d1d8fd63aa69b23fb0963f4b2b560ddf06ac62424fb34f6df6fba3aeb4d880f8"
 generated: true
 title: "MILITARY TRAINING ROUTES"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # MILITARY TRAINING ROUTES
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-m.html#MILITARY_TRAINING_ROUTES)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-m.html#pcg-military-training-routes)
 
 ## Official Text
 
-MILITARY TRAINING ROUTES- Airspace of defined vertical and lateral dimensions established for the conduct of military flight training at airspeeds in excess of 250 knots IAS.
+MILITARY TRAINING ROUTES– Airspace of defined vertical and lateral dimensions established for the conduct of military flight training at airspeeds in excess of 250 knots IAS.
 
 ## See Also
 

@@ -4,9 +4,9 @@ type: "glossary"
 term: "NFDD"
 letter: "N"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:7df11bf7f7c8790c1b66c9344456fc38526ab8fe8cbe4718a2fec5dd0896a995"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:1129bf822c8d23dcbfd076d88f9771e562afd2bde2567d4832483b0fba9b3e20"
 generated: true
 title: "NFDD"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # NFDD
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-n.html#NFDD)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-n.html#pcg-nfdd)
 
 ## Official Text
 
-NFDD-
+NFDD–
 
 ## See Also
 

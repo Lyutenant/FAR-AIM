@@ -4,9 +4,9 @@ type: "glossary"
 term: "RADAR ENVIRONMENT"
 letter: "R"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:c74b313de0ff024084f3d0434070d5cd563024a6e4d84430a9f339703ef44595"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:b73558ac374dcb42a8ee1a802fb06c377835852bb0f4b96de12c09f2638b2be9"
 generated: true
 title: "RADAR ENVIRONMENT"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # RADAR ENVIRONMENT
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#RADAR_ENVIRONMENT)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#pcg-radar-environment)
 
 ## Official Text
 
-RADAR ENVIRONMENT- An area in which radar service may be provided.
+RADAR ENVIRONMENT– An area in which radar service may be provided.
 
 ## See Also
 

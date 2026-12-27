@@ -5,9 +5,9 @@ citation: "AIM Chapter 6, Section 5"
 chapter: 6
 section: 5
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:31276dbb4f8bcd512b55b6bc22e10ce432a63ef3b119b7861d92277663ab6745"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:aec662415e805087c8171cad037f4ce4bd42d7bf65136720f29648f37011b2e1"
 generated: true
 title: "Aircraft Rescue and Fire Fighting Communications"
 aliases:
@@ -21,7 +21,7 @@ cssclasses:
 # AIM Chapter 6, Section 5 — Aircraft Rescue and Fire Fighting Communications
 
 > [!info] Source
-> FAA Aeronautical Information Manual, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap6_section_5.html)
+> FAA Aeronautical Information Manual, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap6_section_5.html)
 
 ## Paragraphs
 

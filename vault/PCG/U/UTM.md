@@ -4,9 +4,9 @@ type: "glossary"
 term: "UTM"
 letter: "U"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:57832e7a1d9c6b0ebae246f7b546a8b638ba7fb103f7cfeec428826761a3f3cd"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:8af3a4ccc7913a219c52354921e01d10068436b4d8b6e5d4c9e0a449abd0f719"
 generated: true
 title: "UTM"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # UTM
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-u.html#UTM)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-u.html#pcg-utm)
 
 ## Official Text
 
-UTM-
+UTM–
 
 ## See Also
 

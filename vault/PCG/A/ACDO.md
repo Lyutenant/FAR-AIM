@@ -4,9 +4,9 @@ type: "glossary"
 term: "ACDO"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:3c87cd09ac92a52c057ff89cc2f304b4434f664bc82c4f5881fb6b2b6dc026ec"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:274f97da7e2ab18cfd3ab46874b9ddeaf86889b94fa9ab6eb42e90dac16ef9f6"
 generated: true
 title: "ACDO"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # ACDO
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#ACDO)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-acdo)
 
 ## Official Text
 
-ACDO-
+ACDO–
 
 ## See Also
 

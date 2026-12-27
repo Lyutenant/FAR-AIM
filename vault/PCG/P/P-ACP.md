@@ -1,30 +1,28 @@
 ---
 id: "pcg-p-acp"
 type: "glossary"
-term: "P‐ACP"
+term: "P-ACP"
 letter: "P"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:b5eb717089d8662d8efca9a2245d24e1dacc0fdfca86022a10e52eac1d8368df"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:4c373127c592fab6badfdce419bd8fa6d54458878afa0cb1b07282568c54a656"
 generated: true
-title: "P‐ACP"
-aliases:
-  - "P‐ACP"
+title: "P-ACP"
 tags:
   - "pcg"
 cssclasses:
   - "far-aim-text"
 ---
 
-# P‐ACP
+# P-ACP
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-p.html)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-p.html#pcg-p-acp)
 
 ## Official Text
 
-P‐ACP-
+P-ACP–
 
 ## See Also
 

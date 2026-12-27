@@ -4,9 +4,9 @@ type: "glossary"
 term: "BELOW MINIMUMS"
 letter: "B"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:549362b60a8b52986257d0c35c6d399be39b586da6096c2d354c6e8fb5230896"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:8def1d0d2c268863426e8b166da4fdb11eb2a0a3bfa3ff9031c79af2540ad3d2"
 generated: true
 title: "BELOW MINIMUMS"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # BELOW MINIMUMS
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-b.html#BELOW_MINIMUMS)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-b.html#pcg-below-minimums)
 
 ## Official Text
 
-BELOW MINIMUMS- Weather conditions below the minimums prescribed by regulation for the particular action involved; e.g., landing minimums, takeoff minimums.
+BELOW MINIMUMS– Weather conditions below the minimums prescribed by regulation for the particular action involved; e.g., landing minimums, takeoff minimums.

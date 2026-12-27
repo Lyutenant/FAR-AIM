@@ -4,9 +4,9 @@ type: "glossary"
 term: "FLIGHT INFORMATION REGION"
 letter: "F"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:e1455a1504dd80a484051cbc9687e4cfdb6f1683bc9d3f8aaeb12f7d3e256286"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:5826cc223d62459897b6a7af3d73d05036b1835ae70b0fd6a3e6507f9e0158c2"
 generated: true
 title: "FLIGHT INFORMATION REGION"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # FLIGHT INFORMATION REGION
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-f.html#FLIGHT_INFORMATION_REGION)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-f.html#pcg-flight-information-region)
 
 ## Official Text
 
-FLIGHT INFORMATION REGION- An airspace of defined dimensions within which Flight Information Service and Alerting Service are provided.
+FLIGHT INFORMATION REGION– An airspace of defined dimensions within which Flight Information Service and Alerting Service are provided.
 
 - **a.** Flight Information Service. A service provided for the purpose of giving advice and information useful for the safe and efficient conduct of flights.
 

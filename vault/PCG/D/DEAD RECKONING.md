@@ -4,9 +4,9 @@ type: "glossary"
 term: "DEAD RECKONING"
 letter: "D"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:3cd24ed438a9e3bd91c5712074fc172f679d46da6a539a3632f330d6a050968e"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:7aa3e72a12dadc5e28d9579f00c49a71f7b6905af523060c172935e8739145dd"
 generated: true
 title: "DEAD RECKONING"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # DEAD RECKONING
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-d.html#DEAD_RECKONING)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-d.html#pcg-dead-reckoning)
 
 ## Official Text
 
-DEAD RECKONING- Dead reckoning, as applied to flying, is the navigation of an airplane solely by means of computations based on airspeed, course, heading, wind direction, and speed, groundspeed, and elapsed time.
+DEAD RECKONING– Dead reckoning, as applied to flying, is the navigation of an airplane solely by means of computations based on airspeed, course, heading, wind direction, and speed, groundspeed, and elapsed time.

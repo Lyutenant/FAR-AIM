@@ -4,9 +4,9 @@ type: "glossary"
 term: "ARO"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:15684f0030c82a9e4650ce15671e3ede8a2e257cab7ea3426d1573c980b7c1f1"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:27251393ea4da75edb648d071e400456575fe5ac686e8d5a246ac2f8b79f4347"
 generated: true
 title: "ARO"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # ARO
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#ARO)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-aro)
 
 ## Official Text
 
-ARO-
+ARO–
 
 ## See Also
 

@@ -4,9 +4,9 @@ type: "glossary"
 term: "OFT"
 letter: "O"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:2a132722b63ae6c189e196c417565984cee41732695e3bb06508c9f33fcc06a4"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:5669bd24a3fd7477f16e511370eae85a3dd021ec00ba4c4203fa8e75a3887f6f"
 generated: true
 title: "OFT"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # OFT
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-o.html#OFT)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-o.html#pcg-oft)
 
 ## Official Text
 
-OFT-
+OFT–
 
 ## See Also
 

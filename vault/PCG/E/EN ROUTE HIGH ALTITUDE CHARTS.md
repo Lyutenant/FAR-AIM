@@ -4,9 +4,9 @@ type: "glossary"
 term: "EN ROUTE HIGH ALTITUDE CHARTS"
 letter: "E"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:35ca88323917f5a6c86c9e6bfc8750c50bc629f7fab0f517a8c4fee405d2f8b4"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:49894291fd65442c3daf13a69cead9f9e3347e1eef4a4c2009d8e1e9cb14e3da"
 generated: true
 title: "EN ROUTE HIGH ALTITUDE CHARTS"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # EN ROUTE HIGH ALTITUDE CHARTS
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-e.html#EN_ROUTE_HIGH_ALTITUDE_CHARTS)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-e.html#pcg-en-route-high-altitude-charts)
 
 ## Official Text
 
-EN ROUTE HIGH ALTITUDE CHARTS-
+EN ROUTE HIGH ALTITUDE CHARTS–
 
 ## See Also
 

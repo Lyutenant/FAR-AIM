@@ -4,9 +4,9 @@ type: "glossary"
 term: "IDENTIFICATION [ICAO]"
 letter: "I"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:06a5ec2d31f4064de4bcfc884e7e4d1547aa5758ea5c5c7a0792937acbe74599"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:69764da55317f190b5441ca19f4cbfd314172d2843fd6c031cca1c11996998f3"
 generated: true
 title: "IDENTIFICATION [ICAO]"
 aliases:
@@ -20,8 +20,8 @@ cssclasses:
 # IDENTIFICATION \[ICAO]
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-i.html)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-i.html#pcg-identification-icao)
 
 ## Official Text
 
-IDENTIFICATION \[ICAO]- The situation which exists when the position indication of a particular aircraft is seen on a situation display and positively identified.
+IDENTIFICATION \[ICAO]– The situation which exists when the position indication of a particular aircraft is seen on a situation display and positively identified.

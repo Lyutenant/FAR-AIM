@@ -4,9 +4,9 @@ type: "glossary"
 term: "RADAR ADVISORY"
 letter: "R"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:b2a227d0f309fc759862469aacd496c995ec0742087c6c4baf682d5ffb16b90e"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:6db6636ba15e0be944a95a2650eef596c598a7280f5d0ac4835a17e054f531d2"
 generated: true
 title: "RADAR ADVISORY"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # RADAR ADVISORY
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#RADAR_ADVISORY)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#pcg-radar-advisory)
 
 ## Official Text
 
-RADAR ADVISORY- The provision of advice and information based on radar observations.
+RADAR ADVISORY– The provision of advice and information based on radar observations.
 
 ## See Also
 

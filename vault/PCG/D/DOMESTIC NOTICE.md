@@ -4,9 +4,9 @@ type: "glossary"
 term: "DOMESTIC NOTICE"
 letter: "D"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:2c4badbe0b9ad5586ded1e1c8c1e270e5a36969c29587b7ceb65b31e159aa294"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:c4ce0b0c0dd97d5fa636b73318fce8ea303651d0443d5878f001af190d72f2eb"
 generated: true
 title: "DOMESTIC NOTICE"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # DOMESTIC NOTICE
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-d.html#DOMESTIC_NOTICE)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-d.html#pcg-domestic-notice)
 
 ## Official Text
 
-DOMESTIC NOTICE- A special notice or notice containing graphics or plain language text pertaining to almost every aspect of aviation, such as military training areas, large scale sporting events, air show information, Special Traffic Management Programs (STMPs), and airport-specific information. These notices are applicable to operations within the United States and can be found on the Domestic Notices website.
+DOMESTIC NOTICE– A special notice or notice containing graphics or plain language text pertaining to almost every aspect of aviation, such as military training areas, large scale sporting events, air show information, Special Traffic Management Programs (STMPs), and airport–specific information. These notices are applicable to operations within the United States and can be found on the Domestic Notices website.

@@ -4,9 +4,9 @@ type: "glossary"
 term: "MOVING AIRSPACE RESERVATION"
 letter: "M"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:caf44cc219f5f1c21b00e84402e67198401dc54fb31567a5c4d28087801eb483"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:4246c3aec952c4e437671206696a97e359ba351ab5fa33b52254d3c576d73f98"
 generated: true
 title: "MOVING AIRSPACE RESERVATION"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # MOVING AIRSPACE RESERVATION
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-m.html#MOVING_AIRSPACE_RESERVATION)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-m.html#pcg-moving-airspace-reservation)
 
 ## Official Text
 
-MOVING AIRSPACE RESERVATION- The term used in oceanic ATC for airspace that encompasses oceanic activities and advances with the mission progress; i.e., the reservation moves with the aircraft or flight.
+MOVING AIRSPACE RESERVATION– The term used in oceanic ATC for airspace that encompasses oceanic activities and advances with the mission progress; i.e., the reservation moves with the aircraft or flight.
 
 ## See Also
 

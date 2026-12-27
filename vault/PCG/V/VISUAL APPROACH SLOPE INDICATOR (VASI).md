@@ -4,9 +4,9 @@ type: "glossary"
 term: "VISUAL APPROACH SLOPE INDICATOR (VASI)"
 letter: "V"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:b075555110fa884557b957d62c829bf6a86b7d1f51607acbf078dd4447ea3b54"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:7b8450f6ebae64d794b797ed54bd9b8617ea4ac0effa87e7092b29eedc9940ec"
 generated: true
 title: "VISUAL APPROACH SLOPE INDICATOR (VASI)"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # VISUAL APPROACH SLOPE INDICATOR (VASI)
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-v.html#VISUAL_APPROACH_SLOPE_INDICATOR_VASI)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-v.html#pcg-visual-approach-slope-indicator-vasi)
 
 ## Official Text
 
-VISUAL APPROACH SLOPE INDICATOR (VASI)-
+VISUAL APPROACH SLOPE INDICATOR (VASI)–
 
 ## See Also
 

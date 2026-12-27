@@ -4,9 +4,9 @@ type: "glossary"
 term: "IFR CONDITIONS"
 letter: "I"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:dfe214ace815af37d2747d20f3076ac24dc6003ed76241cd93a955c5503eeb1d"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:c5925f94e2a2eb7c5ac8fb6f595051e2ad696f01878801d5c9b3de7d7adb2bc3"
 generated: true
 title: "IFR CONDITIONS"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # IFR CONDITIONS
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-i.html#IFR_CONDITIONS)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-i.html#pcg-ifr-conditions)
 
 ## Official Text
 
-IFR CONDITIONS- Weather conditions below the minimum for flight under visual flight rules.
+IFR CONDITIONS– Weather conditions below the minimum for flight under visual flight rules.
 
 ## See Also
 

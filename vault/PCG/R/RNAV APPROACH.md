@@ -4,9 +4,9 @@ type: "glossary"
 term: "RNAV APPROACH"
 letter: "R"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:b3c0d55c55f0ceabe1035b30056b6e4b7b741b231c2bf5e90a8ffa72c0749c25"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:5c658b5d8d5cfd3dc1030a6c9ad5b8b32629569d92214e5183e3c47a28202b6f"
 generated: true
 title: "RNAV APPROACH"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # RNAV APPROACH
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#RNAV_APPROACH)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#pcg-rnav-approach)
 
 ## Official Text
 
-RNAV APPROACH- An instrument approach procedure which relies on aircraft area navigation equipment for navigational guidance.
+RNAV APPROACH– An instrument approach procedure which relies on aircraft area navigation equipment for navigational guidance.
 
 ## See Also
 

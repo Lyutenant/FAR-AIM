@@ -4,9 +4,9 @@ type: "glossary"
 term: "ADLY"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:aacea4589ff18ff85f043773a1bad1a9da3b25c25093e61571d389f688516b96"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:a2472d7561867e70cf73b730814c57a94387e8d59b6131fe359e27b39d241a67"
 generated: true
 title: "ADLY"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # ADLY
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#ADLY)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-adly)
 
 ## Official Text
 
-ADLY-
+ADLY–
 
 ## See Also
 

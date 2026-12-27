@@ -4,9 +4,9 @@ type: "glossary"
 term: "CONTROL AREA [ICAO]"
 letter: "C"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:3f9167c7e56d99c1be1276ed94fc25ca0f19bff384c4e5f6ffe8fc657d0bb5b0"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:cf14cbdcfee564eb43140866011064e53193b8d5738a9b4c1d50a0622d5f2b33"
 generated: true
 title: "CONTROL AREA [ICAO]"
 aliases:
@@ -20,8 +20,8 @@ cssclasses:
 # CONTROL AREA \[ICAO]
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html#pcg-control-area-icao)
 
 ## Official Text
 
-CONTROL AREA \[ICAO]- A controlled airspace extending upwards from a specified limit above the earth.
+CONTROL AREA \[ICAO]– A controlled airspace extending upwards from a specified limit above the earth.

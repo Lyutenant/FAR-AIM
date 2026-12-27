@@ -4,9 +4,9 @@ type: "glossary"
 term: "TAWS"
 letter: "T"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:f1c49122ae4b3302d429b75831873a55f997f33a413ff351e818ce3ccb46f7fa"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:3ec958313d3906d38935801310532cc704543ead02195893f2e407e7596f1082"
 generated: true
 title: "TAWS"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # TAWS
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#TAWS)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#pcg-taws)
 
 ## Official Text
 
-TAWS-
+TAWS–
 
 ## See Also
 

@@ -4,9 +4,9 @@ type: "glossary"
 term: "ADR"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:ec02ac829f637099e398a538d7c7ed289c3e7488a2f92b49d4e1fae92a3e233d"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:0c34abaf7be1ef8aa43f3a0bac8ef8932e4d4e31470f13534248397cba896a16"
 generated: true
 title: "ADR"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # ADR
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#ADR)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-adr)
 
 ## Official Text
 
-ADR-
+ADR–
 
 ## See Also
 

@@ -5,9 +5,9 @@ citation: "AIM Chapter 3, Section 1"
 chapter: 3
 section: 1
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:7dbd127f3e9d2aee7fb7d7a849708acf6e33d21a62878adfbc671d6cdccdd24e"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:95ce4774679f7263e86686443adb0064a74cb21ca7fd502e05b079a5e0bdf649"
 generated: true
 title: "General"
 tags:
@@ -19,7 +19,7 @@ cssclasses:
 # AIM Chapter 3, Section 1 — General
 
 > [!info] Source
-> FAA Aeronautical Information Manual, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap3_section_1.html)
+> FAA Aeronautical Information Manual, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap3_section_1.html)
 
 ## Paragraphs
 

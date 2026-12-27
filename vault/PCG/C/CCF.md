@@ -4,9 +4,9 @@ type: "glossary"
 term: "CCF"
 letter: "C"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:3899cc01c5a6057a139779690c4b32bf13715d69e7ff88ca7c0ba849ed5e4499"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:800761c0f3789e9d02430c5f4a2475456be04e43a575a73cc492c25367e4969c"
 generated: true
 title: "CCF"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # CCF
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html#CCF)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html#pcg-ccf)
 
 ## Official Text
 
-CCF-
+CCF–
 
 ## See Also
 

@@ -4,9 +4,9 @@ type: "glossary"
 term: "OM"
 letter: "O"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:c5d562b93a1c03b9b50e383e0ae7cb10fa0e0755535b14a51288f0fc9fbb6978"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:1dbe70f1cfec9845589f745b76c8559997b4cc93544c98af22c79662281135ee"
 generated: true
 title: "OM"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # OM
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-o.html#OM)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-o.html#pcg-om)
 
 ## Official Text
 
-OM-
+OM–
 
 ## See Also
 

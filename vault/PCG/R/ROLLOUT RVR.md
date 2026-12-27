@@ -4,9 +4,9 @@ type: "glossary"
 term: "ROLLOUT RVR"
 letter: "R"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:cdc818a297838036ef67cf54557f8bb00ae26b72249c12a6a6742ccbef55787d"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:5998cc3266940925cb4a3eeb77a874e4c32e793cd5d6dccf03955cbe0602f3a5"
 generated: true
 title: "ROLLOUT RVR"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # ROLLOUT RVR
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#ROLLOUT_RVR)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#pcg-rollout-rvr)
 
 ## Official Text
 
-ROLLOUT RVR-
+ROLLOUT RVR–
 
 ## See Also
 

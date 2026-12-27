@@ -5,9 +5,9 @@ citation: "AIM Chapter 3, Section 5"
 chapter: 3
 section: 5
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:315c7618c414f707dd7451552acb6e09dab4c3870e84b2e2740721c42300fe8b"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:b832c4ad586d0f956a16adea4e9f44044623adf8029558c3929893a4ad2a7494"
 generated: true
 title: "Other Airspace Areas"
 aliases:
@@ -21,7 +21,7 @@ cssclasses:
 # AIM Chapter 3, Section 5 — Other Airspace Areas
 
 > [!info] Source
-> FAA Aeronautical Information Manual, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap3_section_5.html)
+> FAA Aeronautical Information Manual, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap3_section_5.html)
 
 ## Paragraphs
 

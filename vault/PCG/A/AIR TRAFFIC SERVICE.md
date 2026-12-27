@@ -4,9 +4,9 @@ type: "glossary"
 term: "AIR TRAFFIC SERVICE"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:998e4bbef15c96507b198f3078b2cce7bf373378f91b70f954674b54e8589320"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:4f676c24fd86e812f785b8f584ec23e7ba09867bc67798190dd495a676b04fc2"
 generated: true
 title: "AIR TRAFFIC SERVICE"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # AIR TRAFFIC SERVICE
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#AIR_TRAFFIC_SERVICE)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-air-traffic-service)
 
 ## Official Text
 
-AIR TRAFFIC SERVICE- A generic term meaning:
+AIR TRAFFIC SERVICE– A generic term meaning:
 
 - **a.** Flight Information Service.
 
@@ -32,8 +32,8 @@ AIR TRAFFIC SERVICE- A generic term meaning:
 
 - **d.** Air Traffic Control Service:
 
-- **e.** Area Control Service,
+    - **1.** Area Control Service,
 
-- **f.** Approach Control Service, or
+    - **2.** Approach Control Service, or
 
-- **g.** Airport Control Service.
+    - **3.** Airport Control Service.

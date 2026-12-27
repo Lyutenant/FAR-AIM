@@ -4,9 +4,9 @@ type: "glossary"
 term: "PT"
 letter: "P"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:dfbac4b52916747ee09c6b68ca2a0aaea1499e9425086526c847a497537d5f2f"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:12f82207cee9a1aa7cdcdaba99eb052e6c12d39e0fbfb68b9c6944ef9f661f1e"
 generated: true
 title: "PT"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # PT
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-p.html#PT)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-p.html#pcg-pt)
 
 ## Official Text
 
-PT-
+PT–
 
 ## See Also
 

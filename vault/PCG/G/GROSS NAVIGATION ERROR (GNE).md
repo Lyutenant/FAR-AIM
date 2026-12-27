@@ -4,9 +4,9 @@ type: "glossary"
 term: "GROSS NAVIGATION ERROR (GNE)"
 letter: "G"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:dfd36f24712a379573ae9ed2bb70cc274d92525ef8aaa72d664e6ce12263cb02"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:2613d2b9e73a0b963465ae7372ce8de9f8b857aecba3c11f46d153561236d514"
 generated: true
 title: "GROSS NAVIGATION ERROR (GNE)"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # GROSS NAVIGATION ERROR (GNE)
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-g.html#GROSS_NAVIGATION_ERROR_GNE)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-g.html#pcg-gross-navigation-error-gne)
 
 ## Official Text
 
-GROSS NAVIGATION ERROR (GNE) - A lateral deviation of 10 NM or more from the aircraft's cleared route.
+GROSS NAVIGATION ERROR (GNE)– A lateral deviation of 10 NM or more from the aircraft's cleared route.

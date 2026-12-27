@@ -4,9 +4,9 @@ type: "glossary"
 term: "AIT"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:d71ce3b29b7b70f6ef03bf93fded6afd3c64f87f3bf21afc5a0e7e7632670509"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:d0e41c9d24413771978335cfa8d94f2befc1286621203b9509a8423c57d32342"
 generated: true
 title: "AIT"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # AIT
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#AIT)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-ait)
 
 ## Official Text
 
-AIT-
+AIT–
 
 ## See Also
 

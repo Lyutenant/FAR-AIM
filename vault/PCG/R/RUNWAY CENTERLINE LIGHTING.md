@@ -4,9 +4,9 @@ type: "glossary"
 term: "RUNWAY CENTERLINE LIGHTING"
 letter: "R"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:c9f623fa24ccbca80f09a143fd016712b5af5b8bb024949b9dc051d3b296fc25"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:dd955780a744c13d1eb0e50618fb1edde0556014cf638dd2dc6d030972ace6af"
 generated: true
 title: "RUNWAY CENTERLINE LIGHTING"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # RUNWAY CENTERLINE LIGHTING
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#RUNWAY_CENTERLINE_LIGHTING)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#pcg-runway-centerline-lighting)
 
 ## Official Text
 
-RUNWAY CENTERLINE LIGHTING-
+RUNWAY CENTERLINE LIGHTING–
 
 ## See Also
 

@@ -4,9 +4,9 @@ type: "glossary"
 term: "RRIA"
 letter: "R"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:d3ef5f9e13ebb005bad2c98d4055d96407b2d8004ef13e6e69a7d91a7f366731"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:1e2ba211c85bcffeab79f501696dc6873301166353c520c815f18f9002de2595"
 generated: true
 title: "RRIA"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # RRIA
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#RRIA)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#pcg-rria)
 
 ## Official Text
 
-RRIA-
+RRIA–
 
 ## See Also
 

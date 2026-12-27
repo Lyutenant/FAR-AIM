@@ -4,9 +4,9 @@ type: "glossary"
 term: "AIRCRAFT"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:51170478ec48569f5fb1e66cbc9774919698fea1e670f2c0aa750ff7b6a05399"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:62bc0147b264aa02d005504a4099473df5db45e970672efe799c8221fdc09661"
 generated: true
 title: "AIRCRAFT"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # AIRCRAFT
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#AIRCRAFT)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-aircraft)
 
 ## Official Text
 
-AIRCRAFT- Device(s) that are used or intended to be used for flight in the air, and when used in air traffic control terminology, may include the flight crew. The term is inclusive of all types, including but not limited to, airplane, glider, lighter‐than‐air, powered‐lift, and rotorcraft.
+AIRCRAFT– Device(s) that are used or intended to be used for flight in the air, and when used in air traffic control terminology, may include the flight crew. The term is inclusive of all types, including but not limited to, airplane, glider, lighter-than-air, powered-lift, and rotorcraft.
 
 ## See Also
 

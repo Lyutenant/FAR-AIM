@@ -4,9 +4,9 @@ type: "glossary"
 term: "MINIMUMS"
 letter: "M"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:e8b9c3ea541bb3375c0c9a6f31eb505485f8729d9ed46439e4acd86c519a9784"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:2e1c54dd8efc119a66d1b29fd3943e2bc5218c19629f95875cdb8e01b5dee53f"
 generated: true
 title: "MINIMUMS"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # MINIMUMS
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-m.html#MINIMUMS)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-m.html#pcg-minimums)
 
 ## Official Text
 
-MINIMUMS- Weather condition requirements established for a particular operation or type of operation; e.g., IFR takeoff or landing, alternate airport for IFR flight plans, VFR flight, etc.
+MINIMUMS– Weather condition requirements established for a particular operation or type of operation; e.g., IFR takeoff or landing, alternate airport for IFR flight plans, VFR flight, etc.
 
 ## See Also
 

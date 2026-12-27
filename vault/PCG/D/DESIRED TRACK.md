@@ -4,9 +4,9 @@ type: "glossary"
 term: "DESIRED TRACK"
 letter: "D"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:57842908101622ad86a7e1fb1e0bf752ed22435527cc66fdb8f9b8fb34f4e432"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:71ca3df090c78018c076fb901ff374050a73d373370087952e66d4495cb7c13c"
 generated: true
 title: "DESIRED TRACK"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # DESIRED TRACK
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-d.html#DESIRED_TRACK)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-d.html#pcg-desired-track)
 
 ## Official Text
 
-DESIRED TRACK- The planned or intended track between two waypoints. It is measured in degrees from either magnetic or true north. The instantaneous angle may change from point to point along the great circle track between waypoints.
+DESIRED TRACK– The planned or intended track between two waypoints. It is measured in degrees from either magnetic or true north. The instantaneous angle may change from point to point along the great circle track between waypoints.

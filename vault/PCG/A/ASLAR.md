@@ -4,9 +4,9 @@ type: "glossary"
 term: "ASLAR"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:e5561b97829448978bcf1ea6c39e325edaffe33c787446eea47c5b766bc04aed"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:49341586e007168a682ace6d42f6d2e0a3877094552caeb79d9d7e42721e978c"
 generated: true
 title: "ASLAR"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # ASLAR
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#ASLAR)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-aslar)
 
 ## Official Text
 
-ASLAR-
+ASLAR–
 
 ## See Also
 

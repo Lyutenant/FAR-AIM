@@ -4,9 +4,9 @@ type: "glossary"
 term: "AIRPORT MARKING AIDS"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:c312c8de801279eaf2ee3febcb40dd44dc98e5f460240d361fb4ca7830f1e5cc"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:b7265712ee385d123a31d3f0fcfb1652997460e53e2ef2845e024773623ed747"
 generated: true
 title: "AIRPORT MARKING AIDS"
 tags:
@@ -18,13 +18,13 @@ cssclasses:
 # AIRPORT MARKING AIDS
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#AIRPORT_MARKING_AIDS)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-airport-marking-aids)
 
 ## Official Text
 
-AIRPORT MARKING AIDS- Markings used on runway and taxiway surfaces to identify a specific runway, a runway threshold, a centerline, a hold line, etc. A runway should be marked in accordance with its present usage such as:
+AIRPORT MARKING AIDS– Markings used on runway and taxiway surfaces to identify a specific runway, a runway threshold, a centerline, a hold line, etc. A runway should be marked in accordance with its present usage such as:
 
-- **a.**
+- **a.** Visual.
 
 - **b.** Nonprecision instrument.
 

@@ -4,9 +4,9 @@ type: "glossary"
 term: "ALNOT"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:6043cbe66220f7608c78c17e2c43c8566ce13b6d92c35cb6361369ce6b3aa6ca"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:bc5f4fe16b63562ed463594643c751ab1eb615087c5ca3b7cbf20d11e9294d28"
 generated: true
 title: "ALNOT"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # ALNOT
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#ALNOT)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-alnot)
 
 ## Official Text
 
-ALNOT-
+ALNOT–
 
 ## See Also
 

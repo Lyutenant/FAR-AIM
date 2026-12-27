@@ -4,9 +4,9 @@ type: "glossary"
 term: "HIGH SPEED TURNOFF"
 letter: "H"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:f63e43347af0bac887b5e7feeae104194d972507a855a763ad2ea4f8da551ccd"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:ccf440517002675a37306bfc41df77815f28b0a36d6fe6a08c3002c58f289e9f"
 generated: true
 title: "HIGH SPEED TURNOFF"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # HIGH SPEED TURNOFF
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-h.html#HIGH_SPEED_TURNOFF)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-h.html#pcg-high-speed-turnoff)
 
 ## Official Text
 
-HIGH SPEED TURNOFF-
+HIGH SPEED TURNOFF–
 
 ## See Also
 

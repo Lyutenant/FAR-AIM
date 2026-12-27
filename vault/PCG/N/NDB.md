@@ -4,9 +4,9 @@ type: "glossary"
 term: "NDB"
 letter: "N"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:ecfefdd0ae1356481a78b8c01c49b8204c9f519006541af9eb3acd23599804c0"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:2f35763c42c37b850cdbe157652dcd46ea4d8934cabf2cf1f9088046fd2307fe"
 generated: true
 title: "NDB"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # NDB
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-n.html#NDB)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-n.html#pcg-ndb)
 
 ## Official Text
 
-NDB-
+NDB–
 
 ## See Also
 

@@ -4,9 +4,9 @@ type: "aim_chapter"
 citation: "AIM Chapter 8"
 chapter: 8
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:0a18a1209b4721a1dfbcd2ab9a8e081bacb04e1e4227b8b52c2097aae9708b30"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:d10190287741f3479dcff3b57133fc9d567b141877378a02f395e65d8c998a14"
 generated: true
 title: "Medical Facts for Pilots"
 aliases:
@@ -18,7 +18,7 @@ tags:
 # AIM Chapter 8 — Medical Facts for Pilots
 
 > [!info] Source
-> FAA Aeronautical Information Manual, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap_8.html)
+> FAA Aeronautical Information Manual, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap_8.html)
 
 ## Contents
 

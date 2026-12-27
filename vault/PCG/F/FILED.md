@@ -4,9 +4,9 @@ type: "glossary"
 term: "FILED"
 letter: "F"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:899f7fe8b4cacf621fab602e92e877543c45b72fca519a0e1caaed68fa9426f0"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:dcdbb12b2a057055a262dbe3b70cb7cbc26da1f39e698f216194d91786e5e7f6"
 generated: true
 title: "FILED"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # FILED
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-f.html#FILED)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-f.html#pcg-filed)
 
 ## Official Text
 
-FILED- Normally used in conjunction with flight plans, meaning a flight plan has been submitted to ATC.
+FILED– Normally used in conjunction with flight plans, meaning a flight plan has been submitted to ATC.

@@ -4,9 +4,9 @@ type: "glossary"
 term: "ADDITIONAL SERVICES"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:0d1b4336d85aa91bbd853b16708b5be5b0b81407684c82295af338efd389f6e2"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:da20d0d9d59b5197889365a3a0f6ff10bf19ac4ce5b65442158a7c4b3d40b7e3"
 generated: true
 title: "ADDITIONAL SERVICES"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # ADDITIONAL SERVICES
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#ADDITIONAL_SERVICES)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-additional-services)
 
 ## Official Text
 
-ADDITIONAL SERVICES- Advisory information provided by ATC which includes but is not limited to the following:
+ADDITIONAL SERVICES– Advisory information provided by ATC which includes but is not limited to the following:
 
 - **a.** Traffic advisories.
 

@@ -5,9 +5,9 @@ citation: "AIM Chapter 5, Section 1"
 chapter: 5
 section: 1
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:7fed922a793bf2f516228f02a3c3201003ae77f122a3c6834494804280df69a2"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:29986922c8fa19d933501fc7d21dae824dcc1415edb30b33bd7eeb7ab7cacf29"
 generated: true
 title: "Preflight"
 aliases:
@@ -21,13 +21,13 @@ cssclasses:
 # AIM Chapter 5, Section 1 — Preflight
 
 > [!info] Source
-> FAA Aeronautical Information Manual, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_1.html)
+> FAA Aeronautical Information Manual, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_1.html)
 
 ## Paragraphs
 
 - [[5-1-1|5-1-1 — Preflight Preparation]]
 - [[5-1-2|5-1-2 — Follow IFR Procedures Even When Operating VFR]]
-- [[5-1-3|5-1-3 — Notice to Airmen (NOTAM) System]]
+- [[5-1-3|5-1-3 — Notice to Airmen (NOTAM) Service]]
 - [[5-1-4|5-1-4 — Operational Information System (OIS)]]
 - [[5-1-5|5-1-5 — Flight Plan - VFR Flights]]
 - [[5-1-6|5-1-6 — Flight Plan - IFR Flights]]

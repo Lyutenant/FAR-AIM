@@ -4,9 +4,9 @@ type: "glossary"
 term: "NORMAL OPERATING ZONE (NOZ)"
 letter: "N"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:6bdab60fdf688489d9d323c2b2c2aee583c42a886a71496eeb077890728490e0"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:33c2a81752a587788eb6e28bc4f37b9fc8754d5e44cc9d5e18617b5e903c7eba"
 generated: true
 title: "NORMAL OPERATING ZONE (NOZ)"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # NORMAL OPERATING ZONE (NOZ)
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-n.html#NORMAL_OPERATING_ZONE_NOZ)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-n.html#pcg-normal-operating-zone-noz)
 
 ## Official Text
 
-NORMAL OPERATING ZONE (NOZ)- The NOZ is the operating zone within which aircraft flight remains during normal independent simultaneous parallel ILS approaches.
+NORMAL OPERATING ZONE (NOZ)– The NOZ is the operating zone within which aircraft flight remains during normal independent simultaneous parallel ILS approaches.

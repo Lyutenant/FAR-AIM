@@ -4,9 +4,9 @@ type: "glossary"
 term: "CRUISING LEVEL"
 letter: "C"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:846be0dc1d0bbf60b24cb451de60f8e57435657809163e3734d81a40faee5dc6"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:48a96b02ec21718b27363831001bd940709c16592db27ef5ed7b94cba48dacb9"
 generated: true
 title: "CRUISING LEVEL"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # CRUISING LEVEL
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html#CRUISING_LEVEL)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html#pcg-cruising-level)
 
 ## Official Text
 
-CRUISING LEVEL-
+CRUISING LEVEL–
 
 ## See Also
 

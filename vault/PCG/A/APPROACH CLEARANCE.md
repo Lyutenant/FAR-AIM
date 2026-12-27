@@ -4,9 +4,9 @@ type: "glossary"
 term: "APPROACH CLEARANCE"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:7b845dd0fd2bcf448cff8f4dd018b32c33e48de8505075d3021d5182e41581e2"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:199f934e2c5bef132fa10b8e39ac03352bd38a7c7930ecf76fb9b21de3c64474"
 generated: true
 title: "APPROACH CLEARANCE"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # APPROACH CLEARANCE
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#APPROACH_CLEARANCE)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-approach-clearance)
 
 ## Official Text
 
-APPROACH CLEARANCE- Authorization by ATC for a pilot to conduct an instrument approach. The type of instrument approach for which a clearance and other pertinent information is provided in the approach clearance when required.
+APPROACH CLEARANCE– Authorization by ATC for a pilot to conduct an instrument approach. The type of instrument approach for which a clearance and other pertinent information is provided in the approach clearance when required.
 
 ## See Also
 

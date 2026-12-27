@@ -4,8 +4,8 @@ type: "glossary"
 term: "TAKEOFF HOLD LIGHTS (THL)"
 letter: "T"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
+effective_date: "2026-12-24"
+change: 0
 canonical_hash: "sha256:ae53b48979f5993822c9f1e3538af2e9550981b0765faec0d1f3a76bc6699891"
 generated: true
 title: "TAKEOFF HOLD LIGHTS (THL)"
@@ -18,7 +18,7 @@ cssclasses:
 # TAKEOFF HOLD LIGHTS (THL)
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#pcg-takeoff-hold-lights-thl)
 
 ## Official Text
 

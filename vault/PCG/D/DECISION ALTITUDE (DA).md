@@ -4,9 +4,9 @@ type: "glossary"
 term: "DECISION ALTITUDE (DA)"
 letter: "D"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:b6ed4a786f7f789d0dd36e7c46c3fee6a1bf2b5234e63c9706d998825e0d3e40"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:5b929817dfd99e90d99092219471206a635dd992916b16962db7aede535e6422"
 generated: true
 title: "DECISION ALTITUDE (DA)"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # DECISION ALTITUDE (DA)
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-d.html#DECISION_ALTITUDE_DA)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-d.html#pcg-decision-altitude-da)
 
 ## Official Text
 
-DECISION ALTITUDE (DA)- A specified altitude (mean sea level (MSL)) on an instrument approach procedure (ILS, GLS, vertically guided RNAV) at which the pilot must decide whether to continue the approach or initiate an immediate missed approach if the pilot does not see the required visual references.
+DECISION ALTITUDE (DA)– A specified altitude (mean sea level (MSL)) on an instrument approach procedure (ILS, GLS, vertically guided RNAV) at which the pilot must decide whether to continue the approach or initiate an immediate missed approach if the pilot does not see the required visual references.

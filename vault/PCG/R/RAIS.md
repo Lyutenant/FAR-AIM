@@ -4,9 +4,9 @@ type: "glossary"
 term: "RAIS"
 letter: "R"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:032aaaf755be5c81adcf379ef0d4063ab35211e43f807d0d9a02d85d35e616a1"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:b6186578c7f3dd39aa3ad38abe9d6e256cb4dcb38fbe3a17c56d98ea966359c0"
 generated: true
 title: "RAIS"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # RAIS
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#RAIS)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#pcg-rais)
 
 ## Official Text
 
-RAIS-
+RAIS–
 
 ## See Also
 

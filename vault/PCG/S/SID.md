@@ -4,9 +4,9 @@ type: "glossary"
 term: "SID"
 letter: "S"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:24f69faec4a4f47cbbaf88df4b02ec04094f1f27b6d7fdc4aeff6c7f825a012e"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:cf0163d752734273d09dd824a3784dae7da27f9a071f1f034243e0124f0dcfff"
 generated: true
 title: "SID"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # SID
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-s.html#SID)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-s.html#pcg-sid)
 
 ## Official Text
 
-SID-
+SID–
 
 ## See Also
 

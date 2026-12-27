@@ -5,9 +5,9 @@ citation: "AIM Chapter 1, Section 1"
 chapter: 1
 section: 1
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:a46e63d7ff4d81911fd1d755a9e5bb86c45c836b4ade94ae7efa632f91f77992"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:234ef4657a8cee0cba13948f421bf46a629fb829fa21207f816a1d291dcae01e"
 generated: true
 title: "Navigation Aids"
 aliases:
@@ -21,7 +21,7 @@ cssclasses:
 # AIM Chapter 1, Section 1 — Navigation Aids
 
 > [!info] Source
-> FAA Aeronautical Information Manual, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html)
+> FAA Aeronautical Information Manual, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html)
 
 ## Paragraphs
 

@@ -4,9 +4,9 @@ type: "glossary"
 term: "COMMON PORTION"
 letter: "C"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:0d3bc92c9cb387e60231129dfec2ff47d1a9c283b5ccc6ed223daf9ce0c0f250"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:ae6a40c2359abdc9336cef99fa6944df22b62729ff30f534db27a214c43f4311"
 generated: true
 title: "COMMON PORTION"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # COMMON PORTION
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html#COMMON_PORTION)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html#pcg-common-portion)
 
 ## Official Text
 
-COMMON PORTION-
+COMMON PORTION–
 
 ## See Also
 

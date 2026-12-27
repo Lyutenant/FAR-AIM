@@ -4,9 +4,9 @@ type: "glossary"
 term: "COMPASS LOCATOR"
 letter: "C"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:905ffad450c5ef4bdb750cff1a5e2e4d44492e9aa3eb712854fa8d54d68b6a8d"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:c70d2bd8861e753b80b8b6acd8781a8b8a03c2ce99e63f302afbe48e183c203d"
 generated: true
 title: "COMPASS LOCATOR"
 tags:
@@ -18,15 +18,15 @@ cssclasses:
 # COMPASS LOCATOR
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html#COMPASS_LOCATOR)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html#pcg-compass-locator)
 
 ## Official Text
 
-COMPASS LOCATOR- A low power, low or medium frequency (L/MF) radio beacon installed at the site of the outer or middle marker of an instrument landing system (ILS). It can be used for navigation at distances of approximately 15 miles or as authorized in the approach procedure.
+COMPASS LOCATOR– A low power, low or medium frequency (L/MF) radio beacon installed at the site of the outer or middle marker of an instrument landing system (ILS). It can be used for navigation at distances of approximately 15 miles or as authorized in the approach procedure.
 
-- **a.** Outer Compass Locator (LOM)- A compass locator installed at the site of the outer marker of an instrument landing system.
+- **a.** Outer Compass Locator (LOM)– A compass locator installed at the site of the outer marker of an instrument landing system.
 
-- **a.** Middle Compass Locator (LMM)- A compass locator installed at the site of the middle marker of an instrument landing system.
+- **b.** Middle Compass Locator (LMM)– A compass locator installed at the site of the middle marker of an instrument landing system.
 
 ## See Also
 

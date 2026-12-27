@@ -4,9 +4,9 @@ type: "glossary"
 term: "NEGATIVE"
 letter: "N"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:58cf9daee9b62cc1429d73649a2f391981c18afd592e63060780216bb8d040a5"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:4550f61a550ce9386e47d972c2535fc3503e58b5cf8a0770be5422faa16aea41"
 generated: true
 title: "NEGATIVE"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # NEGATIVE
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-n.html#NEGATIVE)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-n.html#pcg-negative)
 
 ## Official Text
 
-NEGATIVE- “No,” or “permission not granted,” or “that is not correct.”
+NEGATIVE– “No,” or “permission not granted,” or “that is not correct.”

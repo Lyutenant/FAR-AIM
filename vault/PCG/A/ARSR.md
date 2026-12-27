@@ -4,9 +4,9 @@ type: "glossary"
 term: "ARSR"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:4021b11912e9b0203f9a9d444d9d89377bb6437bebf2fe173b86a09b99219a83"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:5839e10fe7da1516fb59a0d4f6db99d0c740f4791d51b93ee5022a3c41bf77ea"
 generated: true
 title: "ARSR"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # ARSR
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#ARSR)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-arsr)
 
 ## Official Text
 
-ARSR-
+ARSR–
 
 ## See Also
 

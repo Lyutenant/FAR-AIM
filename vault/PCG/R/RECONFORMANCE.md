@@ -4,9 +4,9 @@ type: "glossary"
 term: "RECONFORMANCE"
 letter: "R"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:bea1942492f33d5bd490cd51e5277954a9009dac88743f6423aca42ebcc2e5b4"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:83b8dcea68a04f8f29c6400711924c1a72bd614344cf29d79c69e2175fb2bae9"
 generated: true
 title: "RECONFORMANCE"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # RECONFORMANCE
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#RECONFORMANCE)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#pcg-reconformance)
 
 ## Official Text
 
-RECONFORMANCE- The automated process of bringing an aircraft's Current Plan Trajectory into conformance with its track.
+RECONFORMANCE– The automated process of bringing an aircraft's Current Plan Trajectory into conformance with its track.

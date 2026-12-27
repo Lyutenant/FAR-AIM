@@ -1,27 +1,25 @@
 ---
 id: "pcg-touch-and-go"
 type: "glossary"
-term: "TOUCH‐AND‐GO"
+term: "TOUCH-AND-GO"
 letter: "T"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:6435822fd3cc931f506244935b3d83de9a43794f39674820e7178df32a5b398b"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:1dedda397650c1084235fffca8910bd0d2006ac63048cd3140cb9a7abed68d64"
 generated: true
-title: "TOUCH‐AND‐GO"
-aliases:
-  - "TOUCH‐AND‐GO"
+title: "TOUCH-AND-GO"
 tags:
   - "pcg"
 cssclasses:
   - "far-aim-text"
 ---
 
-# TOUCH‐AND‐GO
+# TOUCH-AND-GO
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#pcg-touch-and-go)
 
 ## Official Text
 
-TOUCH‐AND‐GO- An operation by an aircraft that lands and departs on a runway without stopping or exiting the runway.
+TOUCH-AND-GO– An operation by an aircraft that lands and departs on a runway without stopping or exiting the runway.

@@ -4,9 +4,9 @@ type: "glossary"
 term: "TRANSFER OF CONTROL"
 letter: "T"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:a956483b5d65eabd18baa307d663a589540ff0b3be0915b25c80469b19b0954c"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:752a6eca54b04b32057948a934fd613a2fe1098eee79086c7526820299360784"
 generated: true
 title: "TRANSFER OF CONTROL"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # TRANSFER OF CONTROL
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#TRANSFER_OF_CONTROL)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#pcg-transfer-of-control)
 
 ## Official Text
 
-TRANSFER OF CONTROL- That action whereby the responsibility for the separation of an aircraft is transferred from one controller to another.
+TRANSFER OF CONTROL– That action whereby the responsibility for the separation of an aircraft is transferred from one controller to another.
 
 ## See Also
 

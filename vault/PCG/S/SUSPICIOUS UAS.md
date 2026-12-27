@@ -4,8 +4,8 @@ type: "glossary"
 term: "SUSPICIOUS UAS"
 letter: "S"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
+effective_date: "2026-12-24"
+change: 0
 canonical_hash: "sha256:7494173863c94a0d68a203d1329e8ccb2691711b615e081574731cab7cf4131e"
 generated: true
 title: "SUSPICIOUS UAS"
@@ -18,7 +18,7 @@ cssclasses:
 # SUSPICIOUS UAS
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-s.html)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-s.html#pcg-suspicious-uas)
 
 ## Official Text
 

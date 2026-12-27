@@ -5,9 +5,9 @@ citation: "AIM Chapter 4, Section 6"
 chapter: 4
 section: 6
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:3f22dc1d7aa41107bb3b313bfa1215aeac8745a52c96e59f9c05dff6e3113cdc"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:7ba24ff83fed6102c9ecf1f5b89754737c4ded29e75283333f9b143f275af77e"
 generated: true
 title: "Operational Policy/Procedures for Reduced Vertical Separation Minimum (RVSM) in the Domestic U.S., Alaska, Offshore Airspace and the San Juan FIR"
 aliases:
@@ -21,7 +21,7 @@ cssclasses:
 # AIM Chapter 4, Section 6 — Operational Policy/Procedures for Reduced Vertical Separation Minimum (RVSM) in the Domestic U.S., Alaska, Offshore Airspace and the San Juan FIR
 
 > [!info] Source
-> FAA Aeronautical Information Manual, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_6.html)
+> FAA Aeronautical Information Manual, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_6.html)
 
 ## Paragraphs
 

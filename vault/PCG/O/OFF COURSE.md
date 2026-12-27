@@ -4,9 +4,9 @@ type: "glossary"
 term: "OFF COURSE"
 letter: "O"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:7bb6a961a040dec17850e9d5be977666a1aef5873e371a5d814b583c6aae9b44"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:353e99792064ee76bfcfc2a939763db687c02230ce2fe69a4e8e2d9aed6bd0b5"
 generated: true
 title: "OFF COURSE"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # OFF COURSE
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-o.html#OFF_COURSE)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-o.html#pcg-off-course)
 
 ## Official Text
 
-OFF COURSE- A term used to describe a situation where an aircraft has reported a position fix or is observed on radar at a point not on the ATC‐approved route of flight.
+OFF COURSE– A term used to describe a situation where an aircraft has reported a position fix or is observed on radar at a point not on the ATC-approved route of flight.

@@ -4,9 +4,9 @@ type: "glossary"
 term: "RwyCC"
 letter: "R"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:8a3f16fee6c6ba3bc93a51a3e105cb869178c6fc0286052e3f0a4f945965c1ee"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:b7a4ccf1bc37b000b0feea011654212fe1192832a7470c8011149ee47ee2591c"
 generated: true
 title: "RwyCC"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # RwyCC
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#pcg-rwycc)
 
 ## Official Text
 
-RwyCC-
+RwyCC–
 
 ## See Also
 

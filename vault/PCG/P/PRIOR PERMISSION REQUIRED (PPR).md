@@ -4,8 +4,8 @@ type: "glossary"
 term: "PRIOR PERMISSION REQUIRED (PPR)"
 letter: "P"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
+effective_date: "2026-12-24"
+change: 0
 canonical_hash: "sha256:1eec6801d9db51a053fdfe1a7fa94aafff29583f723c3d74c0b280ef80196a73"
 generated: true
 title: "PRIOR PERMISSION REQUIRED (PPR)"
@@ -18,7 +18,7 @@ cssclasses:
 # PRIOR PERMISSION REQUIRED (PPR)
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-p.html)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-p.html#pcg-prior-permission-required-ppr)
 
 ## Official Text
 

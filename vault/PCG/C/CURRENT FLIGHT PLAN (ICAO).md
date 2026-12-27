@@ -4,9 +4,9 @@ type: "glossary"
 term: "CURRENT FLIGHT PLAN [ICAO]"
 letter: "C"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:cd8107ce150f21a64fb33eace80ef116faa853bf8a092062b14269fddb04115f"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:9fe677ebf4e557fa4f932a10ea928999e593769b15aecfcb5093683b2efc85ac"
 generated: true
 title: "CURRENT FLIGHT PLAN [ICAO]"
 aliases:
@@ -20,8 +20,8 @@ cssclasses:
 # CURRENT FLIGHT PLAN \[ICAO]
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html#pcg-current-flight-plan-icao)
 
 ## Official Text
 
-CURRENT FLIGHT PLAN \[ICAO]- The flight plan, including changes, if any, brought about by subsequent clearances.
+CURRENT FLIGHT PLAN \[ICAO]– The flight plan, including changes, if any, brought about by subsequent clearances.

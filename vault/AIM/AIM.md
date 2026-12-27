@@ -3,9 +3,9 @@ id: "aim"
 type: "index"
 citation: "AIM"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:1a7d7777e0a6a404d404f2e339ac8b0ab16cb99c0958edc1a7eac2060afb60c1"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:ce7839be6cb1d9aca0a695df8d70aee98154c68efb621489324bde9ec3452508"
 generated: true
 title: "Aeronautical Information Manual"
 tags:
@@ -17,15 +17,15 @@ cssclasses:
 # Aeronautical Information Manual
 
 > [!info] Source
-> FAA Aeronautical Information Manual, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/index.html)
+> FAA Aeronautical Information Manual, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/index.html)
 
 ## Official Text
 
 The Aeronautical Information Manual is the official guide to basic flight information and ATC procedures.
 
-Effective: 7/9/2026
+Effective: 12/24/2026
 
-Change: Change 3
+Change: Basic
 
 FAA National Headquarters - Aeronautical Information Services
 

@@ -4,9 +4,9 @@ type: "glossary"
 term: "VCOA"
 letter: "V"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:972a1b77582c5eceb3f0afaeb920ddcf04dc1f065ab4dbc2cf05643b80bf679d"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:91e65af6e091d25481585994e34c396c42cf4e240a690d5f8e504cd82e484209"
 generated: true
 title: "VCOA"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # VCOA
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-v.html#VCOA)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-v.html#pcg-vcoa)
 
 ## Official Text
 
-VCOA-
+VCOA–
 
 ## See Also
 

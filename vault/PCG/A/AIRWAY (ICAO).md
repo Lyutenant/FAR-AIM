@@ -4,9 +4,9 @@ type: "glossary"
 term: "AIRWAY [ICAO]"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:4de1d11e5342bd94b4c0225d8f8498cf031792bfb8400481791143470140c704"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:7f5009f776e6627534adb27d6af032bddc16152da994a7de887d9e207ea322dd"
 generated: true
 title: "AIRWAY [ICAO]"
 aliases:
@@ -20,8 +20,8 @@ cssclasses:
 # AIRWAY \[ICAO]
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#AIRWAY)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-airway-icao)
 
 ## Official Text
 
-AIRWAY \[ICAO]- A control area or portion thereof established in the form of corridor equipped with radio navigational aids.
+AIRWAY \[ICAO]– A control area or portion thereof established in the form of corridor equipped with radio navigational aids.

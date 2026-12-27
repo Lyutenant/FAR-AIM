@@ -4,9 +4,9 @@ type: "glossary"
 term: "VORTAC"
 letter: "V"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:23520cfd63db1ce1a417d9cba177e25df5c03ef5fbee94328b702ef6b48ada81"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:2397a9cb8263bc06d8e2911bf071734ad9a4768e1b06381bae3e824b5a20a55e"
 generated: true
 title: "VORTAC"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # VORTAC
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-v.html#VORTAC)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-v.html#pcg-vortac)
 
 ## Official Text
 
-VORTAC- A navigation aid providing VOR azimuth, TACAN azimuth, and TACAN distance measuring equipment (DME) at one site.
+VORTAC– A navigation aid providing VOR azimuth, TACAN azimuth, and TACAN distance measuring equipment (DME) at one site.
 
 ## See Also
 

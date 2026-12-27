@@ -4,9 +4,9 @@ type: "glossary"
 term: "TRAFFIC MANAGEMENT PROGRAM ALERT"
 letter: "T"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:47bca5a3883e4ddc3fa8d1d1d1a615021dd0bf76609a6d67654e3e6ba834a62a"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:d6b9bc22c60abf59e5743bd9d9435f74d0027c9398bdc08d54a4c190a85a462e"
 generated: true
 title: "TRAFFIC MANAGEMENT PROGRAM ALERT"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # TRAFFIC MANAGEMENT PROGRAM ALERT
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#TRAFFIC_MANAGEMENT_PROGRAM_ALERT)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#pcg-traffic-management-program-alert)
 
 ## Official Text
 
-TRAFFIC MANAGEMENT PROGRAM ALERT- A term used in a Notice to Airmen (NOTAM) issued in conjunction with a special traffic management program to alert pilots to the existence of the program and to refer them to a special traffic management program advisory message for program details. The contraction TMPA is used in NOTAM text.
+TRAFFIC MANAGEMENT PROGRAM ALERT– A term used in a Notice to Airmen (NOTAM) issued in conjunction with a special traffic management program to alert pilots to the existence of the program and to refer them to a special traffic management program advisory message for program details. The contraction TMPA is used in NOTAM text.

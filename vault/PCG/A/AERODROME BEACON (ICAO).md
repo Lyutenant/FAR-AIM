@@ -4,9 +4,9 @@ type: "glossary"
 term: "AERODROME BEACON [ICAO]"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:c9fb6f581a881aa7825395cd649b4f1ecb37826407f462ee975169bdb467e9c4"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:7b6bf4bef16e3d922e98965b8aef58ba4e96d401e9007e7b693bafe7aa8aee53"
 generated: true
 title: "AERODROME BEACON [ICAO]"
 aliases:
@@ -20,8 +20,8 @@ cssclasses:
 # AERODROME BEACON \[ICAO]
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-aerodrome-beacon-icao)
 
 ## Official Text
 
-AERODROME BEACON \[ICAO]- Aeronautical beacon used to indicate the location of an aerodrome from the air.
+AERODROME BEACON \[ICAO]– Aeronautical beacon used to indicate the location of an aerodrome from the air.

@@ -4,9 +4,9 @@ type: "glossary"
 term: "LDA"
 letter: "L"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:5792cfb2e3585ccc94c5dc8eeb4ab726436c114276eb796038d7f0b8a74a7402"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:f16e129795677762ae9e3687cee62f04454f529c94e7778605cefb574adcfd45"
 generated: true
 title: "LDA"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # LDA
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-l.html#LDA)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-l.html#pcg-lda)
 
 ## Official Text
 
-LDA-
+LDA–
 
 ## See Also
 

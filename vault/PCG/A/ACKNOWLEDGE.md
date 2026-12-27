@@ -4,9 +4,9 @@ type: "glossary"
 term: "ACKNOWLEDGE"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:0d2d0a2c77f836ca6c0326d0727c288dfca250e2734da8ae77cb634a3aeac6e6"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:4bb7ccb2879603c851253c19f36712c322b5b889b32bbc4667a0e62f61de87da"
 generated: true
 title: "ACKNOWLEDGE"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # ACKNOWLEDGE
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#ACKNOWLEDGE)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-acknowledge)
 
 ## Official Text
 
-ACKNOWLEDGE- Let me know that you have received and understood this message.
+ACKNOWLEDGE– Let me know that you have received and understood this message.

@@ -4,9 +4,9 @@ type: "glossary"
 term: "TAKEOFF RUN AVAILABLE [ICAO]"
 letter: "T"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:e4eff775bf7b79793abe51239685b7f23b8c33956d6a03de8b1064be5b0c674c"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:492d8f3de3a6d434116c538c83d21d904346f1a11f95ccf49088cfb007b78a3b"
 generated: true
 title: "TAKEOFF RUN AVAILABLE [ICAO]"
 aliases:
@@ -20,8 +20,8 @@ cssclasses:
 # TAKEOFF RUN AVAILABLE \[ICAO]
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#pcg-takeoff-run-available-icao)
 
 ## Official Text
 
-TAKEOFF RUN AVAILABLE \[ICAO]- The length of runway declared available and suitable for the ground run of an aeroplane take‐off.
+TAKEOFF RUN AVAILABLE \[ICAO]– The length of runway declared available and suitable for the ground run of an aeroplane take-off.

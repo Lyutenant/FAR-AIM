@@ -4,9 +4,9 @@ type: "glossary"
 term: "FLIGHT TEST"
 letter: "F"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:ac64f83cf61024d90993efdfd39628a157ac135948cd89323efe572dfcd94673"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:d02796136ca5477e8d2753ea812557540dea008b9964635db375e4b6bdc75ae5"
 generated: true
 title: "FLIGHT TEST"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # FLIGHT TEST
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-f.html#FLIGHT_TEST)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-f.html#pcg-flight-test)
 
 ## Official Text
 
-FLIGHT TEST- A flight for the purpose of:
+FLIGHT TEST– A flight for the purpose of:
 
 - **a.** Investigating the operation/flight characteristics of an aircraft or aircraft component.
 

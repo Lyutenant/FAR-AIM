@@ -4,9 +4,9 @@ type: "glossary"
 term: "RTR"
 letter: "R"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:c751bce3b7a3bd964ac2f881446e15f062940b116787b2739baa9e337b75ee00"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:e51c7ef2ae639210bb133369ffdf4b42be507485e762584fbf6e421b27998de8"
 generated: true
 title: "RTR"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # RTR
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#RTR)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#pcg-rtr)
 
 ## Official Text
 
-RTR-
+RTR–
 
 ## See Also
 

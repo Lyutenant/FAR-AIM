@@ -4,9 +4,9 @@ type: "glossary"
 term: "FLIGHT INSPECTION"
 letter: "F"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:dc90203dfb3443678b38ed726540d3dc50c9cddfda07901c2f67297edd31be4b"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:c0e32b65e3d6165b95d6e04dd91fb759a12d1fc84b4df347fe469aaf5c56fb94"
 generated: true
 title: "FLIGHT INSPECTION"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # FLIGHT INSPECTION
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-f.html#FLIGHT_INSPECTION)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-f.html#pcg-flight-inspection)
 
 ## Official Text
 
-FLIGHT INSPECTION- Inflight investigation and evaluation of a navigational aid to determine whether it meets established tolerances.
+FLIGHT INSPECTION– Inflight investigation and evaluation of a navigational aid to determine whether it meets established tolerances.
 
 ## See Also
 

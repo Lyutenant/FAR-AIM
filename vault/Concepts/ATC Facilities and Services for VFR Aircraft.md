@@ -33,7 +33,7 @@ What control towers, approach control, centers and flight service stations do fo
 - [[4-1-15|AIM 4-1-15 — Radar Traffic Information Service]]
 - [[4-1-16|AIM 4-1-16 — Safety Alert]]
 - [[4-1-17|AIM 4-1-17 — Radar Assistance to VFR Aircraft]]
-- [[4-1-18|AIM 4-1-18 — Terminal Radar Services for VFR Aircraft]]
+- [[4-1-18|AIM 4-1-18 — Radar Services for VFR Aircraft]]
 
 ## Glossary
 

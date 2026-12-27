@@ -4,9 +4,9 @@ type: "glossary"
 term: "THA"
 letter: "T"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:3c777ed9955b4aaa715883f2e2d0e1b6d60fd9bbc8a5e7fdab931dbdb6b6dfbe"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:99b0ba79d631773b66c122b8d71855fae27f58cbdfc99a0e44594f1cd9735951"
 generated: true
 title: "THA"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # THA
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#THA)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#pcg-tha)
 
 ## Official Text
 
-THA-
+THA–
 
 ## See Also
 

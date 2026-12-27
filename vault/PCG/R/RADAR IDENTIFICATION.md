@@ -4,9 +4,9 @@ type: "glossary"
 term: "RADAR IDENTIFICATION"
 letter: "R"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:82febd435ed7826ba3c305f9667b289024afbe6a97ab0c5ef34747a2e8d2538c"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:440b1f08db21f79f183ed88be1c5cf34a2d0214f10a9aac3110da04bd52d0cbe"
 generated: true
 title: "RADAR IDENTIFICATION"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # RADAR IDENTIFICATION
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#RADAR_IDENTIFICATION)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#pcg-radar-identification)
 
 ## Official Text
 
-RADAR IDENTIFICATION- The process of ascertaining that an observed radar target is the radar return from a particular aircraft.
+RADAR IDENTIFICATION– The process of ascertaining that an observed radar target is the radar return from a particular aircraft.
 
 ## See Also
 

@@ -4,9 +4,9 @@ type: "glossary"
 term: "STANDARD INSTRUMENT DEPARTURE (SID)"
 letter: "S"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:722c9526a07eb5b15c2e7b0184562fa9d79f0157a2a2f7c959e80c7ec498be71"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:c8b920e853de4b0bb4b7e1115d5a92d1dba6d580530a08f2285306e809b919ba"
 generated: true
 title: "STANDARD INSTRUMENT DEPARTURE (SID)"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # STANDARD INSTRUMENT DEPARTURE (SID)
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-s.html#STANDARD_INSTRUMENT_DEPARTURE_SID)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-s.html#pcg-standard-instrument-departure-sid)
 
 ## Official Text
 
-STANDARD INSTRUMENT DEPARTURE (SID)- A preplanned instrument flight rule (IFR) air traffic control (ATC) departure procedure printed for pilot/controller use in graphic form to provide obstacle clearance and a transition from the terminal area to the appropriate en route structure. SIDs are primarily designed for system enhancement to expedite traffic flow and to reduce pilot/controller workload. ATC clearance must always be received prior to flying a SID.
+STANDARD INSTRUMENT DEPARTURE (SID)– A preplanned instrument flight rule (IFR) air traffic control (ATC) departure procedure printed for pilot/controller use in graphic form to provide obstacle clearance and a transition from the terminal area to the appropriate en route structure. SIDs are primarily designed for system enhancement to expedite traffic flow and to reduce pilot/controller workload. ATC clearance must always be received prior to flying a SID.
 
 ## See Also
 

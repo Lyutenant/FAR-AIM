@@ -4,9 +4,9 @@ type: "glossary"
 term: "NO GYRO VECTOR"
 letter: "N"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:ca6a9e933ad2574e1fd18d650d40313d193f651f5c33db77974a91b93a3c463b"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:6734b46ca6312567068dd7b36e0bc72c4fdeb862502cc90157e743021c6a45dc"
 generated: true
 title: "NO GYRO VECTOR"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # NO GYRO VECTOR
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-n.html#NO_GYRO_VECTOR)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-n.html#pcg-no-gyro-vector)
 
 ## Official Text
 
-NO GYRO VECTOR-
+NO GYRO VECTOR–
 
 ## See Also
 

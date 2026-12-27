@@ -4,9 +4,9 @@ type: "glossary"
 term: "MINIMUM SAFE ALTITUDE WARNING (MSAW)"
 letter: "M"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:1f2563e32ddb8ebe0aec45ab4445039ddcd55b55ae22da84fc31cc5627f22de9"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:f856970456684986d6e5a77303932265dd48bf15b3a31c68b3ea933ee5e711c1"
 generated: true
 title: "MINIMUM SAFE ALTITUDE WARNING (MSAW)"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # MINIMUM SAFE ALTITUDE WARNING (MSAW)
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-m.html#MINIMUM_SAFE_ALTITUDE_WARNING_MSAW)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-m.html#pcg-minimum-safe-altitude-warning-msaw)
 
 ## Official Text
 
-MINIMUM SAFE ALTITUDE WARNING (MSAW)- A function of the EAS and STARS computer that aids the controller by alerting him/her when a tracked Mode C equipped aircraft is below or is predicted by the computer to go below a predetermined minimum safe altitude.
+MINIMUM SAFE ALTITUDE WARNING (MSAW)– A function of the EAS and STARS computer that aids the controller by alerting him/her when a tracked Mode C equipped aircraft is below or is predicted by the computer to go below a predetermined minimum safe altitude.
 
 ## References
 

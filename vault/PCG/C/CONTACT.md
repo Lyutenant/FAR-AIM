@@ -4,9 +4,9 @@ type: "glossary"
 term: "CONTACT"
 letter: "C"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:4dbd1decfe92b7aff0610bd61fae72180a40cd94992c71aff68d53f09c6586ba"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:2d37ebc473cb97fe34611e9fbdaa2843b390e4a6bc05955d388f63ff37a42fee"
 generated: true
 title: "CONTACT"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # CONTACT
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html#CONTACT)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html#pcg-contact)
 
 ## Official Text
 
-CONTACT-
+CONTACT–
 
 - **a.** Establish communication with (followed by the name of the facility and, if appropriate, the frequency to be used).
 

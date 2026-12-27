@@ -4,9 +4,9 @@ type: "glossary"
 term: "CLOSED RUNWAY"
 letter: "C"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:e5422b27bf5edce7e2ce6ec3752abc7667cb77f6d3d9b6487fac3b726ab9cb6a"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:12b11b9a62e110adc738850e53fc4ff775452a9532cd794bcd75b404acecfed3"
 generated: true
 title: "CLOSED RUNWAY"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # CLOSED RUNWAY
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html#CLOSED_RUNWAY)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html#pcg-closed-runway)
 
 ## Official Text
 
-CLOSED RUNWAY- A runway that is unusable for aircraft operations. Only the airport management/military operations office can close a runway.
+CLOSED RUNWAY– A runway that is unusable for aircraft operations. Only the airport management/military operations office can close a runway.

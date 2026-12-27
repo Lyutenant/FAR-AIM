@@ -4,9 +4,9 @@ type: "glossary"
 term: "FSS"
 letter: "F"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:156e7d9fa4535652c288eed25d9c9c0fc345680178053d9a0296d46c1f025650"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:edf38fba7849298d587966f7cbf7bb4f1634cf205f75edfc70d462243657efcc"
 generated: true
 title: "FSS"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # FSS
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-f.html#FSS)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-f.html#pcg-fss)
 
 ## Official Text
 
-FSS-
+FSS–
 
 ## See Also
 

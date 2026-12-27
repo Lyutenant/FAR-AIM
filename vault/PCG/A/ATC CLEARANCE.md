@@ -4,9 +4,9 @@ type: "glossary"
 term: "ATC CLEARANCE"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:4a8c9b410b0985d7e1d2f3810f672146ebe4dfadada46810d946e5d4af5813dc"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:17faa258b0909e773b688f4f8ad035c5ad0b5de88d0eabe03a8ec5b6a26704cb"
 generated: true
 title: "ATC CLEARANCE"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # ATC CLEARANCE
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#ATC_CLEARANCE)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-atc-clearance)
 
 ## Official Text
 
-ATC CLEARANCE-
+ATC CLEARANCE–
 
 ## See Also
 

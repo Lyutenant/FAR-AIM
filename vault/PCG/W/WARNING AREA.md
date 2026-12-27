@@ -4,9 +4,9 @@ type: "glossary"
 term: "WARNING AREA"
 letter: "W"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:ced1824041924a3523438b3b531ad316e52e00b7206e47c12f46a48ff9483310"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:68c4958364362d87f86554ff23282c31be31bb9d50c50902a8179aaeeaac8e2f"
 generated: true
 title: "WARNING AREA"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # WARNING AREA
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-w.html#WARNING_AREA)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-w.html#pcg-warning-area)
 
 ## Official Text
 
-WARNING AREA-
+WARNING AREA–
 
 ## See Also
 

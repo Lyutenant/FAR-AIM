@@ -4,9 +4,9 @@ type: "glossary"
 term: "TAKEOFF ROLL"
 letter: "T"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:af2ad98375f697df37cd1df061c780bdea27d5f20f1c06b432a4839a90809520"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:e249a7a0f3ac9cad751b958457e19fa1deebd51c3c18680a7829f514fd630df3"
 generated: true
 title: "TAKEOFF ROLL"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # TAKEOFF ROLL
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#TAKEOFF_ROLL)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#pcg-takeoff-roll)
 
 ## Official Text
 
-TAKEOFF ROLL - The process whereby an aircraft is aligned with the runway centerline and the aircraft is moving with the intent to take off. For helicopters, this pertains to the act of becoming airborne after departing a takeoff area.
+TAKEOFF ROLL– The process whereby an aircraft is aligned with the runway centerline and the aircraft is moving with the intent to take off. For helicopters, this pertains to the act of becoming airborne after departing a takeoff area.

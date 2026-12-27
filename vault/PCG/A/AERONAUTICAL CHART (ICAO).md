@@ -4,9 +4,9 @@ type: "glossary"
 term: "AERONAUTICAL CHART [ICAO]"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:e364ff5018803cf536bef88f234a2407d637a396f32a88301158e41ab9114558"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:d5deb6f69267756a770747dd92276e0fadde811aaf5a731b49f8645ceaa662ce"
 generated: true
 title: "AERONAUTICAL CHART [ICAO]"
 aliases:
@@ -20,8 +20,8 @@ cssclasses:
 # AERONAUTICAL CHART \[ICAO]
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#AERONAUTICAL_CHART)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-aeronautical-chart-icao)
 
 ## Official Text
 
-AERONAUTICAL CHART \[ICAO]- A representation of a portion of the earth, its culture and relief, specifically designated to meet the requirements of air navigation.
+AERONAUTICAL CHART \[ICAO]– A representation of a portion of the earth, its culture and relief, specifically designated to meet the requirements of air navigation.

@@ -4,9 +4,9 @@ type: "glossary"
 term: "HF COMMUNICATIONS"
 letter: "H"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:4d56dc2e041af305c1c204bf96a886a6263a54f685eb39286350ccf1942fbdb0"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:a46ba2c031617490c6c3c03da695c4a22e829d9210ff2ff3b564405fd662fe95"
 generated: true
 title: "HF COMMUNICATIONS"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # HF COMMUNICATIONS
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-h.html#HF_COMMUNICATIONS)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-h.html#pcg-hf-communications)
 
 ## Official Text
 
-HF COMMUNICATIONS-
+HF COMMUNICATIONS–
 
 ## See Also
 

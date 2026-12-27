@@ -1,27 +1,25 @@
 ---
 id: "pcg-three-hour-tarmac-rule"
 type: "glossary"
-term: "THREE‐HOUR TARMAC RULE"
+term: "THREE-HOUR TARMAC RULE"
 letter: "T"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:36e2681e7d676701008b364164fe9d370b25808510ebe8728dc5804153e652ea"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:0785d7eec15fb2e5f47e3d19cd09356ea8c1f85c305e7d7ebfd1e7844b7d8ef6"
 generated: true
-title: "THREE‐HOUR TARMAC RULE"
-aliases:
-  - "THREE‐HOUR TARMAC RULE"
+title: "THREE-HOUR TARMAC RULE"
 tags:
   - "pcg"
 cssclasses:
   - "far-aim-text"
 ---
 
-# THREE‐HOUR TARMAC RULE
+# THREE-HOUR TARMAC RULE
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#pcg-three-hour-tarmac-rule)
 
 ## Official Text
 
-THREE‐HOUR TARMAC RULE– Rule that relates to Department of Transportation (DOT) requirements placed on airlines when tarmac delays are anticipated to reach 3 hours.
+THREE-HOUR TARMAC RULE– Rule that relates to Department of Transportation (DOT) requirements placed on airlines when tarmac delays are anticipated to reach 3 hours.

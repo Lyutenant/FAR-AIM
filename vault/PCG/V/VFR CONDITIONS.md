@@ -4,9 +4,9 @@ type: "glossary"
 term: "VFR CONDITIONS"
 letter: "V"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:6faa8cfa6da2593ca3708db066803195b25c3ef7243aca400f4555fb498e1f3f"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:dd281ad195aa71a8ca6f64d987cc7c61b516a3e9645135cd2acd4e89eed6e2d3"
 generated: true
 title: "VFR CONDITIONS"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # VFR CONDITIONS
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-v.html#VFR_CONDITIONS)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-v.html#pcg-vfr-conditions)
 
 ## Official Text
 
-VFR CONDITIONS- Weather conditions equal to or better than the minimum for flight under visual flight rules. The term may be used as an ATC clearance/instruction only when:
+VFR CONDITIONS– Weather conditions equal to or better than the minimum for flight under visual flight rules. The term may be used as an ATC clearance/instruction only when:
 
 - **a.** An IFR aircraft requests a climb/descent in VFR conditions.
 

@@ -4,9 +4,9 @@ type: "glossary"
 term: "REMOTE IDENTIFICATION (RID)"
 letter: "R"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:c9d3276817a93543f2c181bb99976cff5c2c84cb76900e289d71195bec0d9868"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:8641af8c7e26c51bdd5797998838552eef7654b0c95ce84bfd9de16a815a26e8"
 generated: true
 title: "REMOTE IDENTIFICATION (RID)"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # REMOTE IDENTIFICATION (RID)
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#REMOTE_IDENTIFICATION_RID)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#pcg-remote-identification-rid)
 
 ## Official Text
 
-REMOTE IDENTIFICATION (RID)- A system for electronic identification and secure oversight of UAS.
+REMOTE IDENTIFICATION (RID)– A system for electronic identification and secure oversight of UAS.
 
 ## See Also
 

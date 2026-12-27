@@ -4,9 +4,9 @@ type: "glossary"
 term: "OPERATOR (UAS)"
 letter: "O"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:d64fd3d7b11dfd44c3d94fea4aeb3aaab4e78c6544799f583a769707d67d6235"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:dcf3f507949a9db0ec9492e329e1d0154c131fd96dc9a9bd4d825149013928bf"
 generated: true
 title: "OPERATOR (UAS)"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # OPERATOR (UAS)
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-o.html#OPERATOR_UAS)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-o.html#pcg-operator-uas)
 
 ## Official Text
 
-OPERATOR (UAS)- The owner and/or remote pilot of a UAS.
+OPERATOR (UAS)– The owner and/or remote pilot of a UAS.

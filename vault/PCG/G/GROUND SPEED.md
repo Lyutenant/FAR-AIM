@@ -4,9 +4,9 @@ type: "glossary"
 term: "GROUND SPEED"
 letter: "G"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:5c66e0faee5b89c7d847b1fa41cb6b2e513c0b22e9b07da3e856c407d3bb2852"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:d46ad5dd65c27c73c6f2b45aa33d1c894b02142fa3ae582820c937b1f449d007"
 generated: true
 title: "GROUND SPEED"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # GROUND SPEED
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-g.html#GROUND_SPEED)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-g.html#pcg-ground-speed)
 
 ## Official Text
 
-GROUND SPEED- The speed of an aircraft relative to the surface of the earth.
+GROUND SPEED– The speed of an aircraft relative to the surface of the earth.

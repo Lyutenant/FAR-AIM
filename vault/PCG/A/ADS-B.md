@@ -1,29 +1,31 @@
 ---
 id: "pcg-ads-b"
 type: "glossary"
-term: "ADS-B"
+term: "ADS–B"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:f4e775fac1a2703fbb3e968ae2fc1d3d6f898f024b1aa68d513cd17daa5ac49e"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:573d1361de06ca2aff3a921c36e4ed5c1687ab288d5f8b82ea37fd58911477d3"
 generated: true
-title: "ADS-B"
+title: "ADS–B"
+aliases:
+  - "ADS–B"
 tags:
   - "pcg"
 cssclasses:
   - "far-aim-text"
 ---
 
-# ADS-B
+# ADS–B
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#ADS-B)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-ads-b)
 
 ## Official Text
 
-ADS-B-
+ADS–B–
 
 ## See Also
 
-- [[AUTOMATIC DEPENDENT SURVEILLANCE-BROADCAST (ADS-B)|AUTOMATIC DEPENDENT SURVEILLANCE-BROADCAST (ADS‐B)]]
+- [[AUTOMATIC DEPENDENT SURVEILLANCE-BROADCAST (ADS-B)|AUTOMATIC DEPENDENT SURVEILLANCE–BROADCAST (ADS-B)]]

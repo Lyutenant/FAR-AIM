@@ -4,9 +4,9 @@ type: "glossary"
 term: "RADAR APPROACH [ICAO]"
 letter: "R"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:c481b660b6076a12f49547694bc4e3391c34bc13959079b28f9bc4200d9ef939"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:f288f06506683e56cf9309b30990c31c04bf9a12874ee4c298c95fbda9848da1"
 generated: true
 title: "RADAR APPROACH [ICAO]"
 aliases:
@@ -20,8 +20,8 @@ cssclasses:
 # RADAR APPROACH \[ICAO]
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#RADAR_APPROACH)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#pcg-radar-approach-icao)
 
 ## Official Text
 
-RADAR APPROACH \[ICAO]- An approach, executed by an aircraft, under the direction of a radar controller.
+RADAR APPROACH \[ICAO]– An approach, executed by an aircraft, under the direction of a radar controller.

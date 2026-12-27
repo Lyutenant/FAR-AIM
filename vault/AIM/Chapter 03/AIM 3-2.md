@@ -5,9 +5,9 @@ citation: "AIM Chapter 3, Section 2"
 chapter: 3
 section: 2
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:6995f4b11b65633bfb65f92d1cd378b6cd2e71216040911d069b36dedbc5a6fb"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:4ec0d74a6ad8a9cf0d2bcff930a8214247d60226aaea4c5cd2c02f904df31d25"
 generated: true
 title: "Controlled Airspace"
 tags:
@@ -19,7 +19,7 @@ cssclasses:
 # AIM Chapter 3, Section 2 — Controlled Airspace
 
 > [!info] Source
-> FAA Aeronautical Information Manual, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap3_section_2.html)
+> FAA Aeronautical Information Manual, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap3_section_2.html)
 
 ## Paragraphs
 

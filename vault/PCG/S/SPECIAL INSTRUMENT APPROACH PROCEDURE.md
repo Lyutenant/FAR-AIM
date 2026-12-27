@@ -4,9 +4,9 @@ type: "glossary"
 term: "SPECIAL INSTRUMENT APPROACH PROCEDURE"
 letter: "S"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:f7e1929eefcb2b2d92ac0c2a27c047f7fcfeca1da2c35849d46f9625036be7e5"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:543af0862dddc605281df6624673fa1c9c3838e18cb0124b3497afffb70ccaeb"
 generated: true
 title: "SPECIAL INSTRUMENT APPROACH PROCEDURE"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # SPECIAL INSTRUMENT APPROACH PROCEDURE
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-s.html#SPECIAL_INSTRUMENT_APPROACH_PROCEDURE)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-s.html#pcg-special-instrument-approach-procedure)
 
 ## Official Text
 
-SPECIAL INSTRUMENT APPROACH PROCEDURE-
+SPECIAL INSTRUMENT APPROACH PROCEDURE–
 
 ## See Also
 

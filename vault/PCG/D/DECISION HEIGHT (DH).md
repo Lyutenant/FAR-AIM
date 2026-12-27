@@ -4,9 +4,9 @@ type: "glossary"
 term: "DECISION HEIGHT (DH)"
 letter: "D"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:f0067e7d43cebb5310d5e58563d816cbf87ec410ab50280df8ca2341b8e1f7a9"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:c3cb4654a53517185fe1e08daa89b07075233633feaf2fc264e8356cb623d963"
 generated: true
 title: "DECISION HEIGHT (DH)"
 tags:
@@ -18,12 +18,12 @@ cssclasses:
 # DECISION HEIGHT (DH)
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-d.html#DECISION_HEIGHT_DH)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-d.html#pcg-decision-height-dh)
 
 ## Official Text
 
-DECISION HEIGHT (DH)- With respect to the operation of aircraft, means the height at which a decision must be made during an ILS or PAR instrument approach to either continue the approach or to execute a missed approach.
+DECISION HEIGHT (DH)– With respect to the operation of aircraft, means the height at which a decision must be made during an ILS or PAR instrument approach to either continue the approach or to execute a missed approach.
 
 ## See Also
 
-- ICAO term DECISION ALTITUDE/DECISION HEIGHT
+- [[DECISION ALTITUDE-DECISION HEIGHT (ICAO Annex 6)|DECISION ALTITUDE/DECISION HEIGHT (ICAO Annex 6)]]

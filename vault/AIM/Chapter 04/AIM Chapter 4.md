@@ -4,9 +4,9 @@ type: "aim_chapter"
 citation: "AIM Chapter 4"
 chapter: 4
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:5a6200931d217c6301b727c7fb8554208ef6c6a440bfca8c8663c80c4d13e0f3"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:baafae2c9c7e5d3dbd4e2e7b11dc508e7a823cb9fad970183a1291f6301497a8"
 generated: true
 title: "Air Traffic Control"
 tags:
@@ -16,7 +16,7 @@ tags:
 # AIM Chapter 4 — Air Traffic Control
 
 > [!info] Source
-> FAA Aeronautical Information Manual, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap_4.html)
+> FAA Aeronautical Information Manual, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap_4.html)
 
 ## Contents
 
@@ -38,7 +38,7 @@ tags:
   - [[4-1-15|4-1-15 — Radar Traffic Information Service]]
   - [[4-1-16|4-1-16 — Safety Alert]]
   - [[4-1-17|4-1-17 — Radar Assistance to VFR Aircraft]]
-  - [[4-1-18|4-1-18 — Terminal Radar Services for VFR Aircraft]]
+  - [[4-1-18|4-1-18 — Radar Services for VFR Aircraft]]
   - [[4-1-19|4-1-19 — Tower En Route Control (TEC)]]
   - [[4-1-20|4-1-20 — Transponder and ADS-B Out Operation]]
   - [[4-1-21|4-1-21 — Airport Reservation Operations and Special Traffic Management Programs]]
@@ -84,7 +84,7 @@ tags:
   - [[4-3-22|4-3-22 — Practice Instrument Approaches]]
   - [[4-3-23|4-3-23 — Option Approach]]
   - [[4-3-24|4-3-24 — Use of Aircraft Lights]]
-  - [[4-3-25|4-3-25 — Flight Inspection/`Flight Check' Aircraft in Terminal Areas]]
+  - [[4-3-25|4-3-25 — Flight Inspection/‘Flight Check’ Aircraft in Terminal Areas]]
   - [[4-3-26|4-3-26 — Hand Signals]]
   - [[4-3-27|4-3-27 — Operations at Uncontrolled Airports With Automated Surface Observing System (ASOS)/Automated Weather Observing System (AWOS)]]
 - [[AIM 4-4|Section 4 — ATC Clearances and Aircraft Separation]]

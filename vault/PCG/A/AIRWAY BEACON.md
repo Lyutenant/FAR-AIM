@@ -4,9 +4,9 @@ type: "glossary"
 term: "AIRWAY BEACON"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:ea0e5e5aa12263bdcbaaf5e59f468df765222b649fe0e8b13c0e2c9fed4d10e7"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:a5f18f8eb4aa239663b71cb1e1f987e39e92da5c90596d8ad8d4d0499179ddd6"
 generated: true
 title: "AIRWAY BEACON"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # AIRWAY BEACON
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#AIRWAY_BEACON)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-airway-beacon)
 
 ## Official Text
 
-AIRWAY BEACON- Used to mark airway segments in remote mountain areas. The light flashes Morse Code to identify the beacon site.
+AIRWAY BEACON– Used to mark airway segments in remote mountain areas. The light flashes Morse Code to identify the beacon site.
 
 ## References
 

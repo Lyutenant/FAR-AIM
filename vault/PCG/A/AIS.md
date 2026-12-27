@@ -4,9 +4,9 @@ type: "glossary"
 term: "AIS"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:57be604266d71eb8b3c28e6a163738369a634ec22116e7c0925a01283ffe7f12"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:7f204e77620f90641511fa92534177140aba0c65d974ef2b0c1065b8953ddbe5"
 generated: true
 title: "AIS"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # AIS
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#AIS)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-ais)
 
 ## Official Text
 
-AIS-
+AIS–
 
 ## See Also
 

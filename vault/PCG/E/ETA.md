@@ -4,9 +4,9 @@ type: "glossary"
 term: "ETA"
 letter: "E"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:c5257db11183452dfbda028a8767aefeaf3912dc9d46046b2f872daa804303bd"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:858d24f9f420dd4d88bc059d2e0196a58dc8ef8a365179dc6c6facc8016943cc"
 generated: true
 title: "ETA"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # ETA
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-e.html#ETA)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-e.html#pcg-eta)
 
 ## Official Text
 
-ETA-
+ETA–
 
 ## See Also
 

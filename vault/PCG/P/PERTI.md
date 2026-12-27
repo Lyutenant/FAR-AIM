@@ -4,9 +4,9 @@ type: "glossary"
 term: "PERTI"
 letter: "P"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:4e8e2c21c23fc6387ba1abf3998cac194ab2f071e7c73951f94f7419a550bba6"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:b021fd3f212c6bf66e7e9fcaecd1b618b9f37df40cebdcbc1e89ecee720db5e0"
 generated: true
 title: "PERTI"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # PERTI
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-p.html#PERTI)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-p.html#pcg-perti)
 
 ## Official Text
 
-PERTI-
+PERTI–
 
 ## See Also
 

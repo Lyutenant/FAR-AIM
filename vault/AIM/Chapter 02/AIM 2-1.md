@@ -5,9 +5,9 @@ citation: "AIM Chapter 2, Section 1"
 chapter: 2
 section: 1
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:6ede15eff3850a2bb8ad5fff2809c0498fcd62f15f1950ab05ed258cad63a59b"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:5366f503363bb50f5ecd8d620804e4ea23c92b0d1f6e8d5863333ee1dc80780b"
 generated: true
 title: "Airport Lighting Aids"
 aliases:
@@ -21,7 +21,7 @@ cssclasses:
 # AIM Chapter 2, Section 1 — Airport Lighting Aids
 
 > [!info] Source
-> FAA Aeronautical Information Manual, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap2_section_1.html)
+> FAA Aeronautical Information Manual, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap2_section_1.html)
 
 ## Paragraphs
 
