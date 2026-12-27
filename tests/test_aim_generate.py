@@ -8,6 +8,7 @@ the FAR part-91 slice so cross-corpus naming and alias rules are exercised.
 
 from __future__ import annotations
 
+import hashlib
 import xml.etree.ElementTree as ET
 from pathlib import Path
 from unittest import mock
@@ -667,6 +668,28 @@ def test_sync_refuses_to_overwrite_generated_asset_edited_in_place(tmp_path, com
     with pytest.raises(BuildError, match="curated or modified file at generated asset path"):
         sync_vault(config, combined_plan)
     assert path.read_bytes() == b"<svg>edited</svg>"
+
+
+def test_sync_overwrites_owned_asset_republished_with_new_bytes(tmp_path, combined_plan):
+    """A new edition may re-publish a figure under its old name (AIM 2026-12-24):
+    the asset the previous build wrote is the generator's to replace."""
+    config = Config.load(tmp_path)
+    sync_vault(config, combined_plan)
+    name = "aim0401_fig79_recovered.svg"
+    republished = dict(combined_plan)
+    republished[("AIM", "assets", name)] = b"<svg>new edition</svg>"
+    republished[("AIM", "assets", ASSET_LEDGER)] = asset_ledger_bytes(
+        {
+            k[-1]: v
+            for k, v in republished.items()
+            if k[:2] == ("AIM", "assets") and k[-1] != ASSET_LEDGER
+        }
+    )
+    sync_vault(config, republished)
+    path = config.vault_dir / "AIM" / "assets" / name
+    assert path.read_bytes() == b"<svg>new edition</svg>"
+    ledger = read_asset_ledger(path.parent / ASSET_LEDGER)
+    assert ledger[name] == "sha256:" + hashlib.sha256(b"<svg>new edition</svg>").hexdigest()
 
 
 def test_sync_refuses_curated_note_at_generated_aim_path(tmp_path, combined_plan):

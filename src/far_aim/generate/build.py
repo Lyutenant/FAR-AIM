@@ -1148,11 +1148,15 @@ def sync_vault(config: Config, plan: dict[tuple[str, ...], bytes]) -> SyncStats:
                     f"curated file at the reserved asset-ledger path {path}; move or rename "
                     "it, then rebuild"
                 )
-        elif path.parent == assets_root and not owned_asset(path):
-            raise BuildError(
-                f"curated or modified file at generated asset path {path}; move or rename "
-                "it, then rebuild"
-            )
+        elif path.parent == assets_root:
+            # An asset the previous build wrote (bytes unchanged since) is the
+            # generator's to overwrite, also when a new edition re-publishes
+            # it under the same name with new bytes (AIM 2026-12-24).
+            if not owned_asset(path):
+                raise BuildError(
+                    f"curated or modified file at generated asset path {path}; move or rename "
+                    "it, then rebuild"
+                )
         elif path.read_bytes() != data and not is_generated_export(path):
             raise BuildError(
                 f"curated file at generated path {path}; move or rename it, then rebuild"
