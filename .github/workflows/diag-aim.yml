@@ -24,7 +24,7 @@ jobs:
       - name: Update from upstream
         run: |
           set -o pipefail
-          .venv/bin/far-aim update --reverify |& tee update.log
+          .venv/bin/far-aim update --reverify --accept-mass-change |& tee update.log
       - name: Lint and full test suite
         run: |
           .venv/bin/ruff check src tests
@@ -35,3 +35,4 @@ jobs:
           git status --short | head -50
           git diff --stat | tail -5
           git diff -- "vault/What Changed.md" | head -150
+          .venv/bin/python .github/workflows/diag-compare.py 60
