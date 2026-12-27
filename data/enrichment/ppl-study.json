@@ -2491,7 +2491,7 @@
       "numbers": [
         {
           "value": "Lights are keyed with the microphone",
-          "quote": "Radio control of lighting is available at selected airports to provide airborne control of lights by keying the aircraft's microphone."
+          "quote": "Radio control of lighting is available at selected airports to provide airborne control of lights by keying the aircraft’s microphone."
         }
       ],
       "traps": [
@@ -2875,7 +2875,7 @@
         },
         {
           "value": "Arranged clockwise from the pilot's left",
-          "quote": "The taxiway designations and their associated arrows on the sign are arranged clockwise starting from the first taxiway on the pilot's left."
+          "quote": "The taxiway designations and their associated arrows on the sign are arranged clockwise starting from the first taxiway on the pilot’s left."
         }
       ],
       "questions": [
@@ -3034,7 +3034,7 @@
         },
         {
           "value": "Traffic advisories are workload permitting",
-          "quote": "Traffic advisories will be provided to all aircraft as the controller's work situation permits."
+          "quote": "Traffic advisories will be provided to all aircraft as the controller’s work situation permits."
         }
       ],
       "traps": [
@@ -3820,7 +3820,7 @@
       "numbers": [
         {
           "value": "When a safety alert is issued",
-          "quote": "A safety alert will be issued to pilots of aircraft being controlled by ATC if the controller is aware the aircraft is at an altitude which, in the controller's judgment, places the aircraft in unsafe proximity to terrain, obstructions or other aircraft."
+          "quote": "A safety alert will be issued to pilots of aircraft being controlled by ATC if the controller is aware the aircraft is at an altitude which, in the controller’s judgment, places the aircraft in unsafe proximity to terrain, obstructions or other aircraft."
         },
         {
           "value": "VFR pilots may request MSAW",
@@ -4021,7 +4021,7 @@
         },
         {
           "value": "Full aircraft identification",
-          "quote": "Your full aircraft identification as filed in the flight plan or as discussed in paragraph 4-2-4, Aircraft Call Signs;"
+          "quote": "Your full aircraft identification as filed in the flight plan or as discussed in paragraph 4−2−4, Aircraft Call Signs;"
         },
         {
           "value": "Acknowledge frequency changes",
@@ -4062,7 +4062,7 @@
         },
         {
           "value": "Drop the N when you state the type",
-          "quote": "When the aircraft manufacturer's name or model is stated, the prefix “N” is dropped; e.g., Aztec Two Four Six Four Alpha."
+          "quote": "When the aircraft manufacturer’s name or model is stated, the prefix “N” is dropped; e.g., Aztec Two Four Six Four Alpha."
         },
         {
           "value": "Say 'student pilot' on initial contact",
@@ -4998,7 +4998,7 @@
         },
         {
           "value": "Not a substitute for a briefing",
-          "quote": "FIS-B does not replace a preflight weather briefing from a source listed in paragraph 7-1-2, FAA Weather Services, or inflight updates from an FSS or ATC."
+          "quote": "FIS-B does not replace a preflight weather briefing from a source listed in paragraph 7−1−2, FAA Weather Services, or inflight updates from an FSS or ATC."
         }
       ],
       "traps": [
@@ -5995,7 +5995,7 @@
         },
         {
           "value": "Center's display can be 6 minutes old",
-          "quote": "the precipitation data on the ARTCC controller's display could be up to 6 minutes old"
+          "quote": "the precipitation data on the ARTCC controller’s display could be up to 6 minutes old"
         },
         {
           "value": "Ask early",
@@ -6298,7 +6298,7 @@
       "numbers": [
         {
           "value": "Do not take off or land in the face of a storm",
-          "quote": "Don't land or takeoff in the face of an approaching thunderstorm. A sudden gust front of low level turbulence could cause loss of control."
+          "quote": "Don’t land or takeoff in the face of an approaching thunderstorm. A sudden gust front of low level turbulence could cause loss of control."
         },
         {
           "value": "Avoid severe storms by 20 miles",
@@ -6413,11 +6413,11 @@
       "numbers": [
         {
           "value": "Above 31.00: true altitude higher than indicated",
-          "quote": "When an aircraft's altimeter cannot be set to pressure settings above 31.00 “Hg, the aircraft's true altitude will be higher than the indicated altitude on the barometric altimeter."
+          "quote": "When an aircraft’s altimeter cannot be set to pressure settings above 31.00 “Hg, the aircraft’s true altitude will be higher than the indicated altitude on the barometric altimeter."
         },
         {
           "value": "Below 28.00: not recommended, true altitude lower",
-          "quote": "Flight operations are not recommended when an aircraft's altimeter is unable to be set below 28.00 “Hg. In this situation, the aircraft's true altitude is lower than the indicated altitude."
+          "quote": "Flight operations are not recommended when an aircraft’s altimeter is unable to be set below 28.00 “Hg. In this situation, the aircraft’s true altitude is lower than the indicated altitude."
         }
       ],
       "questions": [
@@ -6549,7 +6549,7 @@
       "numbers": [
         {
           "value": "Landing behind, same runway",
-          "quote": "Landing behind a larger aircraft- same runway. Stay at or above the larger aircraft's final approach flight path-note its touchdown point-land beyond it."
+          "quote": "Landing behind a larger aircraft- same runway. Stay at or above the larger aircraft’s final approach flight path-note its touchdown point-land beyond it."
         },
         {
           "value": "Parallel runway closer than 2,500 ft",
@@ -6557,7 +6557,7 @@
         },
         {
           "value": "Departing behind: rotate before its rotation point",
-          "quote": "Departing behind a larger aircraft. Note the larger aircraft's rotation point and rotate prior to the larger aircraft's rotation point."
+          "quote": "Departing behind a larger aircraft. Note the larger aircraft’s rotation point and rotate prior to the larger aircraft’s rotation point."
         },
         {
           "value": "En route: move upwind",
@@ -6625,7 +6625,7 @@
       "numbers": [
         {
           "value": "No light aircraft above 35 mph winds aloft",
-          "quote": "Don't fly a light aircraft when the winds aloft, at your proposed altitude, exceed 35 miles per hour."
+          "quote": "Don’t fly a light aircraft when the winds aloft, at your proposed altitude, exceed 35 miles per hour."
         },
         {
           "value": "Lee-side downdrafts 1,500 to 2,000 fpm",
@@ -6735,7 +6735,7 @@
         },
         {
           "value": "The personal checklist",
-          "quote": "PERSONAL CHECKLIST. I'm physically and mentally safe to fly; not being impaired by:"
+          "quote": "PERSONAL CHECKLIST. I’m physically and mentally safe to fly; not being impaired by:"
         }
       ],
       "traps": [
@@ -6998,7 +6998,7 @@
       "numbers": [
         {
           "value": "FAA-approved print providers",
-          "quote": "Public sales of charts and publications are available through a network of FAA approved print providers."
+          "quote": "Public sales of charts and publications are available through a network of FAA-approved print providers."
         }
       ],
       "questions": [
