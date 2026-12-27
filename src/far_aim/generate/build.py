@@ -203,7 +203,10 @@ def aim_asset_hashes(docs: dict[str, dict]) -> dict[str, str]:
         for block in blocks:
             kind = block["type"]
             if kind == "figure":
-                record(block["image"]["source"]["src"], block["image"]["sha256"])
+                if "blocks" in block:
+                    walk(block["blocks"])
+                else:
+                    record(block["image"]["source"]["src"], block["image"]["sha256"])
             elif kind == "image":
                 record(block["source"]["src"], block["sha256"])
             elif kind == "list":

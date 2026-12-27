@@ -96,6 +96,19 @@ def _note_callout(block: dict) -> str:
     return "\n".join(lines)
 
 
+def _render_list(block: dict) -> list[str]:
+    """One chunk per item; a nested list (2026-12-24 onwards) indents under its item."""
+    chunks: list[str] = []
+    for index, item in enumerate(block["items"]):
+        marker = f"**{_list_marker(block['style'], index)}**"
+        text = text_md(item["text"])
+        children = [_note_callout(note) for note in item.get("notes", [])]
+        if "list" in item:
+            children.extend(_render_list(item["list"]))
+        chunks.append(list_item(f"{marker} {text}" if text else marker, children))
+    return chunks
+
+
 def render_pcg_blocks(blocks: list[dict]) -> list[str]:
     """Render non-reference PCG blocks to Markdown chunks."""
     chunks: list[str] = []
@@ -105,10 +118,7 @@ def render_pcg_blocks(blocks: list[dict]) -> list[str]:
             if block["text"]:
                 chunks.append(text_md(block["text"]))
         elif kind == "list":
-            for index, item in enumerate(block["items"]):
-                marker = f"**{_list_marker(block['style'], index)}**"
-                text = text_md(item["text"])
-                chunks.append(list_item(f"{marker} {text}" if text else marker, []))
+            chunks.extend(_render_list(block))
         elif kind == "note":
             chunks.append(_note_callout(block))
         elif kind == "reference":

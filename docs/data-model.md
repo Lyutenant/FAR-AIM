@@ -140,12 +140,31 @@ archived file's `sha256`, and its path under `source.src`), `image` (a bare
 are part of the hashed content, so a re-published figure changes the
 paragraph's `canonical_hash` (figures are part of the corpus, plan §4.2).
 
+**2026-12-24 template.** The FAA republished the AIM (Basic, effective
+2026-12-24) in a new HTML template; the parser reads both. Each paragraph
+sits in its own `article.nested1` (exactly its `h4` title and a
+`div.conbody`) whose id — `c_<heading slug>_N_M_K`, the slug cut at the
+FAA's length limit — is the paragraph's link anchor; the section page is
+flattened back into the one-body sequence of earlier editions, checking that
+every article id names its own paragraph. Two block shapes are new: a
+`list` whose markers the FAA wrote as text (`ol.authored-marker depth-N`,
+`span.li-number` — AIM 4-4-10's EXAMPLE/NOTE pairs numbered 1, 2, 3 …)
+stores `level` = depth and each item's verbatim `marker` (`"2."`), which
+the renderer uses instead of the position-derived one; and a `figure` that
+is a set of tables (`figure > div.div > table`, FIG 5-4-12, 7-1-22, 7-3-1)
+carries `blocks` (its tables) instead of `image`. A `div.div` wrapping a
+paragraph's text reads as that text, and a DITA phrase (`span.ph`) is inline
+for the lossless word count (`§91.144</span>(b)` is one word).
+
 Inline styling (`strong`, `em`, `sup`, `sub`) is flattened to its text, as
 for the CFR; the raw archive remains the styled record. Anchors keep their
 text inline and are additionally collected, in document order and per
 owning document, as `explicit_references`: `{"text", "target", "source":
 {"href"}}` where `target` is the in-corpus id (`chapN_section_M.html#N-M-K` →
-`aim-N-M-K`, `#chapN_section_M` → `aim-N-M`, `appendix_N.html` →
+`aim-N-M-K`, and from 2026-12-24 `#c_<slug>_N_M_K` → `aim-N-M-K` too,
+with a figure/table anchor `#c_<slug>_N_M_K__…` → its paragraph; every such
+new-style fragment must be an element id on its page, `#chapN_section_M` →
+`aim-N-M`, `appendix_N.html` →
 `aim-appendix-N`, `chap_N.html` → `aim-chapter-N`); an in-corpus link
 naming a document the edition does not contain fails the parse (a broken
 or incomplete corpus, never a silently dropped relationship); external
@@ -206,7 +225,14 @@ document order, the `OR` preserved as a text block.
 
 Block types: `entry` (verbatim definition paragraph), `text` (continuation
 paragraphs, `OR` rows, `(a)`-labelled sub-items), `list` (the `a.`/`1.`
-glossary sub-lists; explicit numbering controls are rejected), `note`
+glossary sub-lists; explicit numbering controls are rejected; from the
+2026-12-24 template an item may also carry a nested `list` and its own
+NOTE/REFERENCE boxes as `notes`, while See/Refer rows written inside an item
+are placed as `reference` blocks right after the list — they are never
+rendered in the official text, so document order is all that matters; the
+2026-12-24 letter heading is `h1.pcg-letter-heading` (earlier `p.CLASS_12`),
+and `span.pcg-tag` qualifiers such as `[ICAO]` stay inline term text, so
+term ids do not move), `note`
 (`aside` note boxes and the italic `NOTE-`/`REFERENCE-` boxes; `label` +
 `text`), and `reference` — the See/Refer cross-reference rows (`kind`
 see/refer, verbatim target `text`, `form` row/parenthetical/embedded, the
