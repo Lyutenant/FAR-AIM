@@ -475,7 +475,8 @@ class ChangeNote:
     categories: tuple[str, ...]  # entry titles without a citation
 
 
-_DASHES_RE = re.compile("[‐‑‒–—―]")
+# U+2212 (−): the 2026-12-24 edition numbers paragraphs 1−1−18.
+_DASHES_RE = re.compile("[‐‑‒–—―−]")
 _EFFECTIVE_RE = re.compile(
     r"^Effective:\s*(?:(?P<month>[A-Za-z]+)\s+(?P<day>\d{1,2}),\s*(?P<year>\d{4})"
     r"|(?P<m>\d{1,2})/(?P<d>\d{1,2})/(?P<y>\d{2,4}))\s*$"
