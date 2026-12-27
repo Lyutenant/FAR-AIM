@@ -4,9 +4,9 @@ type: "glossary"
 term: "CROSS (FIX) AT OR ABOVE (ALTITUDE)"
 letter: "C"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:823885a68b78d79dc7971996087c5032db35cc05db35cdb6dc573ee5e9374d88"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:490edc1347c030f7722352940fb10bc158c05ed2128ac67c190cc8e84c116ba3"
 generated: true
 title: "CROSS (FIX) AT OR ABOVE (ALTITUDE)"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # CROSS (FIX) AT OR ABOVE (ALTITUDE)
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html#CROSS_FIX_AT_OR_ABOVE_ALTITUDE)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html#pcg-cross-fix-at-or-above-altitude)
 
 ## Official Text
 
-CROSS (FIX) AT OR ABOVE (ALTITUDE)- Used by ATC when an altitude restriction at a specified fix is required. It does not prohibit the aircraft from crossing the fix at a higher altitude than specified; however, the higher altitude may not be one that will violate a succeeding altitude restriction or altitude assignment.
+CROSS (FIX) AT OR ABOVE (ALTITUDE)– Used by ATC when an altitude restriction at a specified fix is required. It does not prohibit the aircraft from crossing the fix at a higher altitude than specified; however, the higher altitude may not be one that will violate a succeeding altitude restriction or altitude assignment.
 
 ## See Also
 

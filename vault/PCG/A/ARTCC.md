@@ -4,9 +4,9 @@ type: "glossary"
 term: "ARTCC"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:bf41997344dd70fd3329641dfc35dc5179144fab2628d0cb2d373c18bd87ca51"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:9f6b4bb68d8cf72586f623eb3312a70df145af3ffce8c59fe911fb78a4fbe7ba"
 generated: true
 title: "ARTCC"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # ARTCC
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#ARTCC)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-artcc)
 
 ## Official Text
 
-ARTCC-
+ARTCC–
 
 ## See Also
 

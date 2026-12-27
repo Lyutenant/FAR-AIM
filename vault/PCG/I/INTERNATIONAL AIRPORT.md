@@ -4,9 +4,9 @@ type: "glossary"
 term: "INTERNATIONAL AIRPORT"
 letter: "I"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:23b3ec95a30284135949553d3357cb3500f1a0350a624655c6926184dffde470"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:bf124fc58c46a47ea506a4c2aaf47d51d10a9a34926f0082a81b171d14b7d083"
 generated: true
 title: "INTERNATIONAL AIRPORT"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # INTERNATIONAL AIRPORT
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-i.html#INTERNATIONAL_AIRPORT)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-i.html#pcg-international-airport)
 
 ## Official Text
 
-INTERNATIONAL AIRPORT- Relating to international flight, it means:
+INTERNATIONAL AIRPORT– Relating to international flight, it means:
 
 - **a.** An airport of entry which has been designated by the Secretary of Treasury or Commissioner of Customs as an international airport for customs service.
 

@@ -4,9 +4,9 @@ type: "glossary"
 term: "FLAMEOUT"
 letter: "F"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:7324926d8160ffc6354d95a828a9af91557543d12c65c812247fc2d1a27326fd"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:a48f65f756f6fbcc33744c2aa0a097ae38acb6b60b0acf5ad63a035b869b5991"
 generated: true
 title: "FLAMEOUT"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # FLAMEOUT
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-f.html#FLAMEOUT)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-f.html#pcg-flameout)
 
 ## Official Text
 
-FLAMEOUT- An emergency condition caused by a loss of engine power.
+FLAMEOUT– An emergency condition caused by a loss of engine power.

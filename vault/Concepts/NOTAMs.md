@@ -30,7 +30,7 @@ The notice to airmen system: what NOTAMs cover, how they are classified, and whe
 
 ## AIM guidance
 
-- [[5-1-3|AIM 5-1-3 — Notice to Airmen (NOTAM) System]]
+- [[5-1-3|AIM 5-1-3 — Notice to Airmen (NOTAM) Service]]
 
 ## Glossary
 

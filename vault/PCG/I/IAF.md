@@ -4,9 +4,9 @@ type: "glossary"
 term: "IAF"
 letter: "I"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:7ba9779731c9bcc6aedcd300a52704e05545790ee0065948b2fa20036edc0871"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:b76c730dfa85ec20a248e012b912b3a681b34f110f44b0a2554aa34dd59c2581"
 generated: true
 title: "IAF"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # IAF
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-i.html#IAF)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-i.html#pcg-iaf)
 
 ## Official Text
 
-IAF-
+IAF–
 
 ## See Also
 

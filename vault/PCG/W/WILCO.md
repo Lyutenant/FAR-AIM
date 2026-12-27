@@ -4,9 +4,9 @@ type: "glossary"
 term: "WILCO"
 letter: "W"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:add5d9820135c01ec54e93f645a9c7d1b220ffc622be5732f83d2873b0d25b6a"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:23d77362ea579cacf183af0eae554dad49188b06f33e496c2b4b3185901d3b2e"
 generated: true
 title: "WILCO"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # WILCO
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-w.html#WILCO)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-w.html#pcg-wilco)
 
 ## Official Text
 
-WILCO- I have received your message, understand it, and will comply with it.
+WILCO– I have received your message, understand it, and will comply with it.

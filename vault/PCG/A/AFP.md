@@ -4,9 +4,9 @@ type: "glossary"
 term: "AFP"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:2602dc2d47ad83ef94c95ce8996576a9d2cbb905c3dcbccc1d2d86854cadae22"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:380b9b6836efd8f97c6bcd33c28860163fe267b6b03b9f93b75d03d811fbb265"
 generated: true
 title: "AFP"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # AFP
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#AFP)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-afp)
 
 ## Official Text
 
-AFP-
+AFP–
 
 ## See Also
 

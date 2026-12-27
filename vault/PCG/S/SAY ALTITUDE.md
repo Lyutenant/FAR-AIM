@@ -4,9 +4,9 @@ type: "glossary"
 term: "SAY ALTITUDE"
 letter: "S"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:ccfc46c5f924188c8bd1194f258dc630624f4a1940e69ab00807b01e135d2e1c"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:7a9e67130e3ba239891fea528ded6d52d99b20599a6efc1bf7a891a90d6a0140"
 generated: true
 title: "SAY ALTITUDE"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # SAY ALTITUDE
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-s.html#SAY_ALTITUDE)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-s.html#pcg-say-altitude)
 
 ## Official Text
 
-SAY ALTITUDE- Used by ATC to ascertain an aircraft's specific altitude/flight level. When the aircraft is climbing or descending, the pilot should state the indicated altitude rounded to the nearest 100 feet.
+SAY ALTITUDE– Used by ATC to ascertain an aircraft's specific altitude/flight level. When the aircraft is climbing or descending, the pilot should state the indicated altitude rounded to the nearest 100 feet.

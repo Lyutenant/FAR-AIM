@@ -4,9 +4,9 @@ type: "glossary"
 term: "TAXI"
 letter: "T"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:badb096c52c92cbf643fc8ae1454cdad48b5f75d3fce1d606aaa7bebbc986306"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:d3becacbd26e90dc8085dcfdf96adcae108a268131d9d86d5154553a171b110e"
 generated: true
 title: "TAXI"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # TAXI
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#TAXI)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#pcg-taxi)
 
 ## Official Text
 
-TAXI- The movement of an airplane under its own power on the surface of an airport (14 CFR section 135.100 \[Note]). Also, it describes the surface movement of helicopters equipped with wheels.
+TAXI– The movement of an airplane under its own power on the surface of an airport (14 CFR section 135.100 \[Note]). Also, it describes the surface movement of helicopters equipped with wheels.
 
 ## See Also
 

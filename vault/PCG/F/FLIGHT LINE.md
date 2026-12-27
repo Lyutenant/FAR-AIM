@@ -4,9 +4,9 @@ type: "glossary"
 term: "FLIGHT LINE"
 letter: "F"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:246af57dca77ad86d2be409221c950da40dc957121a37845a95c3efe7aa2bd00"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:d3f8d4ee5526438fe4f4170f2056555d499e5b95f357d833dd93e1cfe360bbc8"
 generated: true
 title: "FLIGHT LINE"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # FLIGHT LINE
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-f.html#FLIGHT_LINE)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-f.html#pcg-flight-line)
 
 ## Official Text
 
-FLIGHT LINE- A term used to describe the precise movement of a civil photogrammetric aircraft along a predetermined course(s) at a predetermined altitude during the actual photographic run.
+FLIGHT LINE– A term used to describe the precise movement of a civil photogrammetric aircraft along a predetermined course(s) at a predetermined altitude during the actual photographic run.

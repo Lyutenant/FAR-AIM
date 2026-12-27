@@ -4,9 +4,9 @@ type: "glossary"
 term: "TRAFFIC IN SIGHT"
 letter: "T"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:81e38cb66610fcbd4ae60b5189e575060c27c8c6514c9eeeb519258d7c666d5b"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:8f53bb25a356fda041331e84a6ba82499d5387da0025709ad50317f645599fd9"
 generated: true
 title: "TRAFFIC IN SIGHT"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # TRAFFIC IN SIGHT
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#TRAFFIC_IN_SIGHT)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#pcg-traffic-in-sight)
 
 ## Official Text
 
-TRAFFIC IN SIGHT- Used by pilots to inform a controller that previously issued traffic is in sight.
+TRAFFIC IN SIGHT– Used by pilots to inform a controller that previously issued traffic is in sight.
 
 ## See Also
 

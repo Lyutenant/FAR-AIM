@@ -4,9 +4,9 @@ type: "glossary"
 term: "AFFIRMATIVE"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:7ccbaf0c1b30daebdbd94c0b2c8010e881ff1415ec39b10b9ce8dead8a1167e8"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:e7a263f448e1a517c580aedb2a1e5efd313a151aa2b2da6e3db9a76039181747"
 generated: true
 title: "AFFIRMATIVE"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # AFFIRMATIVE
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#AFFIRMATIVE)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-affirmative)
 
 ## Official Text
 
-AFFIRMATIVE- Yes.
+AFFIRMATIVE– Yes.

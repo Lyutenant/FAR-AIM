@@ -4,9 +4,9 @@ type: "glossary"
 term: "AIP [ICAO]"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:f839304b919a09fd34df1db833bbb69a9216fcb67763abfa73273ad800f8eb19"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:574bc199699fc435b6ee41e83d1be5206c1a0f93ef0143eefc40a76e7cfb83ed"
 generated: true
 title: "AIP [ICAO]"
 aliases:
@@ -20,11 +20,11 @@ cssclasses:
 # AIP \[ICAO]
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-aip-icao)
 
 ## Official Text
 
-AIP \[ICAO]-
+AIP \[ICAO]–
 
 ## See Also
 

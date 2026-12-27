@@ -4,9 +4,9 @@ type: "glossary"
 term: "COORDINATION FIX"
 letter: "C"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:9b0b72bc4dd70540e39e4d418ffdd654e178eadfbc02e474089fca56e6061f37"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:8e149d8786ee4b2d7ca5ad896776876d1bac9d594fa3b744eadf1c4feaec1e56"
 generated: true
 title: "COORDINATION FIX"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # COORDINATION FIX
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html#COORDINATION_FIX)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html#pcg-coordination-fix)
 
 ## Official Text
 
-COORDINATION FIX- The fix in relation to which facilities will handoff, transfer control of an aircraft, or coordinate flight progress data. For terminal facilities, it may also serve as a clearance for arriving aircraft.
+COORDINATION FIX– The fix in relation to which facilities will handoff, transfer control of an aircraft, or coordinate flight progress data. For terminal facilities, it may also serve as a clearance for arriving aircraft.

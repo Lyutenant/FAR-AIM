@@ -4,9 +4,9 @@ type: "aim_chapter"
 citation: "AIM Chapter 3"
 chapter: 3
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:ee8b9ee25cb371bf50f26af02c20bab78ec8d3f1ed3a1bc4e43ecd8033527bc4"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:acdea4f99f62c501f93afb6456f35bc13962d260e5df4b56b630648f200f7113"
 generated: true
 title: "Airspace"
 aliases:
@@ -18,7 +18,7 @@ tags:
 # AIM Chapter 3 — Airspace
 
 > [!info] Source
-> FAA Aeronautical Information Manual, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap_3.html)
+> FAA Aeronautical Information Manual, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap_3.html)
 
 ## Contents
 

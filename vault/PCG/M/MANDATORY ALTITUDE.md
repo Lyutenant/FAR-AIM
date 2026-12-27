@@ -4,9 +4,9 @@ type: "glossary"
 term: "MANDATORY ALTITUDE"
 letter: "M"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:55f7748bbb0bab927ba1c462391a1ae5c9c1edccfb8de19718280e137a08e5d2"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:0992492a918868ca4a60538402b542a3f9bcf2a0393fd45d4921284c98c7619c"
 generated: true
 title: "MANDATORY ALTITUDE"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # MANDATORY ALTITUDE
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-m.html#MANDATORY_ALTITUDE)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-m.html#pcg-mandatory-altitude)
 
 ## Official Text
 
-MANDATORY ALTITUDE- An altitude depicted on an instrument Approach Procedure Chart requiring the aircraft to maintain altitude at the depicted value.
+MANDATORY ALTITUDE– An altitude depicted on an instrument Approach Procedure Chart requiring the aircraft to maintain altitude at the depicted value.

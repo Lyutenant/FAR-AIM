@@ -4,9 +4,9 @@ type: "glossary"
 term: "SEPARATION [ICAO]"
 letter: "S"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:65fe1f45256270ae41970099ccf452c2e772cda273bca563177df64368f35973"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:a38c24e1c296c68ffbbbcae32642a83874ddd8590f83bc7a8b820b178ce4baf2"
 generated: true
 title: "SEPARATION [ICAO]"
 aliases:
@@ -20,8 +20,8 @@ cssclasses:
 # SEPARATION \[ICAO]
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-s.html#SEPARATION)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-s.html#pcg-separation-icao)
 
 ## Official Text
 
-SEPARATION \[ICAO]- Spacing between aircraft, levels or tracks.
+SEPARATION \[ICAO]– Spacing between aircraft, levels or tracks.

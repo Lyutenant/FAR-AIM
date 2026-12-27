@@ -4,9 +4,9 @@ type: "glossary"
 term: "RAMP"
 letter: "R"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:1e22bf05d3d3a715b3e206bd5f996b8e0ceb514c52de4d77013520ccefdc0eea"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:ac9f4a2e54335fff363ed7ff50c47fb8068c1243ad30db3b356143f204f4086e"
 generated: true
 title: "RAMP"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # RAMP
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#RAMP)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#pcg-ramp)
 
 ## Official Text
 
-RAMP-
+RAMP–
 
 ## See Also
 

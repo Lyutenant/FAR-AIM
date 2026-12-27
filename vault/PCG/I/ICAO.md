@@ -4,9 +4,9 @@ type: "glossary"
 term: "ICAO"
 letter: "I"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:eaf1311d2de9f7833f4b77c7db59541ed2662653a3b59a659e9cc1a09bba1a9a"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:84007d3a928a90e20c27e68ff5d346ebdeca9a74d20c105b608fb25869ae4e14"
 generated: true
 title: "ICAO"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # ICAO
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-i.html#ICAO)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-i.html#pcg-icao)
 
 ## Official Text
 
-ICAO-
+ICAO–
 
 ## See Also
 

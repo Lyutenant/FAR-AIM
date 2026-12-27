@@ -4,9 +4,9 @@ type: "glossary"
 term: "MINIMUM RECEPTION ALTITUDE (MRA)"
 letter: "M"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:325568c7639bd6537344450bff438a402c20ca93e56f8af1fc54876a11975b99"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:51e7125f1c297f3157fe78f0bb98b60315fbe416be7903a3a18969ea0767adf8"
 generated: true
 title: "MINIMUM RECEPTION ALTITUDE (MRA)"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # MINIMUM RECEPTION ALTITUDE (MRA)
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-m.html#MINIMUM_RECEPTION_ALTITUDE_MRA)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-m.html#pcg-minimum-reception-altitude-mra)
 
 ## Official Text
 
-MINIMUM RECEPTION ALTITUDE (MRA)- The lowest altitude at which an intersection can be determined.
+MINIMUM RECEPTION ALTITUDE (MRA)– The lowest altitude at which an intersection can be determined.
 
 ## References
 

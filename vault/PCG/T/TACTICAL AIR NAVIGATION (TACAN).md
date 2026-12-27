@@ -4,9 +4,9 @@ type: "glossary"
 term: "TACTICAL AIR NAVIGATION (TACAN)"
 letter: "T"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:0f86fe948b9785f2526ff6ddde11a527063a13e0772d1f95ada6568ead9e30a7"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:20221d36c68e0e196a325c72f8e7d3391a93d0f86fd607ea71abdc64bf69a7b1"
 generated: true
 title: "TACTICAL AIR NAVIGATION (TACAN)"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # TACTICAL AIR NAVIGATION (TACAN)
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#TACTICAL_AIR_NAVIGATION_TACAN)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#pcg-tactical-air-navigation-tacan)
 
 ## Official Text
 
-TACTICAL AIR NAVIGATION (TACAN)- An ultra‐high frequency electronic rho‐theta air navigation aid which provides suitably equipped aircraft a continuous indication of bearing and distance to the TACAN station.
+TACTICAL AIR NAVIGATION (TACAN)– An ultra-high frequency electronic rho-theta air navigation aid which provides suitably equipped aircraft a continuous indication of bearing and distance to the TACAN station.
 
 ## See Also
 

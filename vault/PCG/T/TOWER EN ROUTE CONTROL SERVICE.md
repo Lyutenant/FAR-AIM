@@ -4,9 +4,9 @@ type: "glossary"
 term: "TOWER EN ROUTE CONTROL SERVICE"
 letter: "T"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:435426da8cd4483de77dbac62b70221d00b3e58bc7039f1a316d9ed4ec992545"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:fbec32239475399ed7f3bbe52e292dc1ed053ed0deb4dc7324c88d4e1dae2f18"
 generated: true
 title: "TOWER EN ROUTE CONTROL SERVICE"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # TOWER EN ROUTE CONTROL SERVICE
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#TOWER_EN_ROUTE_CONTROL_SERVICE)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#pcg-tower-en-route-control-service)
 
 ## Official Text
 
-TOWER EN ROUTE CONTROL SERVICE- The control of IFR en route traffic within delegated airspace between two or more adjacent approach control facilities. This service is designed to expedite traffic and reduce control and pilot communication requirements.
+TOWER EN ROUTE CONTROL SERVICE– The control of IFR en route traffic within delegated airspace between two or more adjacent approach control facilities. This service is designed to expedite traffic and reduce control and pilot communication requirements.

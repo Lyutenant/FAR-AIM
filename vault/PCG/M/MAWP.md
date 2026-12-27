@@ -4,9 +4,9 @@ type: "glossary"
 term: "MAWP"
 letter: "M"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:992a9ebec494ef12c89de3b22cddb8d79164dab665c69b848bdabb69007ab41e"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:2755986edd5d4b285d28c8742791a61b8ccbe5fdb2f0f963ba8e316ac48d877c"
 generated: true
 title: "MAWP"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # MAWP
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-m.html#MAWP)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-m.html#pcg-mawp)
 
 ## Official Text
 
-MAWP- Missed Approach Waypoint
+MAWP– Missed Approach Waypoint

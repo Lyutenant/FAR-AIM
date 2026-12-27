@@ -4,9 +4,9 @@ type: "glossary"
 term: "LAST ASSIGNED ALTITUDE"
 letter: "L"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:86a0caa92b20d6de50576b30bee71cdade5c8b730ee891e1748c1b95a32228de"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:424f26e065b25c62c2585a0ad2eac1010d122db7c3f7859adefde74229450de5"
 generated: true
 title: "LAST ASSIGNED ALTITUDE"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # LAST ASSIGNED ALTITUDE
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-l.html#LAST_ASSIGNED_ALTITUDE)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-l.html#pcg-last-assigned-altitude)
 
 ## Official Text
 
-LAST ASSIGNED ALTITUDE- The last altitude/flight level assigned by ATC and acknowledged by the pilot.
+LAST ASSIGNED ALTITUDE– The last altitude/flight level assigned by ATC and acknowledged by the pilot.
 
 ## See Also
 

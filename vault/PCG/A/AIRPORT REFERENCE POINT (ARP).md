@@ -4,9 +4,9 @@ type: "glossary"
 term: "AIRPORT REFERENCE POINT (ARP)"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:a9da1130252fbad33ea9828643ceba58a62bfd1993f4cfe899f2695319a2c65b"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:d5750750807c4a6ce81f0ceb282ab2b42560d06923a3bf70db96bb9414dec48f"
 generated: true
 title: "AIRPORT REFERENCE POINT (ARP)"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # AIRPORT REFERENCE POINT (ARP)
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#AIRPORT_REFERENCE_POINT_ARP)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-airport-reference-point-arp)
 
 ## Official Text
 
-AIRPORT REFERENCE POINT (ARP)- The approximate geometric center of all usable runway surfaces.
+AIRPORT REFERENCE POINT (ARP)– The approximate geometric center of all usable runway surfaces.

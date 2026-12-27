@@ -4,9 +4,9 @@ type: "glossary"
 term: "NOT STD"
 letter: "N"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:e2e65ffc7fd7737e7574cc576d1fdd2f0f543898799730d7b5689905db7a3694"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:8ff61a5621b060eb6da730eae3d89aec3b995cf1b168f33d6b2068fe802690f3"
 generated: true
 title: "NOT STD"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # NOT STD
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-n.html#NOT_STD)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-n.html#pcg-not-std)
 
 ## Official Text
 
-NOT STD-
+NOT STD–
 
 ## See Also
 

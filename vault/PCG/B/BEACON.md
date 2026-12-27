@@ -4,9 +4,9 @@ type: "glossary"
 term: "BEACON"
 letter: "B"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:314b93b56c72184b63843e15277ba3e96ba178f77501504366e6feb2119d9480"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:0004b539969b0b4d4543019308c072570c8568d3085c31f9efdbb0a2a48dcc77"
 generated: true
 title: "BEACON"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # BEACON
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-b.html#BEACON)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-b.html#pcg-beacon)
 
 ## Official Text
 
-BEACON-
+BEACON–
 
 ## See Also
 

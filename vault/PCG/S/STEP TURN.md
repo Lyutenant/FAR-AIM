@@ -4,9 +4,9 @@ type: "glossary"
 term: "STEP TURN"
 letter: "S"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:fefcd6c76d6fe5aeb0a350ec5e003c6e625eede860c0903340a87bbd0808a8a8"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:a607ae7e90b8b0243f8b3ce8b18f190e3683405ca3efce3204740229631c91b5"
 generated: true
 title: "STEP TURN"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # STEP TURN
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-s.html#STEP_TURN)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-s.html#pcg-step-turn)
 
 ## Official Text
 
-STEP TURN- A maneuver used to put a float plane in a planing configuration prior to entering an active sea lane for takeoff. The STEP TURN maneuver should only be used upon pilot request.
+STEP TURN– A maneuver used to put a float plane in a planing configuration prior to entering an active sea lane for takeoff. The STEP TURN maneuver should only be used upon pilot request.

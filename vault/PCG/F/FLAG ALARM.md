@@ -4,9 +4,9 @@ type: "glossary"
 term: "FLAG ALARM"
 letter: "F"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:8612a6901f9078a3aecb33e3a286220812070bae828e9a62918602066667c83f"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:490fc02e958f06aff8a59871cb25eecd52a8d642d98562d75fbfe86913329b08"
 generated: true
 title: "FLAG ALARM"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # FLAG ALARM
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-f.html#FLAG_ALARM)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-f.html#pcg-flag-alarm)
 
 ## Official Text
 
-FLAG ALARM-
+FLAG ALARM–
 
 ## See Also
 

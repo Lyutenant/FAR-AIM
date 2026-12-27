@@ -4,9 +4,9 @@ type: "glossary"
 term: "RAD"
 letter: "R"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:ed5e956fda8b43be3729da184f02cc4e6a445271a528f6324ab8972bb6ceb138"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:4ef2d0755eaac447ac10262ac01295eed6bb7966aefb6fe633b8e6e218d88d2a"
 generated: true
 title: "RAD"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # RAD
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#RAD)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#pcg-rad)
 
 ## Official Text
 
-RAD-
+RAD–
 
 ## See Also
 

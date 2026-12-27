@@ -5,9 +5,9 @@ citation: "AIM Chapter 4, Section 3"
 chapter: 4
 section: 3
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:2b64927f6e2f5159a64a3df843e29112295ed1308414a9036a2a530884be3d71"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:dc7cc648f2f61006f5747b2d174a5f20112511b49ed502a797f20bf5a43a2a95"
 generated: true
 title: "Airport Operations"
 aliases:
@@ -21,7 +21,7 @@ cssclasses:
 # AIM Chapter 4, Section 3 — Airport Operations
 
 > [!info] Source
-> FAA Aeronautical Information Manual, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_3.html)
+> FAA Aeronautical Information Manual, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_3.html)
 
 ## Paragraphs
 
@@ -49,6 +49,6 @@ cssclasses:
 - [[4-3-22|4-3-22 — Practice Instrument Approaches]]
 - [[4-3-23|4-3-23 — Option Approach]]
 - [[4-3-24|4-3-24 — Use of Aircraft Lights]]
-- [[4-3-25|4-3-25 — Flight Inspection/`Flight Check' Aircraft in Terminal Areas]]
+- [[4-3-25|4-3-25 — Flight Inspection/‘Flight Check’ Aircraft in Terminal Areas]]
 - [[4-3-26|4-3-26 — Hand Signals]]
 - [[4-3-27|4-3-27 — Operations at Uncontrolled Airports With Automated Surface Observing System (ASOS)/Automated Weather Observing System (AWOS)]]

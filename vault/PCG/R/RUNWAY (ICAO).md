@@ -4,9 +4,9 @@ type: "glossary"
 term: "RUNWAY [ICAO]"
 letter: "R"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:2dfcaf385097e49e57cc39cd1d3f20dc67def10a7306087b9f16d5503d8d9b71"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:39f2361826fa485fb8310e821b38c4a0ed5d5e07e8ee6d4a072059aa6f9281ee"
 generated: true
 title: "RUNWAY [ICAO]"
 aliases:
@@ -20,8 +20,8 @@ cssclasses:
 # RUNWAY \[ICAO]
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#RUNWAY)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#pcg-runway-icao)
 
 ## Official Text
 
-RUNWAY \[ICAO]- A defined rectangular area on a land aerodrome prepared for the landing and takeoff of aircraft.
+RUNWAY \[ICAO]– A defined rectangular area on a land aerodrome prepared for the landing and takeoff of aircraft.

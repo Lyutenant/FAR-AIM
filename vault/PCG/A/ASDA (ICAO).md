@@ -4,9 +4,9 @@ type: "glossary"
 term: "ASDA [ICAO]"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:a71cb5ba239e83c48e348fbe5e135ff5d50f1a07b1286a79df3ad12904f0fce7"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:0593d5cce4843543a202b27ad910fd522c83b08691b9c33453376bb409a14800"
 generated: true
 title: "ASDA [ICAO]"
 aliases:
@@ -20,12 +20,12 @@ cssclasses:
 # ASDA \[ICAO]
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#ASDA)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-asda-icao)
 
 ## Official Text
 
-ASDA \[ICAO]-
+ASDA \[ICAO]–
 
 ## See Also
 
-- [[ACCELERATE-STOP DISTANCE AVAILABLE (ICAO)|ACCELERATE‐STOP DISTANCE AVAILABLE (ICAO)]]
+- [[ACCELERATE-STOP DISTANCE AVAILABLE (ICAO)|ACCELERATE-STOP DISTANCE AVAILABLE (ICAO)]]

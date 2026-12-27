@@ -4,9 +4,9 @@ type: "glossary"
 term: "APPROACH SEQUENCE [ICAO]"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:796c4a8b551d920c57c80768308457409136fc46a6fa49fc671c172624865b66"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:55b767297682308ce865778f35288292681c7f8e11257e4921269ebadbf0f940"
 generated: true
 title: "APPROACH SEQUENCE [ICAO]"
 aliases:
@@ -20,8 +20,8 @@ cssclasses:
 # APPROACH SEQUENCE \[ICAO]
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#APPROACH_SEQUENCE)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-approach-sequence-icao)
 
 ## Official Text
 
-APPROACH SEQUENCE \[ICAO]- The order in which two or more aircraft are cleared to approach to land at the aerodrome.
+APPROACH SEQUENCE \[ICAO]– The order in which two or more aircraft are cleared to approach to land at the aerodrome.

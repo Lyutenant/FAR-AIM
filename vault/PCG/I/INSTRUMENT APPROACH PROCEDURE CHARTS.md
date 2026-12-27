@@ -4,9 +4,9 @@ type: "glossary"
 term: "INSTRUMENT APPROACH PROCEDURE CHARTS"
 letter: "I"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:102e1b545bb97171f8f9fe60e20279000b55d85919f60f1797af7acc382a00d3"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:69495057ec95def9b1235d3d6bad95e0f2f941468531c7c04f187e3ba2765886"
 generated: true
 title: "INSTRUMENT APPROACH PROCEDURE CHARTS"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # INSTRUMENT APPROACH PROCEDURE CHARTS
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-i.html#INSTRUMENT_APPROACH_PROCEDURE_CHARTS)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-i.html#pcg-instrument-approach-procedure-charts)
 
 ## Official Text
 
-INSTRUMENT APPROACH PROCEDURE CHARTS-
+INSTRUMENT APPROACH PROCEDURE CHARTS–
 
 ## See Also
 

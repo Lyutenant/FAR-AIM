@@ -4,9 +4,9 @@ type: "glossary"
 term: "ADAR"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:55ba7a374ba4b69c65b58035ebd4ca12d1531c5da9b46960e4eb1cb9c893c514"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:f6592f84c212fc7302490ae53299bedc9bc011cf62a2c3d116cf144a63007db1"
 generated: true
 title: "ADAR"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # ADAR
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#ADAR)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-adar)
 
 ## Official Text
 
-ADAR-
+ADAR–
 
 ## See Also
 

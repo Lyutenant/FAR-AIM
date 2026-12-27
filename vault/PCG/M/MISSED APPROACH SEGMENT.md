@@ -4,9 +4,9 @@ type: "glossary"
 term: "MISSED APPROACH SEGMENT"
 letter: "M"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:28fe7adfd03b41900f9f9d5e0feff718f1952fd46ccb060142149fe5ec48291b"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:a8de18ad070aeaa12ead20358b43df49ba1feb3538652daa88942c71f29f8f30"
 generated: true
 title: "MISSED APPROACH SEGMENT"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # MISSED APPROACH SEGMENT
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-m.html#MISSED_APPROACH_SEGMENT)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-m.html#pcg-missed-approach-segment)
 
 ## Official Text
 
-MISSED APPROACH SEGMENT-
+MISSED APPROACH SEGMENT–
 
 ## See Also
 

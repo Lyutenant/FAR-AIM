@@ -4,9 +4,9 @@ type: "glossary"
 term: "GNSS [ICAO]"
 letter: "G"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:180385aaf2eddf2b4f923b09caa3eb12298221940a20924ebc963464adc44568"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:a3d7c23906dba9a5f4aac12745312395cc6ae91b808060723bbba932f9dadf48"
 generated: true
 title: "GNSS [ICAO]"
 aliases:
@@ -20,11 +20,11 @@ cssclasses:
 # GNSS \[ICAO]
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-g.html)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-g.html#pcg-gnss-icao)
 
 ## Official Text
 
-GNSS \[ICAO]-
+GNSS \[ICAO]–
 
 ## See Also
 

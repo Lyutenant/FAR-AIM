@@ -4,8 +4,8 @@ type: "glossary"
 term: "PROMINENT OBSTACLE"
 letter: "P"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
+effective_date: "2026-12-24"
+change: 0
 canonical_hash: "sha256:15fe24cb5b5da8c31f080b28eefc5bd0485d30924f0c0100f047339b7aadecba"
 generated: true
 title: "PROMINENT OBSTACLE"
@@ -18,7 +18,7 @@ cssclasses:
 # PROMINENT OBSTACLE
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-p.html)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-p.html#pcg-prominent-obstacle)
 
 ## Official Text
 

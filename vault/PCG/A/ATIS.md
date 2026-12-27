@@ -4,9 +4,9 @@ type: "glossary"
 term: "ATIS"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:705be54fd23e7a1aff35c597d3d678c460cfb8cba25fb389b565d315e8e5ad89"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:065d5212202114a312f4a4c65dd7bf955bb11920576a9088d2f8b2c6dc5cceb1"
 generated: true
 title: "ATIS"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # ATIS
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#ATIS)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-atis)
 
 ## Official Text
 
-ATIS-
+ATIS–
 
 ## See Also
 

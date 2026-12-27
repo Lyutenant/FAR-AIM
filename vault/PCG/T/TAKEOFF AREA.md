@@ -4,9 +4,9 @@ type: "glossary"
 term: "TAKEOFF AREA"
 letter: "T"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:dedbb19e75db7f142c43c94b5bec5542b006d0d3698f5799c83ba6810092360a"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:4c3703a14648822f06d0f1c917b33a56bb0ac0082540c61b408dffc7c8b69ca6"
 generated: true
 title: "TAKEOFF AREA"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # TAKEOFF AREA
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#TAKEOFF_AREA)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#pcg-takeoff-area)
 
 ## Official Text
 
-TAKEOFF AREA-
+TAKEOFF AREA– –
 
 ## See Also
 

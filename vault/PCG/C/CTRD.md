@@ -4,9 +4,9 @@ type: "glossary"
 term: "CTRD"
 letter: "C"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:3db92c8dc7a5ee19c38a2e607ca5881d8524ebc1beda6d0aa3870781a646d15e"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:1e026b4ace5996232bb9c9c363eb98310ded431177613d96b222e6dad5afa46c"
 generated: true
 title: "CTRD"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # CTRD
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html#CTRD)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html#pcg-ctrd)
 
 ## Official Text
 
-CTRD-
+CTRD–
 
 ## See Also
 

@@ -4,9 +4,9 @@ type: "glossary"
 term: "BASE LEG"
 letter: "B"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:77e972c852cf8cd2f0513cac60a20c9c5d2f88c16161e21eb9afd9d5da39f43a"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:16b5886cdf2df0168c9d2e3e0171d2b698a44e35c6fa8e2803113b504d55d13d"
 generated: true
 title: "BASE LEG"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # BASE LEG
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-b.html#BASE_LEG)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-b.html#pcg-base-leg)
 
 ## Official Text
 
-BASE LEG-
+BASE LEG–
 
 ## See Also
 

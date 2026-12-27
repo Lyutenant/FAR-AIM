@@ -4,9 +4,9 @@ type: "glossary"
 term: "NBCAP AIRSPACE"
 letter: "N"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:4e0675bd574a2c92b30a010ce65765dda55ff05c66c737d5e68163f3717a1d74"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:6e5f40baa2bf78f3577f29b78898ff52154feaa40f513e6433c68ac09c6e456f"
 generated: true
 title: "NBCAP AIRSPACE"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # NBCAP AIRSPACE
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-n.html#NBCAP_AIRSPACE)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-n.html#pcg-nbcap-airspace)
 
 ## Official Text
 
-NBCAP AIRSPACE-
+NBCAP AIRSPACE–
 
 ## See Also
 

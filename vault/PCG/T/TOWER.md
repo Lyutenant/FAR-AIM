@@ -4,9 +4,9 @@ type: "glossary"
 term: "TOWER"
 letter: "T"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:e064eaffe3f1f25a49260c196aa88e457cf886c7eca2fee2d537d0d2fcf5995c"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:6b1b7ea0d70aa3d47cc724b4c214f54e1c5beadf3af4f01e352d60ca8756b15b"
 generated: true
 title: "TOWER"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # TOWER
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#TOWER)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#pcg-tower)
 
 ## Official Text
 
-TOWER- A terminal facility that uses air/ground communications, visual signaling, and other devices to provide ATC services to aircraft operating in the vicinity of an airport or on the movement area. Authorizes aircraft to land or takeoff at the airport controlled by the tower or to transit the Class D airspace area regardless of flight plan or weather conditions (IFR or VFR). A tower may also provide approach control services (radar or nonradar).
+TOWER– A terminal facility that uses air/ground communications, visual signaling, and other devices to provide ATC services to aircraft operating in the vicinity of an airport or on the movement area. Authorizes aircraft to land or takeoff at the airport controlled by the tower or to transit the Class D airspace area regardless of flight plan or weather conditions (IFR or VFR). A tower may also provide approach control services (radar or nonradar).
 
 ## See Also
 

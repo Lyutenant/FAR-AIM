@@ -4,9 +4,9 @@ type: "glossary"
 term: "MGOW"
 letter: "M"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:f7547aee62134b9b27f4ad132623c270a88a0467410ffe1640e4b861c1916ea8"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:740babe1eb485afc0ff42784719d3d5b1207f1b629794acdcb7bbbf12732534a"
 generated: true
 title: "MGOW"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # MGOW
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-m.html#MGOW)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-m.html#pcg-mgow)
 
 ## Official Text
 
-MGOW-
+MGOW–
 
 ## See Also
 

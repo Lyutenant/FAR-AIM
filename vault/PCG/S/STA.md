@@ -4,9 +4,9 @@ type: "glossary"
 term: "STA"
 letter: "S"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:936503c4668e09903ea9a0ddcb2172454a4db315db307b5cc2ed41d2d0bc2244"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:2bfb5da9e5c20e5f4ebc403d775ad38563065aa62446d62804c96c07ba5a1a72"
 generated: true
 title: "STA"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # STA
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-s.html#STA)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-s.html#pcg-sta)
 
 ## Official Text
 
-STA-
+STA–
 
 ## See Also
 

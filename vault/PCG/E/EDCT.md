@@ -4,9 +4,9 @@ type: "glossary"
 term: "EDCT"
 letter: "E"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:e6a284ed12c318f941a1957b163ce05ea957d34d2d927229498733dc003a44f2"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:7aeb733f9e9d4ca0df4161a9f69648e0cc8f9c3b046f45680199f0bb43ce29b5"
 generated: true
 title: "EDCT"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # EDCT
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-e.html#EDCT)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-e.html#pcg-edct)
 
 ## Official Text
 
-EDCT-
+EDCT–
 
 ## See Also
 

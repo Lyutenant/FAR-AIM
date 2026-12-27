@@ -4,9 +4,9 @@ type: "glossary"
 term: "REPORTING POINT"
 letter: "R"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:5ad31fd2db04d076bdb092e5e8e34421942d8657e8d03f91776f8919d7263567"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:018b407976584afefb4bfc1403a737892024a407b56a3b865ae9027562b23986"
 generated: true
 title: "REPORTING POINT"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # REPORTING POINT
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#REPORTING_POINT)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#pcg-reporting-point)
 
 ## Official Text
 
-REPORTING POINT- A geographical location in relation to which the position of an aircraft is reported.
+REPORTING POINT– A geographical location in relation to which the position of an aircraft is reported.
 
 ## See Also
 

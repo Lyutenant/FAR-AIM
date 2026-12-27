@@ -4,9 +4,9 @@ type: "glossary"
 term: "MEARTS"
 letter: "M"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:ed1bb04a6701168e5137c496ec83ed007c70df849432d16174ae9721699e2bc4"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:d7223c5d945f760158fe5074a7fd3b4a0761e9994b6f3ef9da4baadc9f414234"
 generated: true
 title: "MEARTS"
 tags:
@@ -18,12 +18,12 @@ cssclasses:
 # MEARTS
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-m.html#MEARTS)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-m.html#pcg-mearts)
 
 ## Official Text
 
-MEARTS-
+MEARTS–
 
 ## See Also
 
-- [[MICRO-EN ROUTE AUTOMATED RADAR TRACKING SYSTEM (MEARTS)|MICRO‐EN ROUTE AUTOMATED RADAR TRACKING SYSTEM (MEARTS)]]
+- [[MICRO-EN ROUTE AUTOMATED RADAR TRACKING SYSTEM (MEARTS)|MICRO-EN ROUTE AUTOMATED RADAR TRACKING SYSTEM (MEARTS)]]

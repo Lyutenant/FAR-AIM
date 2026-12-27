@@ -4,8 +4,8 @@ type: "glossary"
 term: "TRANSFER OF COMMUNICATION (TOC)"
 letter: "T"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
+effective_date: "2026-12-24"
+change: 0
 canonical_hash: "sha256:b93fd300da958c17bd8eebb9d5839e0147c0e311236fc4ccad379f9ab2910428"
 generated: true
 title: "TRANSFER OF COMMUNICATION (TOC)"
@@ -18,7 +18,7 @@ cssclasses:
 # TRANSFER OF COMMUNICATION (TOC)
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#pcg-transfer-of-communication-toc)
 
 ## Official Text
 

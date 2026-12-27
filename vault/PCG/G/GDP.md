@@ -4,9 +4,9 @@ type: "glossary"
 term: "GDP"
 letter: "G"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:f7042007fa73621acc18c101e8b9ab2140fca355b5f142ba3a2d622a218a633c"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:48dea7014cee19cc6e9a243050dd09574a0fa46f2886925e342f09590cd325e5"
 generated: true
 title: "GDP"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # GDP
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-g.html#GDP)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-g.html#pcg-gdp)
 
 ## Official Text
 
-GDP-
+GDP–
 
 ## See Also
 

@@ -4,8 +4,8 @@ type: "glossary"
 term: "FALLEN HERO"
 letter: "F"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
+effective_date: "2026-12-24"
+change: 0
 canonical_hash: "sha256:df2e2c2153d3ee2d5aee381fec543b7b1b773c893960d39099795c269ad63ad9"
 generated: true
 title: "FALLEN HERO"
@@ -18,7 +18,7 @@ cssclasses:
 # FALLEN HERO
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-f.html)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-f.html#pcg-fallen-hero)
 
 ## Official Text
 

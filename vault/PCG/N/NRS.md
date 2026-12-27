@@ -4,9 +4,9 @@ type: "glossary"
 term: "NRS"
 letter: "N"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:e6c10016c359debd9c3957d12cb6996a702178f8530427a72abeda5a8e528a51"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:ca57e8401bc992b91d259f4b96f48abb3273a581d5c43ec5c4ca8a03435b99d7"
 generated: true
 title: "NRS"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # NRS
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-n.html#NRS)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-n.html#pcg-nrs)
 
 ## Official Text
 
-NRS-
+NRS–
 
 ## See Also
 

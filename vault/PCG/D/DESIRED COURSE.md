@@ -4,9 +4,9 @@ type: "glossary"
 term: "DESIRED COURSE"
 letter: "D"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:10cac7be3d1dc3a90c5ac8df3a58183fe047c69cd4adcbb1fbd93c96539d08e4"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:6a3301bb1006e9ba194f55bf52596d212e10c778369e0d9f9b52ee7c61e5a681"
 generated: true
 title: "DESIRED COURSE"
 tags:
@@ -18,12 +18,12 @@ cssclasses:
 # DESIRED COURSE
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-d.html#DESIRED_COURSE)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-d.html#pcg-desired-course)
 
 ## Official Text
 
-DESIRED COURSE-
+DESIRED COURSE–
 
-- **a.** True- A predetermined desired course direction to be followed (measured in degrees from true north).
+- **a.** True– A predetermined desired course direction to be followed (measured in degrees from true north).
 
-- **b.** Magnetic- A predetermined desired course direction to be followed (measured in degrees from local magnetic north).
+- **b.** Magnetic– A predetermined desired course direction to be followed (measured in degrees from local magnetic north).

@@ -4,9 +4,9 @@ type: "glossary"
 term: "AIR TRAFFIC CONTROL SERVICE"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:4499dc3a6af5e03a6fc277310b787a2c896add9341c3e204f1de791434dbfea4"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:6a40de7d19673d6fb01c172db92cdeebd5ae1621c0717c26d891b3ce4f36eec7"
 generated: true
 title: "AIR TRAFFIC CONTROL SERVICE"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # AIR TRAFFIC CONTROL SERVICE
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#AIR_TRAFFIC_CONTROL_SERVICE)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-air-traffic-control-service)
 
 ## Official Text
 
-AIR TRAFFIC CONTROL SERVICE-
+AIR TRAFFIC CONTROL SERVICE–
 
 ## See Also
 

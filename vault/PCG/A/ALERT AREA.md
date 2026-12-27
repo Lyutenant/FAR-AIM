@@ -4,9 +4,9 @@ type: "glossary"
 term: "ALERT AREA"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:c97a2f0ac07b2d8ebcef2d6cba0e18b2aa4759c25d7cabd0b8148eb4deb1b483"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:c26359b0a07add9b690655305ec4a40eff676a2325cb37d7999bb0178b2d3c0d"
 generated: true
 title: "ALERT AREA"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # ALERT AREA
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#ALERT_AREA)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-alert-area)
 
 ## Official Text
 
-ALERT AREA-
+ALERT AREA–
 
 ## See Also
 

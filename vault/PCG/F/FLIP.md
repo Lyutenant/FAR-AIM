@@ -4,9 +4,9 @@ type: "glossary"
 term: "FLIP"
 letter: "F"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:87494a6fb59fb128461ba81f04ada7e419086753fa22b1b619cf1c9553c53ed5"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:50954c7874a251b58198db7af5bb3c471b935eef25702023a22f1a2784068447"
 generated: true
 title: "FLIP"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # FLIP
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-f.html#FLIP)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-f.html#pcg-flip)
 
 ## Official Text
 
-FLIP-
+FLIP–
 
 ## See Also
 

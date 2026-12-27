@@ -4,9 +4,9 @@ type: "glossary"
 term: "RADAR SEPARATION"
 letter: "R"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:27fa624c8a1f3928b0be24be395a17af3eab2e03c22436d4073e71606c9829fc"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:63dae6fb74dc2c85984aa5f4d98f7d4d29d428b1bb842d94ea3ca325b89e79d5"
 generated: true
 title: "RADAR SEPARATION"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # RADAR SEPARATION
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#RADAR_SEPARATION)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#pcg-radar-separation)
 
 ## Official Text
 
-RADAR SEPARATION-
+RADAR SEPARATION–
 
 ## See Also
 

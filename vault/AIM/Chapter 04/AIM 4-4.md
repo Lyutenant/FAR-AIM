@@ -5,9 +5,9 @@ citation: "AIM Chapter 4, Section 4"
 chapter: 4
 section: 4
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:c683eecd9c1a2385f00ed1c38274f1e7130c1e892d55009aa97e3527cea60e10"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:978f8a77d23c5495251fcc01144c1ef9c4dbe0ac5bb2756d05e631439f3ed87e"
 generated: true
 title: "ATC Clearances and Aircraft Separation"
 aliases:
@@ -21,7 +21,7 @@ cssclasses:
 # AIM Chapter 4, Section 4 — ATC Clearances and Aircraft Separation
 
 > [!info] Source
-> FAA Aeronautical Information Manual, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_4.html)
+> FAA Aeronautical Information Manual, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_4.html)
 
 ## Paragraphs
 

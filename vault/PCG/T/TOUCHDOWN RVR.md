@@ -4,9 +4,9 @@ type: "glossary"
 term: "TOUCHDOWN RVR"
 letter: "T"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:786fffcf79407006816a933d95ea4ea5e376d85a472704cd2a837edb58bf27b4"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:5bf401c993b52a376167b9d93cdb9268cd63ae96c72590c89dae040e4cf725b3"
 generated: true
 title: "TOUCHDOWN RVR"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # TOUCHDOWN RVR
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#TOUCHDOWN_RVR)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#pcg-touchdown-rvr)
 
 ## Official Text
 
-TOUCHDOWN RVR-
+TOUCHDOWN RVR– –
 
 ## See Also
 

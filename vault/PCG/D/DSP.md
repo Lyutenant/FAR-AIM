@@ -4,9 +4,9 @@ type: "glossary"
 term: "DSP"
 letter: "D"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:10465bdd3179723567159f8a67dadf8939b37b62d162b22155a17622f2326c1c"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:b78974a2e0c995897a38289a78afcd365b19a7388cc019849bfa62274177bac7"
 generated: true
 title: "DSP"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # DSP
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-d.html#DSP)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-d.html#pcg-dsp)
 
 ## Official Text
 
-DSP-
+DSP–
 
 ## See Also
 

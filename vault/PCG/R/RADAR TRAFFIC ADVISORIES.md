@@ -4,9 +4,9 @@ type: "glossary"
 term: "RADAR TRAFFIC ADVISORIES"
 letter: "R"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:50bee125b050b3ae1a10c451001fed6af4970528ccab1b48aa749f5b273237a3"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:b37894d5e8f68e85238d52664c46e72b2e71f2810e592e5b0aa3ece9512c6d5b"
 generated: true
 title: "RADAR TRAFFIC ADVISORIES"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # RADAR TRAFFIC ADVISORIES
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#RADAR_TRAFFIC_ADVISORIES)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#pcg-radar-traffic-advisories)
 
 ## Official Text
 
-RADAR TRAFFIC ADVISORIES- Advisories issued to alert pilots to known or observed radar traffic which may affect the intended route of flight of their aircraft.
+RADAR TRAFFIC ADVISORIES– Advisories issued to alert pilots to known or observed radar traffic which may affect the intended route of flight of their aircraft.
 
 ## See Also
 

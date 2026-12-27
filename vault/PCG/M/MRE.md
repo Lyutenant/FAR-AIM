@@ -4,9 +4,9 @@ type: "glossary"
 term: "MRE"
 letter: "M"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:edcad24b5c0505073fcd3d7d640b15b51f2cdb11b761aa82d5fbccd7e4ecdf63"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:d3df7e07abaa58a0348619558571fdbb839ac19d95c9bba42a8dfaa1255f9909"
 generated: true
 title: "MRE"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # MRE
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-m.html#MRE)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-m.html#pcg-mre)
 
 ## Official Text
 
-MRE-
+MRE–
 
 ## See Also
 

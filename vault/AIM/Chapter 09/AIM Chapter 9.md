@@ -4,9 +4,9 @@ type: "aim_chapter"
 citation: "AIM Chapter 9"
 chapter: 9
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:32433b72f87e836b8556a43acdbbc205d20fb43e1b1bccdf9247c72d8150e441"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:52c8534ca863d4c137f239413ae9998a4968b06aafc2a570c8fb4b0f5f1583cb"
 generated: true
 title: "Aeronautical Charts and Related Publications"
 aliases:
@@ -18,7 +18,7 @@ tags:
 # AIM Chapter 9 — Aeronautical Charts and Related Publications
 
 > [!info] Source
-> FAA Aeronautical Information Manual, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap_9.html)
+> FAA Aeronautical Information Manual, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap_9.html)
 
 ## Contents
 

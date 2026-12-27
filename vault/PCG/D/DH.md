@@ -4,9 +4,9 @@ type: "glossary"
 term: "DH"
 letter: "D"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:4163033c420a9b6eebdb21ed0482e62fb5d696c3c915405bb0b26838dbd5a0c3"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:90a836c21b53af922aa7edf01a70d708c4324ee33b53db5cc4e484f470684392"
 generated: true
 title: "DH"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # DH
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-d.html#DH)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-d.html#pcg-dh)
 
 ## Official Text
 
-DH-
+DH–
 
 ## See Also
 

@@ -4,8 +4,8 @@ type: "glossary"
 term: "SPECIAL MILITARY ACTIVITY ROUTE (SMAR)"
 letter: "S"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
+effective_date: "2026-12-24"
+change: 0
 canonical_hash: "sha256:4fe596e6aea7da33180684266f5c9be94c086d4996e029eec202e6ac26db8dec"
 generated: true
 title: "SPECIAL MILITARY ACTIVITY ROUTE (SMAR)"
@@ -18,7 +18,7 @@ cssclasses:
 # SPECIAL MILITARY ACTIVITY ROUTE (SMAR)
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-s.html)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-s.html#pcg-special-military-activity-route-smar)
 
 ## Official Text
 

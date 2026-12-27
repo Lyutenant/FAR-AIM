@@ -4,9 +4,9 @@ type: "glossary"
 term: "FIELD ELEVATION"
 letter: "F"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:d4f5d5cec5d56bdf94197b538831fc7cd173e4c8907fbac04981073d67ace70b"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:5ad1a327b7b2c03f1a66e92c1c1480e5b17fc8846675802d1ce38831171fea23"
 generated: true
 title: "FIELD ELEVATION"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # FIELD ELEVATION
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-f.html#FIELD_ELEVATION)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-f.html#pcg-field-elevation)
 
 ## Official Text
 
-FIELD ELEVATION-
+FIELD ELEVATION–
 
 ## See Also
 

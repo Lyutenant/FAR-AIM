@@ -4,9 +4,9 @@ type: "glossary"
 term: "PROHIBITED AREA"
 letter: "P"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:bf559fb6ef12482c0e5da39aa066c48aa9eff7b50dad5416b1220a0a52c7d0d9"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:331cfedc7d5c53b3fe17f0bd4ac6553a18932ea7ac9c69cbfa9f989c3c3ce9b6"
 generated: true
 title: "PROHIBITED AREA"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # PROHIBITED AREA
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-p.html#PROHIBITED_AREA)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-p.html#pcg-prohibited-area)
 
 ## Official Text
 
-PROHIBITED AREA-
+PROHIBITED AREA–
 
 ## See Also
 

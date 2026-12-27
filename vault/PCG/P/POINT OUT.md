@@ -4,9 +4,9 @@ type: "glossary"
 term: "POINT OUT"
 letter: "P"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:0b7fd678de1d365bbaba9026ff9edf1296c8329a379f6c2bf177536a6b5e4409"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:ea19ab6e7d2b99a729fc2baf513c580bf3e83809c2c5d814104ca6a6f31cd443"
 generated: true
 title: "POINT OUT"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # POINT OUT
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-p.html#POINT_OUT)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-p.html#pcg-point-out)
 
 ## Official Text
 
-POINT OUT-
+POINT OUT–
 
 ## See Also
 

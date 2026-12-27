@@ -4,9 +4,9 @@ type: "glossary"
 term: "FUSED TARGET"
 letter: "F"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:052dd3f579e355f7f5304772c40cce7007a4155c85f867ec6ac4f6cd62f1ce51"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:12e2ecb5bf9d4928f1a31d1281099b735e03c3e35a67018c782e041c93bb7bdb"
 generated: true
 title: "FUSED TARGET"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # FUSED TARGET
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-f.html)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-f.html#pcg-fused-target)
 
 ## Official Text
 
-FUSED TARGET-
+FUSED TARGET–
 
 ## See Also
 

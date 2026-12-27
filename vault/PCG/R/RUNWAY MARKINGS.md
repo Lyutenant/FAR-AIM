@@ -4,9 +4,9 @@ type: "glossary"
 term: "RUNWAY MARKINGS"
 letter: "R"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:2f6ba70b01371b21dd1adf6ec53f586ec4a92af22f1bcf4feada8fe08a4175f0"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:a9cf7d189f7ac281fe647456061fa5fb9550dba05e1247ab3ab3f0c3900b069c"
 generated: true
 title: "RUNWAY MARKINGS"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # RUNWAY MARKINGS
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#RUNWAY_MARKINGS)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#pcg-runway-markings)
 
 ## Official Text
 
-RUNWAY MARKINGS-
+RUNWAY MARKINGS–
 
 ## See Also
 

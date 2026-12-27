@@ -4,9 +4,9 @@ type: "glossary"
 term: "STAR"
 letter: "S"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:3e0f29245795face4b4017773a0322cdb61f5d2588b40fc8f2b34667796cae28"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:0d045f3e72a32745c4da51249df6df10ec1c613988d8783063f562d4e80f72e5"
 generated: true
 title: "STAR"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # STAR
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-s.html#STAR)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-s.html#pcg-star)
 
 ## Official Text
 
-STAR-
+STAR–
 
 ## See Also
 

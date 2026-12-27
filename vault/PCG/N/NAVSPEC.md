@@ -4,9 +4,9 @@ type: "glossary"
 term: "NAVSPEC"
 letter: "N"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:c41b0b94fff658649895b54abb664d31a309225bc08548c04c14fc58d0ee1f4e"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:e776f36a1febf91d5ad2e60d71b66aca8f2cae66cfc4a2f3e3b8f48f291ac714"
 generated: true
 title: "NAVSPEC"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # NAVSPEC
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-n.html)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-n.html#pcg-navspec)
 
 ## Official Text
 
-NAVSPEC-
+NAVSPEC–
 
 ## See Also
 

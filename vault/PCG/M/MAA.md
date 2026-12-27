@@ -4,9 +4,9 @@ type: "glossary"
 term: "MAA"
 letter: "M"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:b83f2ec9ad305bbcb288ec044034b6c5ecf038aab8afde8be117c95f39e28cad"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:970aebc025b4aedb4acbb4d9d5bfa985e85389cc33847da7a59fa2fa5704e484"
 generated: true
 title: "MAA"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # MAA
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-m.html#MAA)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-m.html#pcg-maa)
 
 ## Official Text
 
-MAA-
+MAA–
 
 ## See Also
 

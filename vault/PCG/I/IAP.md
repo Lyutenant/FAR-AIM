@@ -4,9 +4,9 @@ type: "glossary"
 term: "IAP"
 letter: "I"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:dda1a9cb94d007fbdaa9867fafb77fc741c69393dfbae9babfd1acb3897a650e"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:f7658ad7c1fbdef8c381f81340ced3f393086a88a2b0c77bbee3cd7b27840755"
 generated: true
 title: "IAP"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # IAP
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-i.html#IAP)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-i.html#pcg-iap)
 
 ## Official Text
 
-IAP-
+IAP–
 
 ## See Also
 

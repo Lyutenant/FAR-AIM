@@ -4,9 +4,9 @@ type: "glossary"
 term: "ALTITUDE [ICAO]"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:77dca773584b779a46a601d9f7c91b87a0817959df7c82967c331902b11e6937"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:bdb3e9e623519c3bb9f6da20a3bc1f8e1188a0340d7b904df90814e665be5768"
 generated: true
 title: "ALTITUDE [ICAO]"
 aliases:
@@ -20,8 +20,8 @@ cssclasses:
 # ALTITUDE \[ICAO]
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#ALTITUDE)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-altitude-icao)
 
 ## Official Text
 
-ALTITUDE \[ICAO]- The vertical distance of a level, a point or an object considered as a point, measured from mean sea level (MSL).
+ALTITUDE \[ICAO]– The vertical distance of a level, a point or an object considered as a point, measured from mean sea level (MSL).

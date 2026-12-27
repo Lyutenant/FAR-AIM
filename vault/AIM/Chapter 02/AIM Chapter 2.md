@@ -4,9 +4,9 @@ type: "aim_chapter"
 citation: "AIM Chapter 2"
 chapter: 2
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:8c951db509e99b29386fd2fdecf3d1e74e1c52761d75136d72833bee0914dca7"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:085a55489fab399edfca9e3f4ec6aabfcb477b7355a6fbd55f40833b3e9a337a"
 generated: true
 title: "Aeronautical Lighting and Other Airport Visual Aids"
 aliases:
@@ -18,7 +18,7 @@ tags:
 # AIM Chapter 2 — Aeronautical Lighting and Other Airport Visual Aids
 
 > [!info] Source
-> FAA Aeronautical Information Manual, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap_2.html)
+> FAA Aeronautical Information Manual, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap_2.html)
 
 ## Contents
 

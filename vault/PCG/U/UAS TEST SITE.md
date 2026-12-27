@@ -4,9 +4,9 @@ type: "glossary"
 term: "UAS TEST SITE"
 letter: "U"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:ef64b42c0e35235222e998330dac93322c8257377cc5f5ca3a170a67860f8bdd"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:17a1e7696e90b24cd2cf0c0d44b6d41ebb99a2655732a1d6fd2fb646044b3a96"
 generated: true
 title: "UAS TEST SITE"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # UAS TEST SITE
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-u.html#UAS_TEST_SITE)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-u.html#pcg-uas-test-site)
 
 ## Official Text
 
-UAS TEST SITE- Independently owned UAS test & research sites, recognized by the FAA.
+UAS TEST SITE– Independently owned UAS test & research sites, recognized by the FAA.

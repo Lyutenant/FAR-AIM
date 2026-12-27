@@ -4,8 +4,8 @@ type: "glossary"
 term: "LATERAL NAVIGATION (LNAV)"
 letter: "L"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
+effective_date: "2026-12-24"
+change: 0
 canonical_hash: "sha256:810ccddf9049ba2d9d2afc3007e5170f318cee605a33265b7625b824cadb3c02"
 generated: true
 title: "LATERAL NAVIGATION (LNAV)"
@@ -18,7 +18,7 @@ cssclasses:
 # LATERAL NAVIGATION (LNAV)
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-l.html)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-l.html#pcg-lateral-navigation-lnav)
 
 ## Official Text
 

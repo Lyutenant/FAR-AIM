@@ -4,9 +4,9 @@ type: "glossary"
 term: "SAW"
 letter: "S"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:cfa774252d2b67b7d27043fb1ed83efe6cb1177c3eeebad68170378da5f5f6d9"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:b8e6efd547db9b18bbe6af72258b864985f6a6a19f83c1d11528696151cf2b36"
 generated: true
 title: "SAW"
 tags:
@@ -18,7 +18,7 @@ cssclasses:
 # SAW
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-s.html)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-s.html#pcg-saw)
 
 ## Official Text
 

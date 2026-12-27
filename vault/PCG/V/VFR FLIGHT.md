@@ -4,9 +4,9 @@ type: "glossary"
 term: "VFR FLIGHT"
 letter: "V"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:e52e6e0c79affb4935e53fe944449bbcebf482c6e683b94cb3effcb53d68918b"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:fb8cbcfaafa462effd4a0a2b5e675d6d7cac8347e10bfddfc802287522b92d59"
 generated: true
 title: "VFR FLIGHT"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # VFR FLIGHT
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-v.html#VFR_FLIGHT)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-v.html#pcg-vfr-flight)
 
 ## Official Text
 
-VFR FLIGHT-
+VFR FLIGHT–
 
 ## See Also
 

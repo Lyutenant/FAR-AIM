@@ -4,9 +4,9 @@ type: "glossary"
 term: "THAT IS CORRECT"
 letter: "T"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:83673620e978dec6381b3f42ffc0595a23071b727290c9a39b87ec0a96965ff2"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:8cef8f7d3f0997b5c01990765c00b41656b2464c65507f37695835acd83c77da"
 generated: true
 title: "THAT IS CORRECT"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # THAT IS CORRECT
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#THAT_IS_CORRECT)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#pcg-that-is-correct)
 
 ## Official Text
 
-THAT IS CORRECT- The understanding you have is right.
+THAT IS CORRECT– The understanding you have is right.

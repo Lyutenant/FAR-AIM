@@ -4,9 +4,9 @@ type: "glossary"
 term: "QNH"
 letter: "Q"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:354a92d13adf0bddd2652a1fc24bffaa241b07ae9837cc156ba8c6ba9cbf8e6d"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:40f1a394dfab408b94715af8419767bbe085267b8405f30a2784b46341f8e202"
 generated: true
 title: "QNH"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # QNH
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-q.html#QNH)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-q.html#pcg-qnh)
 
 ## Official Text
 
-QNH- The barometric pressure as reported by a particular station.
+QNH– The barometric pressure as reported by a particular station.

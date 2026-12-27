@@ -4,9 +4,9 @@ type: "glossary"
 term: "ATC ADVISES"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:0b8ff7a30b51688a16de8842c803eae92714227b5cbf159b8a75f299157af7c3"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:cc0bba147fed9987a3cfe3ff9cfcd69b59b13bd135a7a6a44384d427d5a9cce9"
 generated: true
 title: "ATC ADVISES"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # ATC ADVISES
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#ATC_ADVISES)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-atc-advises)
 
 ## Official Text
 
-ATC ADVISES- Used to prefix a message of noncontrol information when it is relayed to an aircraft by other than an air traffic controller.
+ATC ADVISES– Used to prefix a message of noncontrol information when it is relayed to an aircraft by other than an air traffic controller.
 
 ## See Also
 

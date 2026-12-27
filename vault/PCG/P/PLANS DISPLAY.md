@@ -4,9 +4,9 @@ type: "glossary"
 term: "PLANS DISPLAY"
 letter: "P"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:74be8e112226eea0659e1085c2297fd9fb5f055086c4cf851c9490c3d8587aa5"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:8e19c5c76bee18e31d2edd75671dc9ef449ecc8285a07f4863bdce07b5872548"
 generated: true
 title: "PLANS DISPLAY"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # PLANS DISPLAY
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-p.html#PLANS_DISPLAY)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-p.html#pcg-plans-display)
 
 ## Official Text
 
-PLANS DISPLAY- A display available in EDST that provides detailed flight plan and predicted conflict information in textual format for requested Current Plans and all Trial Plans.
+PLANS DISPLAY– A display available in EDST that provides detailed flight plan and predicted conflict information in textual format for requested Current Plans and all Trial Plans.
 
 ## See Also
 

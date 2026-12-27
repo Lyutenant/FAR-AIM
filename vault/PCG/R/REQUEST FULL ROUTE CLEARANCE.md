@@ -4,9 +4,9 @@ type: "glossary"
 term: "REQUEST FULL ROUTE CLEARANCE"
 letter: "R"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:a541427fb8a7bb112945e38f1ece7bc4d0e8f1393f047972505771c139cc9352"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:c60be83a07d574c64e3efa209c01742da83489c90cf123ab3bfb250bd2f6fa6a"
 generated: true
 title: "REQUEST FULL ROUTE CLEARANCE"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # REQUEST FULL ROUTE CLEARANCE
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#REQUEST_FULL_ROUTE_CLEARANCE)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#pcg-request-full-route-clearance)
 
 ## Official Text
 
-REQUEST FULL ROUTE CLEARANCE- Used by pilots to request that the entire route of flight be read verbatim in an ATC clearance. Such request should be made to preclude receiving an ATC clearance based on the original filed flight plan when a filed IFR flight plan has been revised by the pilot, company, or operations prior to departure.
+REQUEST FULL ROUTE CLEARANCE– Used by pilots to request that the entire route of flight be read verbatim in an ATC clearance. Such request should be made to preclude receiving an ATC clearance based on the original filed flight plan when a filed IFR flight plan has been revised by the pilot, company, or operations prior to departure.

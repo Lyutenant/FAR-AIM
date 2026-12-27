@@ -1,28 +1,30 @@
 ---
 id: "pcg-non-cooperative-surveillance"
 type: "glossary"
-term: "NON-COOPERATIVE SURVEILLANCE"
+term: "NON–COOPERATIVE SURVEILLANCE"
 letter: "N"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:7c4c5910a74ff32bcbe486fd200a72525ee577c5780af0b8f9522160df60f142"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:7260d9cba300a4b4ec37be815c25bc8d58e835aa4d98d4dcccc9f2ff7781cf28"
 generated: true
-title: "NON-COOPERATIVE SURVEILLANCE"
+title: "NON–COOPERATIVE SURVEILLANCE"
+aliases:
+  - "NON–COOPERATIVE SURVEILLANCE"
 tags:
   - "pcg"
 cssclasses:
   - "far-aim-text"
 ---
 
-# NON-COOPERATIVE SURVEILLANCE
+# NON–COOPERATIVE SURVEILLANCE
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-n.html#NON-COOPERATIVE_SURVEILLANCE)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-n.html#pcg-non-cooperative-surveillance)
 
 ## Official Text
 
-NON-COOPERATIVE SURVEILLANCE- Any surveillance system, such as primary radar, that is not dependent upon the presence of any equipment on the aircraft or vehicle to be tracked.
+NON–COOPERATIVE SURVEILLANCE– Any surveillance system, such as primary radar, that is not dependent upon the presence of any equipment on the aircraft or vehicle to be tracked.
 
 ## See Also
 

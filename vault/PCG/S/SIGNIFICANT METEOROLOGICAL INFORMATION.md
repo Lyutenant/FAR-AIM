@@ -4,9 +4,9 @@ type: "glossary"
 term: "SIGNIFICANT METEOROLOGICAL INFORMATION"
 letter: "S"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:299fe43ac3ccb68f785a2a2319a357956fb984b7550e60d0aeadb6cd524a6d1e"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:843d046a82777a1a2d4ac861410ce2b157ecbb313960dfd808d8ebd3d1dbdcc4"
 generated: true
 title: "SIGNIFICANT METEOROLOGICAL INFORMATION"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # SIGNIFICANT METEOROLOGICAL INFORMATION
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-s.html#SIGNIFICANT_METEOROLOGICAL_INFORMATION)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-s.html#pcg-significant-meteorological-information)
 
 ## Official Text
 
-SIGNIFICANT METEOROLOGICAL INFORMATION-
+SIGNIFICANT METEOROLOGICAL INFORMATION–
 
 ## See Also
 

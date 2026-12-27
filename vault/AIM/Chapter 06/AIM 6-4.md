@@ -5,9 +5,9 @@ citation: "AIM Chapter 6, Section 4"
 chapter: 6
 section: 4
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:b4b9bb27a8339337df793f05e4450c3663274abdcfb87f5056262226382769b7"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:c7a4ff9774843051a6bb407c9b82b7092442ba58ca1f9873c5b7f05c54399f8c"
 generated: true
 title: "Two‐way Radio Communications Failure"
 tags:
@@ -19,7 +19,7 @@ cssclasses:
 # AIM Chapter 6, Section 4 — Two‐way Radio Communications Failure
 
 > [!info] Source
-> FAA Aeronautical Information Manual, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap6_section_4.html)
+> FAA Aeronautical Information Manual, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap6_section_4.html)
 
 ## Paragraphs
 

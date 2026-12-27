@@ -4,9 +4,9 @@ type: "glossary"
 term: "DRA"
 letter: "D"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:200536d99005583398b2f528dd73908488ae02385c81fd79dc6029bfde62e3ba"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:4e6524ba1cdc5ab8ef26283aaa403672495d9228f493c4b33bf7f631360093b0"
 generated: true
 title: "DRA"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # DRA
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-d.html#DRA)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-d.html#pcg-dra)
 
 ## Official Text
 
-DRA-
+DRA–
 
 ## See Also
 

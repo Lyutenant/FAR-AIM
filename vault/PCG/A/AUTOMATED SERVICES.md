@@ -4,9 +4,9 @@ type: "glossary"
 term: "AUTOMATED SERVICES"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:ec8b63ebd705ed970b48bd2af2b1fb5e6923b4b82aef80a8afbfce40daf9dfbc"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:4de88534386ac54dddc55ab9483949b8a6e732eacee6068a1a2190a738d91d04"
 generated: true
 title: "AUTOMATED SERVICES"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # AUTOMATED SERVICES
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-automated-services)
 
 ## Official Text
 
-AUTOMATED SERVICES–Services delivered via an automated system (that is, without human interaction). For example, flight plans, Notices to Airmen (NOTAMs), interactive maps, computer‐generated text‐to‐speech messages, short message service, or email.
+AUTOMATED SERVICES– Services delivered via an automated system (that is, without human interaction). For example, flight plans, Notices to Airmen (NOTAMs), interactive maps, computer-generated text-to-speech messages, short message service, or email.

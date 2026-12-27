@@ -5,9 +5,9 @@ citation: "AIM Chapter 4, Section 2"
 chapter: 4
 section: 2
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:3b7808cb19d965bf3b9e76cd13a3a894c26e614834c6262d254d1a5e1be2eaf0"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:afbb5ca0a5703fd927007b8c6dc40ad50d602a51111bc6a8b532439f15497469"
 generated: true
 title: "Radio Communications Phraseology and Techniques"
 aliases:
@@ -21,7 +21,7 @@ cssclasses:
 # AIM Chapter 4, Section 2 — Radio Communications Phraseology and Techniques
 
 > [!info] Source
-> FAA Aeronautical Information Manual, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_2.html)
+> FAA Aeronautical Information Manual, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_2.html)
 
 ## Paragraphs
 

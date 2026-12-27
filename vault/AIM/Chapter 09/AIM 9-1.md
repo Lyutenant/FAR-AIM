@@ -5,9 +5,9 @@ citation: "AIM Chapter 9, Section 1"
 chapter: 9
 section: 1
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:0837d6a56f509569b36911b87491845c004f14434a8285fadab3d1448586d972"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:48cbc58e809bdc82342707443f69f1aeb7db342fa17b28e28e1c3058a651afba"
 generated: true
 title: "Types of Charts Available"
 aliases:
@@ -21,7 +21,7 @@ cssclasses:
 # AIM Chapter 9, Section 1 — Types of Charts Available
 
 > [!info] Source
-> FAA Aeronautical Information Manual, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap9_section_1.html)
+> FAA Aeronautical Information Manual, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap9_section_1.html)
 
 ## Paragraphs
 

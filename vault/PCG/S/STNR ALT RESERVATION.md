@@ -4,8 +4,8 @@ type: "glossary"
 term: "STNR ALT RESERVATION"
 letter: "S"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
+effective_date: "2026-12-24"
+change: 0
 canonical_hash: "sha256:7467dbb7c809755e65363f827aa38fac2d79169c8f66c6e583a86cb8c8c63d0b"
 generated: true
 title: "STNR ALT RESERVATION"
@@ -18,7 +18,7 @@ cssclasses:
 # STNR ALT RESERVATION
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-s.html)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-s.html#pcg-stnr-alt-reservation)
 
 ## Official Text
 

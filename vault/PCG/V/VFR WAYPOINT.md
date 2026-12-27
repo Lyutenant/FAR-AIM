@@ -4,9 +4,9 @@ type: "glossary"
 term: "VFR WAYPOINT"
 letter: "V"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:3db97d19afe97c62e4e8b3cb69df53c7e06b6f4755a7c29c2cecff3f8837ec85"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:1693fb71b3314fb794ca7ee59b035d885f5029aea1be0ef2027f682f9bbfb962"
 generated: true
 title: "VFR WAYPOINT"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # VFR WAYPOINT
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-v.html#VFR_WAYPOINT)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-v.html#pcg-vfr-waypoint)
 
 ## Official Text
 
-VFR WAYPOINT-
+VFR WAYPOINT–
 
 ## See Also
 

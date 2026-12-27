@@ -4,9 +4,9 @@ type: "glossary"
 term: "MOCA"
 letter: "M"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:ef1f4a626f30b2955d4dbaf84caf7e6037f375d412c05c9a2b18df8e72a45ec5"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:cf511b82e6ee2d2bc2ca4b79506b6a4916286138e1e566f91488b069e96b02ea"
 generated: true
 title: "MOCA"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # MOCA
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-m.html#MOCA)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-m.html#pcg-moca)
 
 ## Official Text
 
-MOCA-
+MOCA–
 
 ## See Also
 

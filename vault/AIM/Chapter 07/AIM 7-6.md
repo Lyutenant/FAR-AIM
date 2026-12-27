@@ -5,9 +5,9 @@ citation: "AIM Chapter 7, Section 6"
 chapter: 7
 section: 6
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:98f6b3031622846c38f434469ed62644d4e4ffce717b0ed14975a69903ed2d17"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:39863d9b581c4c71934edca324cd36f488b33d7bfbfeb80b8cfbe90d521a7626"
 generated: true
 title: "Potential Flight Hazards"
 aliases:
@@ -21,7 +21,7 @@ cssclasses:
 # AIM Chapter 7, Section 6 — Potential Flight Hazards
 
 > [!info] Source
-> FAA Aeronautical Information Manual, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_6.html)
+> FAA Aeronautical Information Manual, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_6.html)
 
 ## Paragraphs
 

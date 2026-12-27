@@ -4,9 +4,9 @@ type: "glossary"
 term: "MTI"
 letter: "M"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:5d91bbc425ea03a207588adc12781ee82af59deb44013163f9f3f2c7bd67672f"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:b17cecfffa8803847b2429e3b9f3c6810d54ae860ed2098313172e9ae077b072"
 generated: true
 title: "MTI"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # MTI
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-m.html#MTI)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-m.html#pcg-mti)
 
 ## Official Text
 
-MTI-
+MTI–
 
 ## See Also
 

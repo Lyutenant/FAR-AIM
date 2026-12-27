@@ -4,9 +4,9 @@ type: "glossary"
 term: "TOUCHDOWN"
 letter: "T"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:cc7518be5c0f9ddddec5ac599270d8820915e546dfe2c9dbb01dd589e85670ac"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:34bc1f23035c6fd732d5eea3f16f810ce10a716fb9d50a55673a52f8cfa48414"
 generated: true
 title: "TOUCHDOWN"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # TOUCHDOWN
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#TOUCHDOWN)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#pcg-touchdown)
 
 ## Official Text
 
-TOUCHDOWN-
+TOUCHDOWN–
 
 - **a.** The point at which an aircraft first makes contact with the landing surface.
 

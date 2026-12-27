@@ -4,9 +4,9 @@ type: "glossary"
 term: "AHA"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:c7ca7e63a0efe79546fd83d66c57c187360ef207ea5861f4dbbd6f2b134a54be"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:a4ff0c343f569c26ab51f5c04e5a6991ba090025210346c42e1adb16b0a7ef72"
 generated: true
 title: "AHA"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # AHA
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#AHA)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-aha)
 
 ## Official Text
 
-AHA-
+AHA–
 
 ## See Also
 

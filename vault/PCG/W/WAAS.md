@@ -4,9 +4,9 @@ type: "glossary"
 term: "WAAS"
 letter: "W"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:266a171e65627811e4afeaee9b1ebd985e589d64b2752f3aedf1931eb5d644aa"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:ce02d355d4195fa983d79bc0e45bde1804807cceaef3835d193965adec232675"
 generated: true
 title: "WAAS"
 tags:
@@ -18,12 +18,12 @@ cssclasses:
 # WAAS
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-w.html#WAAS)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-w.html#pcg-waas)
 
 ## Official Text
 
-WAAS-
+WAAS–
 
 ## See Also
 
-- [[WIDE-AREA AUGMENTATION SYSTEM (WAAS)|WIDE‐AREA AUGMENTATION SYSTEM (WAAS)]]
+- [[WIDE-AREA AUGMENTATION SYSTEM (WAAS)|WIDE-AREA AUGMENTATION SYSTEM (WAAS)]]

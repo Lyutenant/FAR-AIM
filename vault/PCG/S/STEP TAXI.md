@@ -4,9 +4,9 @@ type: "glossary"
 term: "STEP TAXI"
 letter: "S"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:cfedea81e85d9ea8dccf4750815087de8fd15f46690abcffc061281ee25c7521"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:172565560287308c26b1687c5a1115530147489eb43d02885bee9f42c1bb322d"
 generated: true
 title: "STEP TAXI"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # STEP TAXI
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-s.html#STEP_TAXI)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-s.html#pcg-step-taxi)
 
 ## Official Text
 
-STEP TAXI- To taxi a float plane at full power or high RPM.
+STEP TAXI– To taxi a float plane at full power or high RPM.

@@ -4,9 +4,9 @@ type: "glossary"
 term: "FIR"
 letter: "F"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:3714aa5feffe444a6989163b479208fdd22de50de59faf9bc2280123a8c5926d"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:2b8268dc99fa3e6ee476252b9b78a6c6ef4491adaff7d82e0c4a1dde3fce6248"
 generated: true
 title: "FIR"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # FIR
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-f.html#FIR)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-f.html#pcg-fir)
 
 ## Official Text
 
-FIR-
+FIR–
 
 ## See Also
 

@@ -4,9 +4,9 @@ type: "glossary"
 term: "EDST"
 letter: "E"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:3975355f3a4bf832deafb4ad35c658203420ee28e324d2d64a2d76f45a963d00"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:7381be235cf59e0cb28c0ab9e3176e3220437c3a58a3f51d183090e20c943a56"
 generated: true
 title: "EDST"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # EDST
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-e.html#EDST)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-e.html#pcg-edst)
 
 ## Official Text
 
-EDST-
+EDST–
 
 ## See Also
 

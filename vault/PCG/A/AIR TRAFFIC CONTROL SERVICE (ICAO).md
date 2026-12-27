@@ -4,9 +4,9 @@ type: "glossary"
 term: "AIR TRAFFIC CONTROL SERVICE [ICAO]"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:445a163a221eb4d054f4bd7d611a7a848c19aed203fb8a85f7fe7de1ed6f7beb"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:bb41636a4d74909e6e13bcd6c19bf51d0fcaf0bce4d4f03e308659e895365262"
 generated: true
 title: "AIR TRAFFIC CONTROL SERVICE [ICAO]"
 aliases:
@@ -20,16 +20,16 @@ cssclasses:
 # AIR TRAFFIC CONTROL SERVICE \[ICAO]
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#AIR_TRAFFIC_CONTROL_SERVICE)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-air-traffic-control-service-icao)
 
 ## Official Text
 
-AIR TRAFFIC CONTROL SERVICE \[ICAO]- A service provided for the purpose of:
+AIR TRAFFIC CONTROL SERVICE \[ICAO]– A service provided for the purpose of:
 
 - **a.** Preventing collisions:
 
-- **b.** Between aircraft; and
+    - **1.** Between aircraft; and
 
-- **c.** On the maneuvering area between aircraft and obstructions.
+    - **2.** On the maneuvering area between aircraft and obstructions.
 
-- **d.** Expediting and maintaining an orderly flow of air traffic.
+- **b.** Expediting and maintaining an orderly flow of air traffic.

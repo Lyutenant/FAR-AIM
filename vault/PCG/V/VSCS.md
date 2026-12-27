@@ -4,9 +4,9 @@ type: "glossary"
 term: "VSCS"
 letter: "V"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:3e3aa571dd530173107d19b5fee3753b8ba52fd78afc9eb1094db9ed40e336f3"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:fde98195a85cf96dcdc268c229807abc03c77a8c1cabc0daf08f7254bc28f383"
 generated: true
 title: "VSCS"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # VSCS
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-v.html#VSCS)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-v.html#pcg-vscs)
 
 ## Official Text
 
-VSCS-
+VSCS–
 
 ## See Also
 

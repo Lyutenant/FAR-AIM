@@ -4,9 +4,9 @@ type: "glossary"
 term: "TURN ANTICIPATION"
 letter: "T"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:fc4a55654f6f92edba8ad357f10f2401b907d9d9aeac71cce8ac8e85362fe100"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:d3b91eeed2aa62351fe12a96fe8d013e16b34a6daae5e86b1829424d262682cf"
 generated: true
 title: "TURN ANTICIPATION"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # TURN ANTICIPATION
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#TURN_ANTICIPATION)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#pcg-turn-anticipation)
 
 ## Official Text
 
-TURN ANTICIPATION- (maneuver anticipation).
+TURN ANTICIPATION– (maneuver anticipation).

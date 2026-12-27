@@ -4,9 +4,9 @@ type: "glossary"
 term: "DAIR"
 letter: "D"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:887a48987317b410c868618f2a40e511c2f761655815ca63ee1b1004f48d1142"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:203c7f4d788070476d4214a8a4864f642aed5f5ff6b806d510f92edfb94dc20d"
 generated: true
 title: "DAIR"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # DAIR
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-d.html#DAIR)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-d.html#pcg-dair)
 
 ## Official Text
 
-DAIR-
+DAIR–
 
 ## See Also
 

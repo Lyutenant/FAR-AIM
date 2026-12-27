@@ -4,9 +4,9 @@ type: "glossary"
 term: "PAR"
 letter: "P"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:e48798f232a1e645828481f1d03ae3500fca4815299f4a0e80acf5e6472dfa44"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:1fc8906c64c74e52743b80a08c855334d3887cf586d93c7ce21ce86b6b38c076"
 generated: true
 title: "PAR"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # PAR
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-p.html#PAR)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-p.html#pcg-par)
 
 ## Official Text
 
-PAR-
+PAR–
 
 ## See Also
 

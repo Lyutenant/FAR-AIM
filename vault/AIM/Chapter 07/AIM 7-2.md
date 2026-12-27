@@ -5,9 +5,9 @@ citation: "AIM Chapter 7, Section 2"
 chapter: 7
 section: 2
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:a2baaef51c9e1e693e434ff94b0ba71d3f30ceb57b39a56a0d686cdc900a81f1"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:0b0d896eeb432cc27924e6b45a2fe5e358bf939c9a69f24734b77160dc0d50cf"
 generated: true
 title: "Barometric Altimeter Errors and Setting Procedures"
 aliases:
@@ -21,7 +21,7 @@ cssclasses:
 # AIM Chapter 7, Section 2 — Barometric Altimeter Errors and Setting Procedures
 
 > [!info] Source
-> FAA Aeronautical Information Manual, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_2.html)
+> FAA Aeronautical Information Manual, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_2.html)
 
 ## Paragraphs
 

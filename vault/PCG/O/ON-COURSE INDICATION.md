@@ -1,27 +1,25 @@
 ---
 id: "pcg-on-course-indication"
 type: "glossary"
-term: "ON‐COURSE INDICATION"
+term: "ON-COURSE INDICATION"
 letter: "O"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:79266212568282fa4f3b96d9bdb06f3f9e8d710e3613aedb5bd26a6121ffda2a"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:663920d0ee6d226c8ba1e6de48d7c7e6dc25e6c59f6ecadbeb8665f0b7b94f28"
 generated: true
-title: "ON‐COURSE INDICATION"
-aliases:
-  - "ON‐COURSE INDICATION"
+title: "ON-COURSE INDICATION"
 tags:
   - "pcg"
 cssclasses:
   - "far-aim-text"
 ---
 
-# ON‐COURSE INDICATION
+# ON-COURSE INDICATION
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-o.html)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-o.html#pcg-on-course-indication)
 
 ## Official Text
 
-ON‐COURSE INDICATION- An indication on an instrument, which provides the pilot a visual means of determining that the aircraft is located on the centerline of a given navigational track, or an indication on a radar scope that an aircraft is on a given track.
+ON-COURSE INDICATION– An indication on an instrument, which provides the pilot a visual means of determining that the aircraft is located on the centerline of a given navigational track, or an indication on a radar scope that an aircraft is on a given track.

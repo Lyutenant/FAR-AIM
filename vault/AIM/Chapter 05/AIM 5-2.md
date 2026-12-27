@@ -5,9 +5,9 @@ citation: "AIM Chapter 5, Section 2"
 chapter: 5
 section: 2
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:266c63e5dff8f6b36a3a225f1ce72db360492df3ca94a324fced85b10bab44dc"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:ac8958b48248e71367f163025e7e26b516344f3eb27b42fd0a5d101fa944da91"
 generated: true
 title: "Departure Procedures"
 tags:
@@ -19,7 +19,7 @@ cssclasses:
 # AIM Chapter 5, Section 2 — Departure Procedures
 
 > [!info] Source
-> FAA Aeronautical Information Manual, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_2.html)
+> FAA Aeronautical Information Manual, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_2.html)
 
 ## Paragraphs
 

@@ -4,9 +4,9 @@ type: "glossary"
 term: "AAR"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:f34898370cb61ebd9a13ee1890ada53cfc7502f65235268a4ae152af4734b814"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:d27cd39070e79e9ee22fd28012e6fdc9c86224117b8329dd4fe9d16b98e0bbaf"
 generated: true
 title: "AAR"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # AAR
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#AAR)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-aar)
 
 ## Official Text
 
-AAR-
+AAR–
 
 ## See Also
 

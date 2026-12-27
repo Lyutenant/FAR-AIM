@@ -4,9 +4,9 @@ type: "glossary"
 term: "CROSS (FIX) AT (ALTITUDE)"
 letter: "C"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:04deea9659490ee12529f6af870cc16f443068bc242aa6a4ccb3e404e1d93591"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:1bc0b74aeb4c6c3191076bd4a6e1d8e91b119436c68fede6103aaf73f7490d51"
 generated: true
 title: "CROSS (FIX) AT (ALTITUDE)"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # CROSS (FIX) AT (ALTITUDE)
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html#CROSS_FIX_AT_ALTITUDE)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html#pcg-cross-fix-at-altitude)
 
 ## Official Text
 
-CROSS (FIX) AT (ALTITUDE)- Used by ATC when a specific altitude restriction at a specified fix is required.
+CROSS (FIX) AT (ALTITUDE)– Used by ATC when a specific altitude restriction at a specified fix is required.

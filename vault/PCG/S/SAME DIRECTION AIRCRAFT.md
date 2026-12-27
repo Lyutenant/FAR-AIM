@@ -4,9 +4,9 @@ type: "glossary"
 term: "SAME DIRECTION AIRCRAFT"
 letter: "S"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:4bcef6df08486ef44f8f7f128569a6539394b2e45d024b89d3e167309c144065"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:45bdb41a87cd89371175883b215e041a27a0cf8d0c3d1520428363f724ed3200"
 generated: true
 title: "SAME DIRECTION AIRCRAFT"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # SAME DIRECTION AIRCRAFT
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-s.html#SAME_DIRECTION_AIRCRAFT)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-s.html#pcg-same-direction-aircraft)
 
 ## Official Text
 
-SAME DIRECTION AIRCRAFT- Aircraft are operating in the same direction when:
+SAME DIRECTION AIRCRAFT– Aircraft are operating in the same direction when:
 
 - **a.** They are following the same track in the same direction; or
 

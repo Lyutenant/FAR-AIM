@@ -4,9 +4,9 @@ type: "glossary"
 term: "DA [ICAO]"
 letter: "D"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:8aa9712133f6bfe18dff01667d074901e0433db0b5ad993efa558783f6378058"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:3ab6fbdb0248a3e90f5e3f80fc58322d903b5aa56426d1570d310fd1cab6ca28"
 generated: true
 title: "DA [ICAO]"
 aliases:
@@ -20,12 +20,12 @@ cssclasses:
 # DA \[ICAO]
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-d.html)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-d.html#pcg-da-icao)
 
 ## Official Text
 
-DA \[ICAO]-
+DA \[ICAO]–
 
 ## See Also
 
-- ICAO Term DECISION ALTITUDE/DECISION HEIGHT
+- [[DECISION ALTITUDE-DECISION HEIGHT (ICAO Annex 6)|DECISION ALTITUDE/DECISION HEIGHT (ICAO Annex 6)]]

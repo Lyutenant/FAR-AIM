@@ -70,7 +70,7 @@ Checkride-style scenarios for this Area of Operation, one section per Task. The 
 
 **Scenario 3.** You request flight following. What does the controller give you and what stays yours?
 **Answer (study aid):** Traffic advisories by clock position, distance and direction when workload permits, and safety alerts; see-and-avoid, airspace, terrain and weather stay mine. When done, I tell them and squawk 1200.
-**Cites:** [[4-1-15|AIM 4-1-15 — Radar Traffic Information Service]], [[4-1-17|AIM 4-1-17 — Radar Assistance to VFR Aircraft]], [[4-1-18|AIM 4-1-18 — Terminal Radar Services for VFR Aircraft]]
+**Cites:** [[4-1-15|AIM 4-1-15 — Radar Traffic Information Service]], [[4-1-17|AIM 4-1-17 — Radar Assistance to VFR Aircraft]], [[4-1-18|AIM 4-1-18 — Radar Services for VFR Aircraft]]
 
 **Scenario 4.** Your ADS-B Out fails 20 miles from a Class C airport you want to land at. Options?
 **Answer (study aid):** Ask the ATC facility for a deviation to continue to the airport with the inoperative unit (allowed any time); an unequipped aircraft would have needed the request an hour ahead. Tell them 'negative ADS-B'.

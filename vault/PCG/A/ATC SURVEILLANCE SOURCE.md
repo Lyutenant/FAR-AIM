@@ -4,9 +4,9 @@ type: "glossary"
 term: "ATC SURVEILLANCE SOURCE"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:95a1f546347953fdf831c5d4d59fac8a571f21546f72cdb5cebfc440b02d54ec"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:5789cc44e1766ad93a6ca305e2aa35a8958d795b6e26c4ac1285368450c532b5"
 generated: true
 title: "ATC SURVEILLANCE SOURCE"
 tags:
@@ -18,7 +18,7 @@ cssclasses:
 # ATC SURVEILLANCE SOURCE
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-atc-surveillance-source)
 
 ## Official Text
 
@@ -26,7 +26,7 @@ ATC SURVEILLANCE SOURCE– Used by ATC for establishing identification, control 
 
 - **a.** Radar (See RADAR.)
 
-- **b.** ADS‐B (See AUTOMATIC DEPENDENT SURVEILLANCE-BROADCAST.)
+- **b.** ADS-B (See AUTOMATIC DEPENDENT SURVEILLANCE–BROADCAST.)
 
 - **c.** WAM (See WIDE AREA MULTILATERATION.)
 

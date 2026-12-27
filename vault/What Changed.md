@@ -203,3 +203,1958 @@ Edition [2026-08-24](https://www.ecfr.gov/on/2026-08-24/title-14): 6,544 publish
 The eCFR amendment index (2026-08-19 → 2026-08-24) names 0 amended and 0 removed document(s); announced but unchanged: none.
 
 No note's official text changed.
+
+## AIM — Aeronautical Information Manual
+
+### 2026-07-09-change-3 → 2026-12-24-change-0
+
+Edition 2026-12-24-change-0: 485 published notes → 485 planned; content-changed 392, provenance-only 93, added 0, removed 0, moved 0.
+
+The Explanation of Changes (effective 2026-12-24) announces 10 paragraph(s) and mentions 14; announced but unchanged: none.
+
+Published over a change gate with `--accept-mass-change` (plan §38.5).
+
+**Content changed (392)**
+
+- [[AIM Appendix 3|AIM Appendix 3]] — **not announced**
+- [[AIM Appendix 4|AIM Appendix 4]] — **not announced**
+- [[AIM Appendix 5|AIM Appendix 5]] — **not announced**
+- [[AIM 0-0|AIM Chapter 0, Section 1]] — announced
+- [[1-1-10|AIM 1-1-10]] — announced
+- [[1-1-11|AIM 1-1-11]] — announced
+- [[1-1-13|AIM 1-1-13]] — announced
+- [[1-1-14|AIM 1-1-14]] — announced
+- [[1-1-15|AIM 1-1-15]] — announced
+- [[1-1-17|AIM 1-1-17]] — announced
+- [[1-1-18|AIM 1-1-18]] — announced
+- [[1-1-19|AIM 1-1-19]] — announced
+- [[1-1-2|AIM 1-1-2]] — announced
+- [[1-1-20|AIM 1-1-20]] — announced
+- [[1-1-3|AIM 1-1-3]] — announced
+- [[1-1-4|AIM 1-1-4]] — announced
+- [[1-1-8|AIM 1-1-8]] — announced
+- [[1-1-9|AIM 1-1-9]] — announced
+- [[1-2-1|AIM 1-2-1]] — **not announced**
+- [[1-2-2|AIM 1-2-2]] — **not announced**
+- [[1-2-3|AIM 1-2-3]] — **not announced**
+- [[1-2-4|AIM 1-2-4]] — **not announced**
+- [[AIM 1-1|AIM Chapter 1, Section 1]] — announced
+- [[AIM 1-2|AIM Chapter 1, Section 2]] — **not announced**
+- [[2-1-1|AIM 2-1-1]] — **not announced**
+- [[2-1-10|AIM 2-1-10]] — **not announced**
+- [[2-1-2|AIM 2-1-2]] — **not announced**
+- [[2-1-5|AIM 2-1-5]] — **not announced**
+- [[2-1-6|AIM 2-1-6]] — **not announced**
+- [[2-1-8|AIM 2-1-8]] — **not announced**
+- [[2-1-9|AIM 2-1-9]] — **not announced**
+- [[2-2-2|AIM 2-2-2]] — **not announced**
+- [[2-2-3|AIM 2-2-3]] — **not announced**
+- [[2-3-1|AIM 2-3-1]] — **not announced**
+- [[2-3-10|AIM 2-3-10]] — **not announced**
+- [[2-3-11|AIM 2-3-11]] — **not announced**
+- [[2-3-13|AIM 2-3-13]] — **not announced**
+- [[2-3-14|AIM 2-3-14]] — **not announced**
+- [[2-3-15|AIM 2-3-15]] — **not announced**
+- [[2-3-3|AIM 2-3-3]] — **not announced**
+- [[2-3-4|AIM 2-3-4]] — **not announced**
+- [[2-3-5|AIM 2-3-5]] — **not announced**
+- [[2-3-6|AIM 2-3-6]] — **not announced**
+- [[2-3-7|AIM 2-3-7]] — **not announced**
+- [[2-3-8|AIM 2-3-8]] — **not announced**
+- [[2-3-9|AIM 2-3-9]] — **not announced**
+- [[AIM 2-1|AIM Chapter 2, Section 1]] — **not announced**
+- [[AIM 2-2|AIM Chapter 2, Section 2]] — **not announced**
+- [[AIM 2-3|AIM Chapter 2, Section 3]] — **not announced**
+- [[3-1-1|AIM 3-1-1]] — **not announced**
+- [[3-1-4|AIM 3-1-4]] — **not announced**
+- [[3-1-5|AIM 3-1-5]] — **not announced**
+- [[3-2-1|AIM 3-2-1]] — announced
+- [[3-2-3|AIM 3-2-3]] — announced
+- [[3-2-4|AIM 3-2-4]] — announced
+- [[3-2-5|AIM 3-2-5]] — announced
+- [[3-2-6|AIM 3-2-6]] — announced
+- [[3-3-2|AIM 3-3-2]] — **not announced**
+- [[3-3-3|AIM 3-3-3]] — **not announced**
+- [[3-4-1|AIM 3-4-1]] — **not announced**
+- [[3-4-3|AIM 3-4-3]] — **not announced**
+- [[3-4-5|AIM 3-4-5]] — **not announced**
+- [[3-4-8|AIM 3-4-8]] — **not announced**
+- [[3-5-1|AIM 3-5-1]] — **not announced**
+- [[3-5-2|AIM 3-5-2]] — **not announced**
+- [[3-5-3|AIM 3-5-3]] — **not announced**
+- [[3-5-4|AIM 3-5-4]] — **not announced**
+- [[3-5-5|AIM 3-5-5]] — **not announced**
+- [[3-5-7|AIM 3-5-7]] — **not announced**
+- [[AIM 3-1|AIM Chapter 3, Section 1]] — **not announced**
+- [[AIM 3-2|AIM Chapter 3, Section 2]] — announced
+- [[AIM 3-3|AIM Chapter 3, Section 3]] — **not announced**
+- [[AIM 3-4|AIM Chapter 3, Section 4]] — **not announced**
+- [[AIM 3-5|AIM Chapter 3, Section 5]] — **not announced**
+- [[4-1-11|AIM 4-1-11]] — announced
+- [[4-1-13|AIM 4-1-13]] — announced
+- [[4-1-14|AIM 4-1-14]] — announced
+- [[4-1-15|AIM 4-1-15]] — announced
+- [[4-1-16|AIM 4-1-16]] — announced
+- [[4-1-17|AIM 4-1-17]] — announced
+- [[4-1-18|AIM 4-1-18]] — announced
+- [[4-1-19|AIM 4-1-19]] — announced
+- [[4-1-2|AIM 4-1-2]] — announced
+- [[4-1-20|AIM 4-1-20]] — announced
+- [[4-1-21|AIM 4-1-21]] — announced
+- [[4-1-22|AIM 4-1-22]] — announced
+- [[4-1-5|AIM 4-1-5]] — announced
+- [[4-1-6|AIM 4-1-6]] — announced
+- [[4-1-7|AIM 4-1-7]] — announced
+- [[4-1-8|AIM 4-1-8]] — announced
+- [[4-1-9|AIM 4-1-9]] — announced
+- [[4-2-10|AIM 4-2-10]] — **not announced**
+- [[4-2-11|AIM 4-2-11]] — **not announced**
+- [[4-2-12|AIM 4-2-12]] — **not announced**
+- [[4-2-13|AIM 4-2-13]] — **not announced**
+- [[4-2-14|AIM 4-2-14]] — **not announced**
+- [[4-2-2|AIM 4-2-2]] — **not announced**
+- [[4-2-3|AIM 4-2-3]] — **not announced**
+- [[4-2-4|AIM 4-2-4]] — **not announced**
+- [[4-2-5|AIM 4-2-5]] — **not announced**
+- [[4-2-6|AIM 4-2-6]] — **not announced**
+- [[4-2-7|AIM 4-2-7]] — **not announced**
+- [[4-2-8|AIM 4-2-8]] — **not announced**
+- [[4-2-9|AIM 4-2-9]] — **not announced**
+- [[4-3-10|AIM 4-3-10]] — **not announced**
+- [[4-3-11|AIM 4-3-11]] — **not announced**
+- [[4-3-12|AIM 4-3-12]] — **not announced**
+- [[4-3-13|AIM 4-3-13]] — **not announced**
+- [[4-3-14|AIM 4-3-14]] — **not announced**
+- [[4-3-17|AIM 4-3-17]] — **not announced**
+- [[4-3-18|AIM 4-3-18]] — **not announced**
+- [[4-3-19|AIM 4-3-19]] — **not announced**
+- [[4-3-2|AIM 4-3-2]] — **not announced**
+- [[4-3-20|AIM 4-3-20]] — **not announced**
+- [[4-3-21|AIM 4-3-21]] — **not announced**
+- [[4-3-22|AIM 4-3-22]] — **not announced**
+- [[4-3-24|AIM 4-3-24]] — **not announced**
+- [[4-3-25|AIM 4-3-25]] — **not announced**
+- [[4-3-26|AIM 4-3-26]] — **not announced**
+- [[4-3-27|AIM 4-3-27]] — **not announced**
+- [[4-3-3|AIM 4-3-3]] — **not announced**
+- [[4-3-4|AIM 4-3-4]] — **not announced**
+- [[4-3-6|AIM 4-3-6]] — **not announced**
+- [[4-3-7|AIM 4-3-7]] — **not announced**
+- [[4-3-9|AIM 4-3-9]] — **not announced**
+- [[4-4-1|AIM 4-4-1]] — announced
+- [[4-4-10|AIM 4-4-10]] — announced
+- [[4-4-11|AIM 4-4-11]] — announced
+- [[4-4-12|AIM 4-4-12]] — announced
+- [[4-4-13|AIM 4-4-13]] — announced
+- [[4-4-14|AIM 4-4-14]] — announced
+- [[4-4-15|AIM 4-4-15]] — announced
+- [[4-4-16|AIM 4-4-16]] — announced
+- [[4-4-17|AIM 4-4-17]] — announced
+- [[4-4-3|AIM 4-4-3]] — announced
+- [[4-4-4|AIM 4-4-4]] — announced
+- [[4-4-6|AIM 4-4-6]] — announced
+- [[4-4-7|AIM 4-4-7]] — announced
+- [[4-4-8|AIM 4-4-8]] — announced
+- [[4-4-9|AIM 4-4-9]] — announced
+- [[4-5-1|AIM 4-5-1]] — **not announced**
+- [[4-5-10|AIM 4-5-10]] — **not announced**
+- [[4-5-2|AIM 4-5-2]] — **not announced**
+- [[4-5-5|AIM 4-5-5]] — **not announced**
+- [[4-5-6|AIM 4-5-6]] — **not announced**
+- [[4-5-7|AIM 4-5-7]] — **not announced**
+- [[4-5-8|AIM 4-5-8]] — **not announced**
+- [[4-5-9|AIM 4-5-9]] — **not announced**
+- [[4-6-1|AIM 4-6-1]] — **not announced**
+- [[4-6-10|AIM 4-6-10]] — **not announced**
+- [[4-6-11|AIM 4-6-11]] — **not announced**
+- [[4-6-2|AIM 4-6-2]] — **not announced**
+- [[4-6-4|AIM 4-6-4]] — **not announced**
+- [[4-6-5|AIM 4-6-5]] — **not announced**
+- [[4-6-6|AIM 4-6-6]] — **not announced**
+- [[4-6-7|AIM 4-6-7]] — **not announced**
+- [[4-6-8|AIM 4-6-8]] — **not announced**
+- [[4-6-9|AIM 4-6-9]] — **not announced**
+- [[4-7-1|AIM 4-7-1]] — **not announced**
+- [[4-7-2|AIM 4-7-2]] — **not announced**
+- [[4-7-3|AIM 4-7-3]] — **not announced**
+- [[AIM 4-1|AIM Chapter 4, Section 1]] — announced
+- [[AIM 4-2|AIM Chapter 4, Section 2]] — **not announced**
+- [[AIM 4-3|AIM Chapter 4, Section 3]] — **not announced**
+- [[AIM 4-4|AIM Chapter 4, Section 4]] — announced
+- [[AIM 4-5|AIM Chapter 4, Section 5]] — **not announced**
+- [[AIM 4-6|AIM Chapter 4, Section 6]] — **not announced**
+- [[AIM 4-7|AIM Chapter 4, Section 7]] — **not announced**
+- [[5-1-1|AIM 5-1-1]] — announced
+- [[5-1-10|AIM 5-1-10]] — announced
+- [[5-1-11|AIM 5-1-11]] — announced
+- [[5-1-12|AIM 5-1-12]] — announced
+- [[5-1-14|AIM 5-1-14]] — announced
+- [[5-1-15|AIM 5-1-15]] — announced
+- [[5-1-16|AIM 5-1-16]] — announced
+- [[5-1-17|AIM 5-1-17]] — announced
+- [[5-1-2|AIM 5-1-2]] — announced
+- [[5-1-3|AIM 5-1-3]] — announced
+- [[5-1-4|AIM 5-1-4]] — announced
+- [[5-1-5|AIM 5-1-5]] — announced
+- [[5-1-6|AIM 5-1-6]] — announced
+- [[5-1-7|AIM 5-1-7]] — announced
+- [[5-1-8|AIM 5-1-8]] — announced
+- [[5-2-2|AIM 5-2-2]] — **not announced**
+- [[5-2-3|AIM 5-2-3]] — **not announced**
+- [[5-2-5|AIM 5-2-5]] — **not announced**
+- [[5-2-6|AIM 5-2-6]] — **not announced**
+- [[5-2-7|AIM 5-2-7]] — **not announced**
+- [[5-2-8|AIM 5-2-8]] — **not announced**
+- [[5-2-9|AIM 5-2-9]] — **not announced**
+- [[5-3-1|AIM 5-3-1]] — announced
+- [[5-3-2|AIM 5-3-2]] — announced
+- [[5-3-3|AIM 5-3-3]] — announced
+- [[5-3-4|AIM 5-3-4]] — announced
+- [[5-3-5|AIM 5-3-5]] — announced
+- [[5-3-7|AIM 5-3-7]] — announced
+- [[5-3-8|AIM 5-3-8]] — announced
+- [[5-4-1|AIM 5-4-1]] — announced
+- [[5-4-10|AIM 5-4-10]] — announced
+- [[5-4-11|AIM 5-4-11]] — announced
+- [[5-4-12|AIM 5-4-12]] — announced
+- [[5-4-13|AIM 5-4-13]] — announced
+- [[5-4-14|AIM 5-4-14]] — announced
+- [[5-4-15|AIM 5-4-15]] — announced
+- [[5-4-16|AIM 5-4-16]] — announced
+- [[5-4-18|AIM 5-4-18]] — announced
+- [[5-4-19|AIM 5-4-19]] — announced
+- [[5-4-20|AIM 5-4-20]] — announced
+- [[5-4-21|AIM 5-4-21]] — announced
+- [[5-4-22|AIM 5-4-22]] — announced
+- [[5-4-23|AIM 5-4-23]] — announced
+- [[5-4-25|AIM 5-4-25]] — announced
+- [[5-4-26|AIM 5-4-26]] — announced
+- [[5-4-27|AIM 5-4-27]] — announced
+- [[5-4-4|AIM 5-4-4]] — announced
+- [[5-4-5|AIM 5-4-5]] — announced
+- [[5-4-6|AIM 5-4-6]] — announced
+- [[5-4-7|AIM 5-4-7]] — announced
+- [[5-4-8|AIM 5-4-8]] — announced
+- [[5-4-9|AIM 5-4-9]] — announced
+- [[5-5-1|AIM 5-5-1]] — announced
+- [[5-5-10|AIM 5-5-10]] — announced
+- [[5-5-11|AIM 5-5-11]] — announced
+- [[5-5-12|AIM 5-5-12]] — announced
+- [[5-5-13|AIM 5-5-13]] — announced
+- [[5-5-14|AIM 5-5-14]] — announced
+- [[5-5-15|AIM 5-5-15]] — announced
+- [[5-5-16|AIM 5-5-16]] — announced
+- [[5-5-2|AIM 5-5-2]] — announced
+- [[5-5-3|AIM 5-5-3]] — announced
+- [[5-5-4|AIM 5-5-4]] — announced
+- [[5-5-5|AIM 5-5-5]] — announced
+- [[5-5-6|AIM 5-5-6]] — announced
+- [[5-5-7|AIM 5-5-7]] — announced
+- [[5-5-9|AIM 5-5-9]] — announced
+- [[5-6-11|AIM 5-6-11]] — **not announced**
+- [[5-6-13|AIM 5-6-13]] — **not announced**
+- [[5-6-14|AIM 5-6-14]] — **not announced**
+- [[5-6-15|AIM 5-6-15]] — **not announced**
+- [[5-6-16|AIM 5-6-16]] — **not announced**
+- [[5-6-2|AIM 5-6-2]] — **not announced**
+- [[5-6-3|AIM 5-6-3]] — **not announced**
+- [[5-6-4|AIM 5-6-4]] — **not announced**
+- [[5-6-5|AIM 5-6-5]] — **not announced**
+- [[5-6-6|AIM 5-6-6]] — **not announced**
+- [[5-6-7|AIM 5-6-7]] — **not announced**
+- [[5-6-8|AIM 5-6-8]] — **not announced**
+- [[5-6-9|AIM 5-6-9]] — **not announced**
+- [[AIM 5-1|AIM Chapter 5, Section 1]] — announced
+- [[AIM 5-2|AIM Chapter 5, Section 2]] — **not announced**
+- [[AIM 5-3|AIM Chapter 5, Section 3]] — announced
+- [[AIM 5-4|AIM Chapter 5, Section 4]] — announced
+- [[AIM 5-5|AIM Chapter 5, Section 5]] — announced
+- [[AIM 5-6|AIM Chapter 5, Section 6]] — **not announced**
+- [[6-1-1|AIM 6-1-1]] — **not announced**
+- [[6-2-3|AIM 6-2-3]] — **not announced**
+- [[6-2-4|AIM 6-2-4]] — **not announced**
+- [[6-2-5|AIM 6-2-5]] — **not announced**
+- [[6-2-6|AIM 6-2-6]] — **not announced**
+- [[6-3-1|AIM 6-3-1]] — **not announced**
+- [[6-3-2|AIM 6-3-2]] — **not announced**
+- [[6-3-3|AIM 6-3-3]] — **not announced**
+- [[6-3-4|AIM 6-3-4]] — **not announced**
+- [[6-3-5|AIM 6-3-5]] — **not announced**
+- [[6-4-1|AIM 6-4-1]] — **not announced**
+- [[6-4-3|AIM 6-4-3]] — **not announced**
+- [[6-5-2|AIM 6-5-2]] — **not announced**
+- [[6-5-3|AIM 6-5-3]] — **not announced**
+- [[AIM 6-1|AIM Chapter 6, Section 1]] — **not announced**
+- [[AIM 6-2|AIM Chapter 6, Section 2]] — **not announced**
+- [[AIM 6-3|AIM Chapter 6, Section 3]] — **not announced**
+- [[AIM 6-4|AIM Chapter 6, Section 4]] — **not announced**
+- [[AIM 6-5|AIM Chapter 6, Section 5]] — **not announced**
+- [[7-1-1|AIM 7-1-1]] — **not announced**
+- [[7-1-10|AIM 7-1-10]] — **not announced**
+- [[7-1-11|AIM 7-1-11]] — **not announced**
+- [[7-1-12|AIM 7-1-12]] — **not announced**
+- [[7-1-13|AIM 7-1-13]] — **not announced**
+- [[7-1-14|AIM 7-1-14]] — **not announced**
+- [[7-1-18|AIM 7-1-18]] — **not announced**
+- [[7-1-19|AIM 7-1-19]] — **not announced**
+- [[7-1-2|AIM 7-1-2]] — **not announced**
+- [[7-1-20|AIM 7-1-20]] — **not announced**
+- [[7-1-21|AIM 7-1-21]] — **not announced**
+- [[7-1-22|AIM 7-1-22]] — **not announced**
+- [[7-1-23|AIM 7-1-23]] — **not announced**
+- [[7-1-24|AIM 7-1-24]] — **not announced**
+- [[7-1-26|AIM 7-1-26]] — **not announced**
+- [[7-1-27|AIM 7-1-27]] — **not announced**
+- [[7-1-28|AIM 7-1-28]] — **not announced**
+- [[7-1-29|AIM 7-1-29]] — **not announced**
+- [[7-1-3|AIM 7-1-3]] — **not announced**
+- [[7-1-4|AIM 7-1-4]] — **not announced**
+- [[7-1-5|AIM 7-1-5]] — **not announced**
+- [[7-1-6|AIM 7-1-6]] — **not announced**
+- [[7-1-7|AIM 7-1-7]] — **not announced**
+- [[7-1-8|AIM 7-1-8]] — **not announced**
+- [[7-1-9|AIM 7-1-9]] — **not announced**
+- [[7-2-2|AIM 7-2-2]] — announced
+- [[7-2-3|AIM 7-2-3]] — announced
+- [[7-3-1|AIM 7-3-1]] — announced
+- [[7-3-2|AIM 7-3-2]] — announced
+- [[7-3-3|AIM 7-3-3]] — announced
+- [[7-3-4|AIM 7-3-4]] — announced
+- [[7-3-5|AIM 7-3-5]] — announced
+- [[7-3-6|AIM 7-3-6]] — announced
+- [[7-4-2|AIM 7-4-2]] — **not announced**
+- [[7-4-3|AIM 7-4-3]] — **not announced**
+- [[7-4-4|AIM 7-4-4]] — **not announced**
+- [[7-4-5|AIM 7-4-5]] — **not announced**
+- [[7-4-6|AIM 7-4-6]] — **not announced**
+- [[7-4-8|AIM 7-4-8]] — **not announced**
+- [[7-4-9|AIM 7-4-9]] — **not announced**
+- [[7-5-3|AIM 7-5-3]] — **not announced**
+- [[7-5-5|AIM 7-5-5]] — **not announced**
+- [[7-5-6|AIM 7-5-6]] — **not announced**
+- [[7-6-1|AIM 7-6-1]] — **not announced**
+- [[7-6-10|AIM 7-6-10]] — **not announced**
+- [[7-6-12|AIM 7-6-12]] — **not announced**
+- [[7-6-13|AIM 7-6-13]] — **not announced**
+- [[7-6-14|AIM 7-6-14]] — **not announced**
+- [[7-6-15|AIM 7-6-15]] — **not announced**
+- [[7-6-16|AIM 7-6-16]] — **not announced**
+- [[7-6-17|AIM 7-6-17]] — **not announced**
+- [[7-6-18|AIM 7-6-18]] — **not announced**
+- [[7-6-2|AIM 7-6-2]] — **not announced**
+- [[7-6-3|AIM 7-6-3]] — **not announced**
+- [[7-6-4|AIM 7-6-4]] — **not announced**
+- [[7-6-7|AIM 7-6-7]] — **not announced**
+- [[7-6-8|AIM 7-6-8]] — **not announced**
+- [[7-6-9|AIM 7-6-9]] — **not announced**
+- [[7-7-3|AIM 7-7-3]] — **not announced**
+- [[AIM 7-1|AIM Chapter 7, Section 1]] — **not announced**
+- [[AIM 7-2|AIM Chapter 7, Section 2]] — announced
+- [[AIM 7-3|AIM Chapter 7, Section 3]] — announced
+- [[AIM 7-4|AIM Chapter 7, Section 4]] — **not announced**
+- [[AIM 7-5|AIM Chapter 7, Section 5]] — **not announced**
+- [[AIM 7-6|AIM Chapter 7, Section 6]] — **not announced**
+- [[AIM 7-7|AIM Chapter 7, Section 7]] — **not announced**
+- [[8-1-1|AIM 8-1-1]] — **not announced**
+- [[8-1-2|AIM 8-1-2]] — **not announced**
+- [[8-1-6|AIM 8-1-6]] — **not announced**
+- [[8-1-7|AIM 8-1-7]] — **not announced**
+- [[8-1-8|AIM 8-1-8]] — **not announced**
+- [[AIM 8-1|AIM Chapter 8, Section 1]] — **not announced**
+- [[9-1-1|AIM 9-1-1]] — announced
+- [[9-1-2|AIM 9-1-2]] — announced
+- [[9-1-5|AIM 9-1-5]] — announced
+- [[9-1-6|AIM 9-1-6]] — announced
+- [[AIM 9-1|AIM Chapter 9, Section 1]] — announced
+- [[10-1-1|AIM 10-1-1]] — **not announced**
+- [[10-1-2|AIM 10-1-2]] — **not announced**
+- [[10-1-3|AIM 10-1-3]] — **not announced**
+- [[10-1-4|AIM 10-1-4]] — **not announced**
+- [[10-1-5|AIM 10-1-5]] — **not announced**
+- [[10-2-1|AIM 10-2-1]] — **not announced**
+- [[10-2-2|AIM 10-2-2]] — **not announced**
+- [[10-2-3|AIM 10-2-3]] — **not announced**
+- [[10-2-4|AIM 10-2-4]] — **not announced**
+- [[AIM 10-1|AIM Chapter 10, Section 1]] — **not announced**
+- [[AIM 10-2|AIM Chapter 10, Section 2]] — **not announced**
+- [[11-1-1|AIM 11-1-1]] — **not announced**
+- [[11-1-2|AIM 11-1-2]] — **not announced**
+- [[11-2-1|AIM 11-2-1]] — **not announced**
+- [[11-2-2|AIM 11-2-2]] — **not announced**
+- [[11-3-1|AIM 11-3-1]] — **not announced**
+- [[11-3-2|AIM 11-3-2]] — **not announced**
+- [[11-3-3|AIM 11-3-3]] — **not announced**
+- [[11-4-1|AIM 11-4-1]] — **not announced**
+- [[11-4-2|AIM 11-4-2]] — **not announced**
+- [[11-4-3|AIM 11-4-3]] — **not announced**
+- [[11-4-4|AIM 11-4-4]] — **not announced**
+- [[11-4-5|AIM 11-4-5]] — **not announced**
+- [[11-4-6|AIM 11-4-6]] — **not announced**
+- [[11-4-7|AIM 11-4-7]] — **not announced**
+- [[11-5-1|AIM 11-5-1]] — **not announced**
+- [[11-5-2|AIM 11-5-2]] — **not announced**
+- [[11-5-4|AIM 11-5-4]] — **not announced**
+- [[11-7-1|AIM 11-7-1]] — **not announced**
+- [[11-8-2|AIM 11-8-2]] — **not announced**
+- [[11-8-3|AIM 11-8-3]] — **not announced**
+- [[11-8-4|AIM 11-8-4]] — **not announced**
+- [[11-8-5|AIM 11-8-5]] — **not announced**
+- [[11-8-6|AIM 11-8-6]] — **not announced**
+- [[11-8-7|AIM 11-8-7]] — **not announced**
+- [[AIM 11-1|AIM Chapter 11, Section 1]] — **not announced**
+- [[AIM 11-2|AIM Chapter 11, Section 2]] — **not announced**
+- [[AIM 11-3|AIM Chapter 11, Section 3]] — **not announced**
+- [[AIM 11-4|AIM Chapter 11, Section 4]] — **not announced**
+- [[AIM 11-5|AIM Chapter 11, Section 5]] — **not announced**
+- [[AIM 11-7|AIM Chapter 11, Section 7]] — **not announced**
+- [[AIM 11-8|AIM Chapter 11, Section 8]] — **not announced**
+
+## PCG — Pilot/Controller Glossary
+
+### 2026-07-09-change-3 → 2026-12-24-change-0
+
+Edition 2026-12-24-change-0: 1,559 published notes → 1,558 planned; content-changed 1,514, provenance-only 36, added 8, removed 9, moved 0.
+
+No change record was available for this transition, so every change counted as unexplained.
+
+Published over a change gate with `--accept-mass-change` (plan §38.5).
+
+**Content changed (1,514)**
+
+- [[AAM|AAM]]
+- [[AAR|AAR]]
+- [[ABBREVIATED IFR FLIGHT PLANS|ABBREVIATED IFR FLIGHT PLANS]]
+- [[ABEAM|ABEAM]]
+- [[ABORT|ABORT]]
+- [[ABRR|ABRR]]
+- [[AC|AC]]
+- [[ACC (ICAO)|ACC ICAO]]
+- [[ACCELERATE-STOP DISTANCE AVAILABLE (ICAO)|ACCELERATE-STOP DISTANCE AVAILABLE ICAO]]
+- [[ACCELERATE-STOP DISTANCE AVAILABLE|ACCELERATE-STOP DISTANCE AVAILABLE]]
+- [[ACDO|ACDO]]
+- [[ACKNOWLEDGE|ACKNOWLEDGE]]
+- [[ACL|ACL]]
+- [[ACLS|ACLS]]
+- [[ACROBATIC FLIGHT (ICAO)|ACROBATIC FLIGHT ICAO]]
+- [[ACROBATIC FLIGHT|ACROBATIC FLIGHT]]
+- [[ACTIVE RUNWAY|ACTIVE RUNWAY]]
+- [[ACTUAL NAVIGATION PERFORMANCE (ANP)|ACTUAL NAVIGATION PERFORMANCE (ANP)]]
+- [[ADAPTED ROUTES|ADAPTED ROUTES]]
+- [[ADAR|ADAR]]
+- [[ADDITIONAL SERVICES|ADDITIONAL SERVICES]]
+- [[ADF|ADF]]
+- [[ADIZ|ADIZ]]
+- [[ADLY|ADLY]]
+- [[ADMINISTRATOR|ADMINISTRATOR]]
+- [[ADR|ADR]]
+- [[ADS (ICAO)|ADS ICAO]]
+- [[ADS-B|ADS–B]]
+- [[ADS-C|ADS–C]]
+- [[ADVANCED AIR MOBILITY (AAM)|ADVANCED AIR MOBILITY (AAM)]]
+- [[ADVISE INTENTIONS|ADVISE INTENTIONS]]
+- [[ADVISORY CIRCULAR (AC)|ADVISORY CIRCULAR (AC)]]
+- [[ADVISORY FREQUENCY|ADVISORY FREQUENCY]]
+- [[ADVISORY SERVICE|ADVISORY SERVICE]]
+- [[ADVISORY|ADVISORY]]
+- [[ADW|ADW]]
+- [[AERIAL REFUELING|AERIAL REFUELING]]
+- [[AERODROME BEACON (ICAO)|AERODROME BEACON ICAO]]
+- [[AERODROME CONTROL SERVICE (ICAO)|AERODROME CONTROL SERVICE ICAO]]
+- [[AERODROME CONTROL TOWER (ICAO)|AERODROME CONTROL TOWER ICAO]]
+- [[AERODROME ELEVATION (ICAO)|AERODROME ELEVATION ICAO]]
+- [[AERODROME TRAFFIC CIRCUIT (ICAO)|AERODROME TRAFFIC CIRCUIT ICAO]]
+- [[AERODROME|AERODROME]]
+- [[AERONAUTICAL BEACON|AERONAUTICAL BEACON]]
+- [[AERONAUTICAL CHART (ICAO)|AERONAUTICAL CHART ICAO]]
+- [[AERONAUTICAL CHART|AERONAUTICAL CHART]]
+- [[AERONAUTICAL INFORMATION MANUAL (AIM)|AERONAUTICAL INFORMATION MANUAL (AIM)]]
+- [[AERONAUTICAL INFORMATION PUBLICATION (AIP) (ICAO)|AERONAUTICAL INFORMATION PUBLICATION (AIP) ICAO]]
+- [[AERONAUTICAL INFORMATION SERVICES (AIS)|AERONAUTICAL INFORMATION SERVICES (AIS)]]
+- [[AFFIRMATIVE|AFFIRMATIVE]]
+- [[AFIS|AFIS]]
+- [[AFP|AFP]]
+- [[AHA|AHA]]
+- [[AIM (PCG)|AIM]]
+- [[AIP (ICAO)|AIP ICAO]]
+- [[AIR CARRIER DISTRICT OFFICE|AIR CARRIER DISTRICT OFFICE]]
+- [[AIR DEFENSE EMERGENCY|AIR DEFENSE EMERGENCY]]
+- [[AIR DEFENSE IDENTIFICATION ZONE (ADIZ)|AIR DEFENSE IDENTIFICATION ZONE (ADIZ)]]
+- [[AIR NAVIGATION FACILITY|AIR NAVIGATION FACILITY]]
+- [[AIR ROUTE SURVEILLANCE RADAR|AIR ROUTE SURVEILLANCE RADAR]]
+- [[AIR ROUTE TRAFFIC CONTROL CENTER (ARTCC)|AIR ROUTE TRAFFIC CONTROL CENTER (ARTCC)]]
+- [[AIR TAXI|AIR TAXI]]
+- [[AIR TRAFFIC (ICAO)|AIR TRAFFIC ICAO]]
+- [[AIR TRAFFIC CLEARANCE|AIR TRAFFIC CLEARANCE]]
+- [[AIR TRAFFIC CONTROL CLEARANCE (ICAO)|AIR TRAFFIC CONTROL CLEARANCE ICAO]]
+- [[AIR TRAFFIC CONTROL SERVICE (ICAO)|AIR TRAFFIC CONTROL SERVICE ICAO]]
+- [[AIR TRAFFIC CONTROL SERVICE|AIR TRAFFIC CONTROL SERVICE]]
+- [[AIR TRAFFIC CONTROL SPECIALIST|AIR TRAFFIC CONTROL SPECIALIST]]
+- [[AIR TRAFFIC CONTROL SYSTEM COMMAND CENTER (ATCSCC)|AIR TRAFFIC CONTROL SYSTEM COMMAND CENTER (ATCSCC)]]
+- [[AIR TRAFFIC CONTROL|AIR TRAFFIC CONTROL]]
+- [[AIR TRAFFIC ORGANIZATION (ATO)|AIR TRAFFIC ORGANIZATION (ATO)]]
+- [[AIR TRAFFIC SERVICE (ATS) ROUTES|AIR TRAFFIC SERVICE (ATS) ROUTES]]
+- [[AIR TRAFFIC SERVICE|AIR TRAFFIC SERVICE]]
+- [[AIR TRAFFIC|AIR TRAFFIC]]
+- [[AIRBORNE DELAY|AIRBORNE DELAY]]
+- [[AIRBORNE REROUTE (ABRR)|AIRBORNE REROUTE (ABRR)]]
+- [[AIRBORNE|AIRBORNE]]
+- [[AIRCRAFT (ICAO)|AIRCRAFT ICAO]]
+- [[AIRCRAFT APPROACH CATEGORY|AIRCRAFT APPROACH CATEGORY]]
+- [[AIRCRAFT CLASSES|AIRCRAFT CLASSES]]
+- [[AIRCRAFT CONFLICT|AIRCRAFT CONFLICT]]
+- [[AIRCRAFT HAZARD AREA (AHA)|AIRCRAFT HAZARD AREA (AHA)]]
+- [[AIRCRAFT LIST (ACL)|AIRCRAFT LIST (ACL)]]
+- [[AIRCRAFT SURGE LAUNCH AND RECOVERY|AIRCRAFT SURGE LAUNCH AND RECOVERY]]
+- [[AIRCRAFT WAKE CATEGORIES|AIRCRAFT WAKE CATEGORIES]]
+- [[AIRCRAFT|AIRCRAFT]]
+- [[AIRMEN'S METEOROLOGICAL INFORMATION (AIRMET)|AIRMEN'S METEOROLOGICAL INFORMATION (AIRMET)]]
+- [[AIRPLANE|AIRPLANE]]
+- [[AIRPORT ADVISORY AREA|AIRPORT ADVISORY AREA]]
+- [[AIRPORT ARRIVAL RATE (AAR)|AIRPORT ARRIVAL RATE (AAR)]]
+- [[AIRPORT DEPARTURE RATE (ADR)|AIRPORT DEPARTURE RATE (ADR)]]
+- [[AIRPORT ELEVATION|AIRPORT ELEVATION]]
+- [[AIRPORT LIGHTING|AIRPORT LIGHTING]]
+- [[AIRPORT MARKING AIDS|AIRPORT MARKING AIDS]]
+- [[AIRPORT REFERENCE POINT (ARP)|AIRPORT REFERENCE POINT (ARP)]]
+- [[AIRPORT RESERVATION OFFICE|AIRPORT RESERVATION OFFICE]]
+- [[AIRPORT ROTATING BEACON|AIRPORT ROTATING BEACON]]
+- [[AIRPORT SURFACE DETECTION EQUIPMENT (ASDE)|AIRPORT SURFACE DETECTION EQUIPMENT (ASDE)]]
+- [[AIRPORT SURVEILLANCE RADAR|AIRPORT SURVEILLANCE RADAR]]
+- [[AIRPORT TAXI CHARTS|AIRPORT TAXI CHARTS]]
+- [[AIRPORT TRAFFIC CONTROL SERVICE|AIRPORT TRAFFIC CONTROL SERVICE]]
+- [[AIRPORT TRAFFIC CONTROL TOWER|AIRPORT TRAFFIC CONTROL TOWER]]
+- [[AIRPORT|AIRPORT]]
+- [[AIRSPACE CONFLICT|AIRSPACE CONFLICT]]
+- [[AIRSPACE FLOW PROGRAM (AFP)|AIRSPACE FLOW PROGRAM (AFP)]]
+- [[AIRSPACE HIERARCHY|AIRSPACE HIERARCHY]]
+- [[AIRSPACE RESERVATION|AIRSPACE RESERVATION]]
+- [[AIRSPEED|AIRSPEED]]
+- [[AIRSTART|AIRSTART]]
+- [[AIRWAY (ICAO)|AIRWAY ICAO]]
+- [[AIRWAY BEACON|AIRWAY BEACON]]
+- [[AIRWAY|AIRWAY]]
+- [[AIS|AIS]]
+- [[AIT|AIT]]
+- [[ALERFA (Alert Phase) (ICAO)|ALERFA (Alert Phase) ICAO]]
+- [[ALERT AREA|ALERT AREA]]
+- [[ALERT NOTICE (ALNOT)|ALERT NOTICE (ALNOT)]]
+- [[ALERT|ALERT]]
+- [[ALERTING SERVICE|ALERTING SERVICE]]
+- [[ALNOT|ALNOT]]
+- [[ALONG-TRACK DISTANCE (ATD)|ALONG–TRACK DISTANCE (ATD)]]
+- [[ALPHANUMERIC DISPLAY|ALPHANUMERIC DISPLAY]]
+- [[ALTERNATE AERODROME (ICAO)|ALTERNATE AERODROME ICAO]]
+- [[ALTERNATE AIRPORT|ALTERNATE AIRPORT]]
+- [[ALTIMETER SETTING|ALTIMETER SETTING]]
+- [[ALTITUDE (ICAO)|ALTITUDE ICAO]]
+- [[ALTITUDE READOUT|ALTITUDE READOUT]]
+- [[ALTITUDE RESERVATION (ALTRV)|ALTITUDE RESERVATION (ALTRV)]]
+- [[ALTITUDE RESTRICTION|ALTITUDE RESTRICTION]]
+- [[ALTITUDE RESTRICTIONS ARE CANCELED|ALTITUDE RESTRICTIONS ARE CANCELED]]
+- [[ALTITUDE|ALTITUDE]]
+- [[ALTRV|ALTRV]]
+- [[AMVER|AMVER]]
+- [[APB|APB]]
+- [[APD|APD]]
+- [[APDIA|APDIA]]
+- [[APPROACH CLEARANCE|APPROACH CLEARANCE]]
+- [[APPROACH CONTROL FACILITY|APPROACH CONTROL FACILITY]]
+- [[APPROACH CONTROL SERVICE (ICAO)|APPROACH CONTROL SERVICE ICAO]]
+- [[APPROACH CONTROL SERVICE|APPROACH CONTROL SERVICE]]
+- [[APPROACH GATE|APPROACH GATE]]
+- [[APPROACH LIGHT SYSTEM|APPROACH LIGHT SYSTEM]]
+- [[APPROACH RUNWAY VERIFICATION|APPROACH RUNWAY VERIFICATION]]
+- [[APPROACH SEQUENCE (ICAO)|APPROACH SEQUENCE ICAO]]
+- [[APPROACH SEQUENCE|APPROACH SEQUENCE]]
+- [[APPROACH SPEED|APPROACH SPEED]]
+- [[APPROACH-DEPARTURE HOLD AREA|APPROACH/DEPARTURE HOLD AREA]]
+- [[APPROPRIATE ATS AUTHORITY (ICAO)|APPROPRIATE ATS AUTHORITY ICAO]]
+- [[APPROPRIATE AUTHORITY|APPROPRIATE AUTHORITY]]
+- [[APPROPRIATE OBSTACLE CLEARANCE MINIMUM ALTITUDE|APPROPRIATE OBSTACLE CLEARANCE MINIMUM ALTITUDE]]
+- [[APPROPRIATE TERRAIN CLEARANCE MINIMUM ALTITUDE|APPROPRIATE TERRAIN CLEARANCE MINIMUM ALTITUDE]]
+- [[APRON (ICAO)|APRON ICAO]]
+- [[APRON|APRON]]
+- [[ARC|ARC]]
+- [[AREA CONTROL CENTER (ICAO)|AREA CONTROL CENTER ICAO]]
+- [[AREA NAVIGATION (RNAV) APPROACH CONFIGURATION|AREA NAVIGATION (RNAV) APPROACH CONFIGURATION]]
+- [[AREA NAVIGATION (RNAV)|AREA NAVIGATION (RNAV)]]
+- [[ARMY AVIATION FLIGHT INFORMATION BULLETIN|ARMY AVIATION FLIGHT INFORMATION BULLETIN]]
+- [[ARO|ARO]]
+- [[ARRESTING SYSTEM|ARRESTING SYSTEM]]
+- [[ARRIVAL CENTER|ARRIVAL CENTER]]
+- [[ARRIVAL DELAY|ARRIVAL DELAY]]
+- [[ARRIVAL SECTOR (En Route)|ARRIVAL SECTOR (En Route)]]
+- [[ARRIVAL TIME|ARRIVAL TIME]]
+- [[ARRIVAL-DEPARTURE WINDOW (ADW)|ARRIVAL/DEPARTURE WINDOW (ADW)]]
+- [[ARSR|ARSR]]
+- [[ARTCC|ARTCC]]
+- [[ASDA (ICAO)|ASDA ICAO]]
+- [[ASDA|ASDA]]
+- [[ASDE|ASDE]]
+- [[ASLAR|ASLAR]]
+- [[ASR APPROACH|ASR APPROACH]]
+- [[ASR|ASR]]
+- [[ASSOCIATED|ASSOCIATED]]
+- [[ATC ADVISES|ATC ADVISES]]
+- [[ATC ASSIGNED AIRSPACE|ATC ASSIGNED AIRSPACE]]
+- [[ATC CLEARANCE|ATC CLEARANCE]]
+- [[ATC CLEARS|ATC CLEARS]]
+- [[ATC INSTRUCTIONS|ATC INSTRUCTIONS]]
+- [[ATC PREFERRED ROUTE NOTIFICATION|ATC PREFERRED ROUTE NOTIFICATION]]
+- [[ATC PREFERRED ROUTES|ATC PREFERRED ROUTES]]
+- [[ATC REQUESTS|ATC REQUESTS]]
+- [[ATC SECURITY SERVICES POSITION|ATC SECURITY SERVICES POSITION]]
+- [[ATC SECURITY SERVICES|ATC SECURITY SERVICES]]
+- [[ATC SECURITY TRACKING|ATC SECURITY TRACKING]]
+- [[ATC SURVEILLANCE SOURCE|ATC SURVEILLANCE SOURCE]]
+- [[ATC|ATC]]
+- [[ATCAA|ATCAA]]
+- [[ATCRBS|ATCRBS]]
+- [[ATCSCC|ATCSCC]]
+- [[ATCT|ATCT]]
+- [[ATD|ATD]]
+- [[ATIS (ICAO)|ATIS ICAO]]
+- [[ATIS|ATIS]]
+- [[ATO|ATO]]
+- [[ATPA|ATPA]]
+- [[ATS ROUTE (ICAO)|ATS ROUTE ICAO]]
+- [[ATS SURVEILLANCE SYSTEM (ICAO)|ATS SURVEILLANCE SYSTEM ICAO]]
+- [[ATTENTION ALL USERS PAGE (AAUP)|ATTENTION ALL USERS PAGE (AAUP)]]
+- [[AUTOLAND APPROACH|AUTOLAND APPROACH]]
+- [[AUTOMATED EMERGENCY DESCENT|AUTOMATED EMERGENCY DESCENT]]
+- [[AUTOMATED INFORMATION TRANSFER (AIT)|AUTOMATED INFORMATION TRANSFER (AIT)]]
+- [[AUTOMATED MUTUAL-ASSISTANCE VESSEL RESCUE SYSTEM|AUTOMATED MUTUAL-ASSISTANCE VESSEL RESCUE SYSTEM]]
+- [[AUTOMATED PROBLEM DETECTION (APD)|AUTOMATED PROBLEM DETECTION (APD)]]
+- [[AUTOMATED PROBLEM DETECTION BOUNDARY (APB)|AUTOMATED PROBLEM DETECTION BOUNDARY (APB)]]
+- [[AUTOMATED PROBLEM DETECTION INHIBITED AREA (APDIA)|AUTOMATED PROBLEM DETECTION INHIBITED AREA (APDIA)]]
+- [[AUTOMATED SERVICES|AUTOMATED SERVICES]]
+- [[AUTOMATED TERMINAL PROXIMITY ALERT (ATPA)|AUTOMATED TERMINAL PROXIMITY ALERT (ATPA)]]
+- [[AUTOMATED UNICOM|AUTOMATED UNICOM]]
+- [[AUTOMATED WEATHER SYSTEM|AUTOMATED WEATHER SYSTEM]]
+- [[AUTOMATIC ALTITUDE REPORT|AUTOMATIC ALTITUDE REPORT]]
+- [[AUTOMATIC ALTITUDE REPORTING|AUTOMATIC ALTITUDE REPORTING]]
+- [[AUTOMATIC CARRIER LANDING SYSTEM|AUTOMATIC CARRIER LANDING SYSTEM]]
+- [[AUTOMATIC DEPENDENT SURVEILLANCE (ADS) (ICAO)|AUTOMATIC DEPENDENT SURVEILLANCE (ADS) ICAO]]
+- [[AUTOMATIC DEPENDENT SURVEILLANCE- REBROADCAST (ADS-R)|AUTOMATIC DEPENDENT SURVEILLANCE- REBROADCAST (ADS-R)]]
+- [[AUTOMATIC DEPENDENT SURVEILLANCE-BROADCAST (ADS-B)|AUTOMATIC DEPENDENT SURVEILLANCE–BROADCAST (ADS-B)]]
+- [[AUTOMATIC DEPENDENT SURVEILLANCE-BROADCAST IN (ADS-B In)|AUTOMATIC DEPENDENT SURVEILLANCE–BROADCAST IN (ADS–B In)]]
+- [[AUTOMATIC DEPENDENT SURVEILLANCE-BROADCAST OUT (ADS-B Out)|AUTOMATIC DEPENDENT SURVEILLANCE–BROADCAST OUT (ADS–B Out)]]
+- [[AUTOMATIC DEPENDENT SURVEILLANCE-CONTRACT (ADS-C)|AUTOMATIC DEPENDENT SURVEILLANCE–CONTRACT (ADS–C)]]
+- [[AUTOMATIC DIRECTION FINDER|AUTOMATIC DIRECTION FINDER]]
+- [[AUTOMATIC FLIGHT INFORMATION SERVICE (AFIS) - ALASKA FSSs ONLY|AUTOMATIC FLIGHT INFORMATION SERVICE (AFIS) – ALASKA FSSs ONLY]]
+- [[AUTOMATIC TERMINAL INFORMATION SERVICE (ICAO)|AUTOMATIC TERMINAL INFORMATION SERVICE ICAO]]
+- [[AUTOMATIC TERMINAL INFORMATION SERVICE|AUTOMATIC TERMINAL INFORMATION SERVICE]]
+- [[AUTOROTATION|AUTOROTATION]]
+- [[AVAILABLE LANDING DISTANCE (ALD)|AVAILABLE LANDING DISTANCE (ALD)]]
+- [[AVIATION WATCH NOTIFICATION MESSAGE|AVIATION WATCH NOTIFICATION MESSAGE]]
+- [[AVIATION WEATHER SERVICE|AVIATION WEATHER SERVICE]]
+- [[B4UFLY|B4UFLY]]
+- [[BACK-TAXI|BACK-TAXI]]
+- [[BASE LEG|BASE LEG]]
+- [[BEACON|BEACON]]
+- [[BEARING|BEARING]]
+- [[BELOW MINIMUMS|BELOW MINIMUMS]]
+- [[BEYOND VISUAL LINE OF SIGHT (BVLOS)|BEYOND VISUAL LINE OF SIGHT (BVLOS)]]
+- [[BLAST FENCE|BLAST FENCE]]
+- [[BLAST PAD|BLAST PAD]]
+- [[BLIND SPEED|BLIND SPEED]]
+- [[BLIND SPOT|BLIND SPOT]]
+- [[BLIND TRANSMISSION|BLIND TRANSMISSION]]
+- [[BLIND VELOCITY (ICAO)|BLIND VELOCITY ICAO]]
+- [[BLIND ZONE|BLIND ZONE]]
+- [[BLOCKED|BLOCKED]]
+- [[BOUNDARY LIGHTS|BOUNDARY LIGHTS]]
+- [[BRAKING ACTION (GOOD, GOOD TO MEDIUM, MEDIUM, MEDIUM TO POOR, POOR, OR NIL)|BRAKING ACTION (GOOD, GOOD TO MEDIUM, MEDIUM, MEDIUM TO POOR, POOR, OR NIL)]]
+- [[BRAKING ACTION ADVISORIES|BRAKING ACTION ADVISORIES]]
+- [[BREAKOUT|BREAKOUT]]
+- [[BROADCAST (ICAO)|BROADCAST ICAO]]
+- [[BROADCAST|BROADCAST]]
+- [[BUFFER AREA|BUFFER AREA]]
+- [[BVLOS|BVLOS]]
+- [[CALCULATED LANDING TIME|CALCULATED LANDING TIME]]
+- [[CALIBRATED AIRSPEED (CAS)|CALIBRATED AIRSPEED (CAS)]]
+- [[CALL FOR RELEASE|CALL FOR RELEASE]]
+- [[CALL UP|CALL UP]]
+- [[CANADIAN MINIMUM NAVIGATION PERFORMANCE SPECIFICATION AIRSPACE|CANADIAN MINIMUM NAVIGATION PERFORMANCE SPECIFICATION AIRSPACE]]
+- [[CARDINAL ALTITUDES|CARDINAL ALTITUDES]]
+- [[CARDINAL FLIGHT LEVELS|CARDINAL FLIGHT LEVELS]]
+- [[CAT|CAT]]
+- [[CATCH POINT|CATCH POINT]]
+- [[CBO|CBO]]
+- [[CCF|CCF]]
+- [[CEILING (ICAO)|CEILING ICAO]]
+- [[CEILING|CEILING]]
+- [[CENTER WEATHER ADVISORY|CENTER WEATHER ADVISORY]]
+- [[CENTER'S AREA|CENTER'S AREA]]
+- [[CENTER|CENTER]]
+- [[CENTRAL EAST PACIFIC|CENTRAL EAST PACIFIC]]
+- [[CEP|CEP]]
+- [[CERTIFICATE OF WAIVER OR AUTHORIZATION (COA)|CERTIFICATE OF WAIVER OR AUTHORIZATION (COA)]]
+- [[CERTIFIED TOWER RADAR DISPLAY (CTRD)|CERTIFIED TOWER RADAR DISPLAY (CTRD)]]
+- [[CFR|CFR]]
+- [[CHA|CHA]]
+- [[CHAFF|CHAFF]]
+- [[CHART SUPPLEMENT ALASKA|CHART SUPPLEMENT ALASKA]]
+- [[CHART SUPPLEMENT PACIFIC|CHART SUPPLEMENT PACIFIC]]
+- [[CHART SUPPLEMENT U.S|CHART SUPPLEMENT U.S.]]
+- [[CHART SUPPLEMENT|CHART SUPPLEMENT]]
+- [[CHARTED VFR FLYWAYS|CHARTED VFR FLYWAYS]]
+- [[CHARTED VISUAL FLIGHT PROCEDURE APPROACH|CHARTED VISUAL FLIGHT PROCEDURE APPROACH]]
+- [[CHASE AIRCRAFT|CHASE AIRCRAFT]]
+- [[CHASE|CHASE]]
+- [[CHOP|CHOP]]
+- [[CIRCLE TO RUNWAY (RUNWAY NUMBER)|CIRCLE TO RUNWAY (RUNWAY NUMBER)]]
+- [[CIRCLE-TO-LAND MANEUVER|CIRCLE-TO-LAND MANEUVER]]
+- [[CIRCLING APPROACH|CIRCLING APPROACH]]
+- [[CIRCLING MANEUVER|CIRCLING MANEUVER]]
+- [[CIRCLING MINIMA|CIRCLING MINIMA]]
+- [[CIVIL AIRCRAFT OPERATION (CAO)|CIVIL AIRCRAFT OPERATION (CAO)]]
+- [[CLASS A AIRSPACE|CLASS A AIRSPACE]]
+- [[CLASS B AIRSPACE|CLASS B AIRSPACE]]
+- [[CLASS C AIRSPACE|CLASS C AIRSPACE]]
+- [[CLASS D AIRSPACE|CLASS D AIRSPACE]]
+- [[CLASS E AIRSPACE|CLASS E AIRSPACE]]
+- [[CLASS G AIRSPACE|CLASS G AIRSPACE]]
+- [[CLEAR AIR TURBULENCE (CAT)|CLEAR AIR TURBULENCE (CAT)]]
+- [[CLEAR OF THE RUNWAY|CLEAR OF THE RUNWAY]]
+- [[CLEARANCE LIMIT (ICAO)|CLEARANCE LIMIT ICAO]]
+- [[CLEARANCE LIMIT|CLEARANCE LIMIT]]
+- [[CLEARANCE VOID IF NOT OFF BY (TIME)|CLEARANCE VOID IF NOT OFF BY (TIME)]]
+- [[CLEARANCE VOID TIME (ICAO)|CLEARANCE VOID TIME ICAO]]
+- [[CLEARANCE|CLEARANCE]]
+- [[CLEARED (Type of) APPROACH|CLEARED (Type of) APPROACH]]
+- [[CLEARED APPROACH|CLEARED APPROACH]]
+- [[CLEARED AS FILED|CLEARED AS FILED]]
+- [[CLEARED FOR TAKEOFF|CLEARED FOR TAKEOFF]]
+- [[CLEARED FOR THE OPTION|CLEARED FOR THE OPTION]]
+- [[CLEARED THROUGH|CLEARED THROUGH]]
+- [[CLEARED TO LAND|CLEARED TO LAND]]
+- [[CLEARWAY|CLEARWAY]]
+- [[CLIMB TO VFR|CLIMB TO VFR]]
+- [[CLIMBOUT|CLIMBOUT]]
+- [[CLOSE PARALLEL RUNWAYS|CLOSE PARALLEL RUNWAYS]]
+- [[CLOSED LOOP CLEARANCE|CLOSED LOOP CLEARANCE]]
+- [[CLOSED RUNWAY|CLOSED RUNWAY]]
+- [[CLOSED TRAFFIC|CLOSED TRAFFIC]]
+- [[CLOUD|CLOUD]]
+- [[CLT|CLT]]
+- [[CLUTTER|CLUTTER]]
+- [[CMNPS|CMNPS]]
+- [[COA|COA]]
+- [[COASTAL FIX|COASTAL FIX]]
+- [[CODES|CODES]]
+- [[COLD TEMPERATURE CORRECTION|COLD TEMPERATURE CORRECTION]]
+- [[COLLABORATIVE TRAJECTORY OPTIONS PROGRAM (CTOP)|COLLABORATIVE TRAJECTORY OPTIONS PROGRAM (CTOP)]]
+- [[COMBINED CONTROL FACILITY (CCF)|COMBINED CONTROL FACILITY (CCF)]]
+- [[COMMON POINT|COMMON POINT]]
+- [[COMMON PORTION|COMMON PORTION]]
+- [[COMMON ROUTE|COMMON ROUTE]]
+- [[COMMON TRAFFIC ADVISORY FREQUENCY (CTAF)|COMMON TRAFFIC ADVISORY FREQUENCY (CTAF)]]
+- [[COMMUNITY-BASED ORGANIZATION (CBO)|COMMUNITY–BASED ORGANIZATION (CBO)]]
+- [[COMPASS LOCATOR|COMPASS LOCATOR]]
+- [[COMPASS ROSE|COMPASS ROSE]]
+- [[COMPLY WITH RESTRICTIONS|COMPLY WITH RESTRICTIONS]]
+- [[COMPOSITE FLIGHT PLAN|COMPOSITE FLIGHT PLAN]]
+- [[COMPULSORY REPORTING POINTS|COMPULSORY REPORTING POINTS]]
+- [[COMPUTER NAVIGATION FIX (CNF)|COMPUTER NAVIGATION FIX (CNF)]]
+- [[CONDITIONS NOT MONITORED|CONDITIONS NOT MONITORED]]
+- [[CONFIDENCE MANEUVER|CONFIDENCE MANEUVER]]
+- [[CONFLICT ALERT|CONFLICT ALERT]]
+- [[CONFORMANCE REGION|CONFORMANCE REGION]]
+- [[CONFORMANCE|CONFORMANCE]]
+- [[CONNECTION|CONNECTION]]
+- [[CONSOLAN|CONSOLAN]]
+- [[CONSTRAINT SATISFACTION POINT (CSP)|CONSTRAINT SATISFACTION POINT (CSP)]]
+- [[CONTACT APPROACH|CONTACT APPROACH]]
+- [[CONTACT|CONTACT]]
+- [[CONTAMINATED RUNWAY|CONTAMINATED RUNWAY]]
+- [[CONTERMINOUS U.S|CONTERMINOUS U.S.]]
+- [[CONTINENTAL UNITED STATES|CONTINENTAL UNITED STATES]]
+- [[CONTINGENCY HAZARD AREA (CHA)|CONTINGENCY HAZARD AREA (CHA)]]
+- [[CONTINUE|CONTINUE]]
+- [[CONTROL AREA (ICAO)|CONTROL AREA ICAO]]
+- [[CONTROL SECTOR|CONTROL SECTOR]]
+- [[CONTROL SLASH|CONTROL SLASH]]
+- [[CONTROLLED AIRSPACE (ICAO)|CONTROLLED AIRSPACE ICAO]]
+- [[CONTROLLED AIRSPACE|CONTROLLED AIRSPACE]]
+- [[CONTROLLED TIME OF ARRIVAL|CONTROLLED TIME OF ARRIVAL]]
+- [[CONTROLLER (ICAO)|CONTROLLER ICAO]]
+- [[CONTROLLER PILOT DATA LINK COMMUNICATIONS (CPDLC)|CONTROLLER PILOT DATA LINK COMMUNICATIONS (CPDLC)]]
+- [[CONTROLLER|CONTROLLER]]
+- [[CONVECTIVE SIGMET|CONVECTIVE SIGMET]]
+- [[CONVECTIVE SIGNIFICANT METEOROLOGICAL INFORMATION|CONVECTIVE SIGNIFICANT METEOROLOGICAL INFORMATION]]
+- [[COOPERATIVE SURVEILLANCE|COOPERATIVE SURVEILLANCE]]
+- [[COORDINATES|COORDINATES]]
+- [[COORDINATION FIX|COORDINATION FIX]]
+- [[COPTER|COPTER]]
+- [[CORRECTION|CORRECTION]]
+- [[COUPLED APPROACH|COUPLED APPROACH]]
+- [[COUPLED SCHEDULING (CS)- EXTENDED METERING (XM)|COUPLED SCHEDULING (CS)/ EXTENDED METERING (XM)]]
+- [[COURSE|COURSE]]
+- [[CPDLC|CPDLC]]
+- [[CPL (ICAO)|CPL ICAO]]
+- [[CREWMEMBER (UAS)|CREWMEMBER (UAS)]]
+- [[CRITICAL ENGINE|CRITICAL ENGINE]]
+- [[CROSS (FIX) AT (ALTITUDE)|CROSS (FIX) AT (ALTITUDE)]]
+- [[CROSS (FIX) AT OR ABOVE (ALTITUDE)|CROSS (FIX) AT OR ABOVE (ALTITUDE)]]
+- [[CROSS (FIX) AT OR BELOW (ALTITUDE)|CROSS (FIX) AT OR BELOW (ALTITUDE)]]
+- [[CROSSWIND COMPONENT|CROSSWIND COMPONENT]]
+- [[CROSSWIND|CROSSWIND]]
+- [[CRUISE CLIMB|CRUISE CLIMB]]
+- [[CRUISE|CRUISE]]
+- [[CRUISING ALTITUDE|CRUISING ALTITUDE]]
+- [[CRUISING LEVEL (ICAO)|CRUISING LEVEL ICAO]]
+- [[CRUISING LEVEL|CRUISING LEVEL]]
+- [[CSP|CSP]]
+- [[CT MESSAGE|CT MESSAGE]]
+- [[CTA|CTA]]
+- [[CTAF|CTAF]]
+- [[CTOP|CTOP]]
+- [[CTRD|CTRD]]
+- [[CURRENT FLIGHT PLAN (ICAO)|CURRENT FLIGHT PLAN ICAO]]
+- [[CVFP APPROACH|CVFP APPROACH]]
+- [[CWA|CWA]]
+- [[CWT|CWT]]
+- [[D-ATIS (ICAO)|D–ATIS ICAO]]
+- [[D-ATIS|D–ATIS]]
+- [[DA (ICAO)|DA ICAO]]
+- [[DAIR|DAIR]]
+- [[DANGER AREA (ICAO)|DANGER AREA ICAO]]
+- [[DAS|DAS]]
+- [[DATA BLOCK|DATA BLOCK]]
+- [[DATA LINK AUTOMATIC TERMINAL INFORMATION SERVICE (D-ATIS) (ICAO)|DATA LINK AUTOMATIC TERMINAL INFORMATION SERVICE (D–ATIS) ICAO]]
+- [[DCT|DCT]]
+- [[DEAD RECKONING|DEAD RECKONING]]
+- [[DEBRIS RESPONSE AREA (DRA)|DEBRIS RESPONSE AREA (DRA)]]
+- [[DECISION ALTITUDE (DA)|DECISION ALTITUDE (DA)]]
+- [[DECISION ALTITUDE-DECISION HEIGHT (ICAO Annex 6)|DECISION ALTITUDE/DECISION HEIGHT ICAO Annex 6]]
+- [[DECISION HEIGHT (DH)|DECISION HEIGHT (DH)]]
+- [[DECODER|DECODER]]
+- [[DEFENSE AREA|DEFENSE AREA]]
+- [[DEFENSE VISUAL FLIGHT RULES|DEFENSE VISUAL FLIGHT RULES]]
+- [[DELAY ASSIGNMENT (DAS)|DELAY ASSIGNMENT (DAS)]]
+- [[DELAY COUNTDOWN TIMER (DCT)|DELAY COUNTDOWN TIMER (DCT)]]
+- [[DELAY INDEFINITE (REASON IF KNOWN) EXPECT FURTHER CLEARANCE (TIME)|DELAY INDEFINITE (REASON IF KNOWN) EXPECT FURTHER CLEARANCE (TIME)]]
+- [[DEPARTURE CENTER|DEPARTURE CENTER]]
+- [[DEPARTURE CONTROL|DEPARTURE CONTROL]]
+- [[DEPARTURE SEQUENCING PROGRAM|DEPARTURE SEQUENCING PROGRAM]]
+- [[DEPARTURE TIME|DEPARTURE TIME]]
+- [[DEPARTURE VIEWER|DEPARTURE VIEWER]]
+- [[DESCEND VIA|DESCEND VIA]]
+- [[DESCENT SPEED ADJUSTMENTS|DESCENT SPEED ADJUSTMENTS]]
+- [[DESIGNATED COMMON TRAFFIC ADVISORY FREQUENCY (CTAF) AREA|DESIGNATED COMMON TRAFFIC ADVISORY FREQUENCY (CTAF) AREA]]
+- [[DESIRED COURSE|DESIRED COURSE]]
+- [[DESIRED TRACK|DESIRED TRACK]]
+- [[DETRESFA (DISTRESS PHASE) (ICAO)|DETRESFA (DISTRESS PHASE) ICAO]]
+- [[DEVIATION|DEVIATION]]
+- [[DH (ICAO)|DH ICAO]]
+- [[DH|DH]]
+- [[DIGITAL TARGET|DIGITAL TARGET]]
+- [[DIGITAL TERMINAL AUTOMATION SYSTEM (DTAS)|DIGITAL TERMINAL AUTOMATION SYSTEM (DTAS)]]
+- [[DIGITAL-AUTOMATIC TERMINAL INFORMATION SERVICE (D-ATIS)|DIGITAL-AUTOMATIC TERMINAL INFORMATION SERVICE (D-ATIS)]]
+- [[DIGITIZED TARGET|DIGITIZED TARGET]]
+- [[DIRECT|DIRECT]]
+- [[DIRECTLY BEHIND|DIRECTLY BEHIND]]
+- [[DISCRETE BEACON CODE|DISCRETE BEACON CODE]]
+- [[DISCRETE CODE|DISCRETE CODE]]
+- [[DISCRETE FREQUENCY|DISCRETE FREQUENCY]]
+- [[DISPLACED THRESHOLD|DISPLACED THRESHOLD]]
+- [[DISTANCE MEASURING EQUIPMENT (DME)|DISTANCE MEASURING EQUIPMENT (DME)]]
+- [[DISTRESS|DISTRESS]]
+- [[DIVE BRAKES|DIVE BRAKES]]
+- [[DIVERSE VECTOR AREA|DIVERSE VECTOR AREA]]
+- [[DIVERSION (DVRSN)|DIVERSION (DVRSN)]]
+- [[DME FIX|DME FIX]]
+- [[DME SEPARATION|DME SEPARATION]]
+- [[DME|DME]]
+- [[DOMESTIC AIRSPACE|DOMESTIC AIRSPACE]]
+- [[DOMESTIC NOTICE|DOMESTIC NOTICE]]
+- [[DOWNBURST|DOWNBURST]]
+- [[DOWNWIND LEG|DOWNWIND LEG]]
+- [[DP|DP]]
+- [[DRA|DRA]]
+- [[DRAG CHUTE|DRAG CHUTE]]
+- [[DROP ZONE|DROP ZONE]]
+- [[DSP|DSP]]
+- [[DTAS|DTAS]]
+- [[DUE REGARD|DUE REGARD]]
+- [[DUTY RUNWAY|DUTY RUNWAY]]
+- [[DVA|DVA]]
+- [[DVFR FLIGHT PLAN|DVFR FLIGHT PLAN]]
+- [[DVFR|DVFR]]
+- [[DVRSN|DVRSN]]
+- [[DYNAMIC RESTRICTIONS|DYNAMIC RESTRICTIONS]]
+- [[DYNAMIC|DYNAMIC]]
+- [[DoD FLIP|DoD FLIP]]
+- [[E-MSAW|E-MSAW]]
+- [[EAS|EAS]]
+- [[EDCT|EDCT]]
+- [[EDST|EDST]]
+- [[EFC|EFC]]
+- [[ELT|ELT]]
+- [[EMBEDDED ROUTE TEXT|EMBEDDED ROUTE TEXT]]
+- [[EMERGENCY AUTOLAND SYSTEM|EMERGENCY AUTOLAND SYSTEM]]
+- [[EMERGENCY DESCENT MODE|EMERGENCY DESCENT MODE]]
+- [[EMERGENCY LOCATOR TRANSMITTER (ELT)|EMERGENCY LOCATOR TRANSMITTER (ELT)]]
+- [[EMERGENCY|EMERGENCY]]
+- [[EN ROUTE AIR TRAFFIC CONTROL SERVICES|EN ROUTE AIR TRAFFIC CONTROL SERVICES]]
+- [[EN ROUTE AUTOMATION SYSTEM (EAS)|EN ROUTE AUTOMATION SYSTEM (EAS)]]
+- [[EN ROUTE CHARTS|EN ROUTE CHARTS]]
+- [[EN ROUTE DECISION SUPPORT TOOL (EDST)|EN ROUTE DECISION SUPPORT TOOL (EDST)]]
+- [[EN ROUTE DESCENT|EN ROUTE DESCENT]]
+- [[EN ROUTE HIGH ALTITUDE CHARTS|EN ROUTE HIGH ALTITUDE CHARTS]]
+- [[EN ROUTE LOW ALTITUDE CHARTS|EN ROUTE LOW ALTITUDE CHARTS]]
+- [[EN ROUTE MINIMUM SAFE ALTITUDE WARNING (E-MSAW)|EN ROUTE MINIMUM SAFE ALTITUDE WARNING (E–MSAW)]]
+- [[EN ROUTE TRANSITION WAYPOINT|EN ROUTE TRANSITION WAYPOINT]]
+- [[EN ROUTE TRANSITION|EN ROUTE TRANSITION]]
+- [[EST|EST]]
+- [[ESTABLISHED|ESTABLISHED]]
+- [[ESTIMATED (EST)|ESTIMATED (EST)]]
+- [[ESTIMATED ELAPSED TIME (ICAO)|ESTIMATED ELAPSED TIME ICAO]]
+- [[ESTIMATED OFF-BLOCK TIME (ICAO)|ESTIMATED OFF-BLOCK TIME ICAO]]
+- [[ESTIMATED POSITION ERROR (EPE)|ESTIMATED POSITION ERROR (EPE)]]
+- [[ESTIMATED TIME EN ROUTE|ESTIMATED TIME EN ROUTE]]
+- [[ESTIMATED TIME OF ARRIVAL|ESTIMATED TIME OF ARRIVAL]]
+- [[ETA|ETA]]
+- [[ETE|ETE]]
+- [[EXECUTE MISSED APPROACH|EXECUTE MISSED APPROACH]]
+- [[EXPECT (ALTITUDE) AT (TIME) or (FIX)|EXPECT (ALTITUDE) AT (TIME) or (FIX)]]
+- [[EXPECT DEPARTURE CLEARANCE TIME (EDCT)|EXPECT DEPARTURE CLEARANCE TIME (EDCT)]]
+- [[EXPECT FURTHER CLEARANCE (TIME)|EXPECT FURTHER CLEARANCE (TIME)]]
+- [[EXPECT FURTHER CLEARANCE VIA (AIRWAYS, ROUTES OR FIXES)|EXPECT FURTHER CLEARANCE VIA (AIRWAYS, ROUTES OR FIXES)]]
+- [[EXPEDITE|EXPEDITE]]
+- [[FAA-RECOGNIZED IDENTIFICATION AREA (FRIA)|FAA–RECOGNIZED IDENTIFICATION AREA (FRIA)]]
+- [[FAF|FAF]]
+- [[FAST FILE|FAST FILE]]
+- [[FAWP|FAWP]]
+- [[FEATHERED PROPELLER|FEATHERED PROPELLER]]
+- [[FEDERAL AIRWAYS|FEDERAL AIRWAYS]]
+- [[FEEDER FIX|FEEDER FIX]]
+- [[FEEDER ROUTE|FEEDER ROUTE]]
+- [[FERRY FLIGHT|FERRY FLIGHT]]
+- [[FIELD ELEVATION|FIELD ELEVATION]]
+- [[FILED EN ROUTE DELAY|FILED EN ROUTE DELAY]]
+- [[FILED FLIGHT PLAN|FILED FLIGHT PLAN]]
+- [[FILED|FILED]]
+- [[FINAL APPROACH (ICAO)|FINAL APPROACH ICAO]]
+- [[FINAL APPROACH COURSE|FINAL APPROACH COURSE]]
+- [[FINAL APPROACH FIX|FINAL APPROACH FIX]]
+- [[FINAL APPROACH POINT|FINAL APPROACH POINT]]
+- [[FINAL APPROACH SEGMENT (ICAO)|FINAL APPROACH SEGMENT ICAO]]
+- [[FINAL APPROACH SEGMENT|FINAL APPROACH SEGMENT]]
+- [[FINAL APPROACH-IFR|FINAL APPROACH-IFR]]
+- [[FINAL CONTROLLER|FINAL CONTROLLER]]
+- [[FINAL MONITOR AID|FINAL MONITOR AID]]
+- [[FINAL MONITOR CONTROLLER|FINAL MONITOR CONTROLLER]]
+- [[FINAL|FINAL]]
+- [[FIR|FIR]]
+- [[FIRST PERSON VIEW|FIRST PERSON VIEW]]
+- [[FIRST TIER CENTER|FIRST TIER CENTER]]
+- [[FIS-B|FIS–B]]
+- [[FIX BALANCING|FIX BALANCING]]
+- [[FIX|FIX]]
+- [[FLAG ALARM|FLAG ALARM]]
+- [[FLAG|FLAG]]
+- [[FLAMEOUT PATTERN|FLAMEOUT PATTERN]]
+- [[FLAMEOUT|FLAMEOUT]]
+- [[FLIGHT CHECK|FLIGHT CHECK]]
+- [[FLIGHT FOLLOWING|FLIGHT FOLLOWING]]
+- [[FLIGHT INFORMATION REGION|FLIGHT INFORMATION REGION]]
+- [[FLIGHT INFORMATION SERVICE-BROADCAST (FIS-B)|FLIGHT INFORMATION SERVICE–BROADCAST (FIS–B)]]
+- [[FLIGHT INFORMATION SERVICE|FLIGHT INFORMATION SERVICE]]
+- [[FLIGHT INSPECTION|FLIGHT INSPECTION]]
+- [[FLIGHT LEVEL (ICAO)|FLIGHT LEVEL ICAO]]
+- [[FLIGHT LEVEL|FLIGHT LEVEL]]
+- [[FLIGHT LINE|FLIGHT LINE]]
+- [[FLIGHT MANAGEMENT SYSTEMS|FLIGHT MANAGEMENT SYSTEMS]]
+- [[FLIGHT PATH|FLIGHT PATH]]
+- [[FLIGHT PLAN AREA (FPA)|FLIGHT PLAN AREA (FPA)]]
+- [[FLIGHT PLAN|FLIGHT PLAN]]
+- [[FLIGHT RECORDER (ICAO)|FLIGHT RECORDER ICAO]]
+- [[FLIGHT RECORDER|FLIGHT RECORDER]]
+- [[FLIGHT SERVICE STATION (FSS)|FLIGHT SERVICE STATION (FSS)]]
+- [[FLIGHT STANDARDS DISTRICT OFFICE|FLIGHT STANDARDS DISTRICT OFFICE]]
+- [[FLIGHT TERMINATION|FLIGHT TERMINATION]]
+- [[FLIGHT TEST|FLIGHT TEST]]
+- [[FLIGHT VISIBILITY|FLIGHT VISIBILITY]]
+- [[FLIP|FLIP]]
+- [[FLY HEADING (DEGREES)|FLY HEADING (DEGREES)]]
+- [[FLY VISUAL TO AIRPORT|FLY VISUAL TO AIRPORT]]
+- [[FLY-BY WAYPOINT|FLY-BY WAYPOINT]]
+- [[FLY-OVER WAYPOINT|FLY-OVER WAYPOINT]]
+- [[FLYAWAY|FLYAWAY]]
+- [[FMA|FMA]]
+- [[FMS|FMS]]
+- [[FORMATION FLIGHT|FORMATION FLIGHT]]
+- [[FRC|FRC]]
+- [[FREEZE HORIZON|FREEZE HORIZON]]
+- [[FREEZE SPEED PARAMETER|FREEZE SPEED PARAMETER]]
+- [[FREEZE-FROZEN|FREEZE/FROZEN]]
+- [[FRIA|FRIA]]
+- [[FRICTION MEASUREMENT|FRICTION MEASUREMENT]]
+- [[FSDO|FSDO]]
+- [[FSPD|FSPD]]
+- [[FSS|FSS]]
+- [[FUEL DUMPING|FUEL DUMPING]]
+- [[FUEL REMAINING|FUEL REMAINING]]
+- [[FUEL SIPHONING|FUEL SIPHONING]]
+- [[FUEL VENTING|FUEL VENTING]]
+- [[FUSED TARGET|FUSED TARGET]]
+- [[FUSION (STARS)|FUSION STARS]]
+- [[GATE HOLD PROCEDURES|GATE HOLD PROCEDURES]]
+- [[GCA|GCA]]
+- [[GDP|GDP]]
+- [[GENERAL AVIATION (ICAO)|GENERAL AVIATION ICAO]]
+- [[GENERAL AVIATION|GENERAL AVIATION]]
+- [[GEO MAP|GEO MAP]]
+- [[GLIDEPATH (ICAO)|GLIDEPATH ICAO]]
+- [[GLIDEPATH INTERCEPT ALTITUDE|GLIDEPATH INTERCEPT ALTITUDE]]
+- [[GLIDEPATH|GLIDEPATH]]
+- [[GLIDESLOPE INTERCEPT ALTITUDE|GLIDESLOPE INTERCEPT ALTITUDE]]
+- [[GLIDESLOPE|GLIDESLOPE]]
+- [[GLOBAL NAVIGATION SATELLITE SYSTEM (GNSS)|GLOBAL NAVIGATION SATELLITE SYSTEM (GNSS)]]
+- [[GLOBAL POSITIONING SYSTEM (GPS)|GLOBAL POSITIONING SYSTEM (GPS)]]
+- [[GNSS (ICAO)|GNSS ICAO]]
+- [[GNSS MEA|GNSS MEA]]
+- [[GO AHEAD|GO AHEAD]]
+- [[GO AROUND|GO AROUND]]
+- [[GPD|GPD]]
+- [[GPS|GPS]]
+- [[GRAPHIC PLAN DISPLAY (GPD)|GRAPHIC PLAN DISPLAY (GPD)]]
+- [[GRAPHICAL AIRMEN'S METEOROLOGICAL INFORMATION|GRAPHICAL AIRMEN'S METEOROLOGICAL INFORMATION]]
+- [[GROSS NAVIGATION ERROR (GNE)|GROSS NAVIGATION ERROR (GNE)]]
+- [[GROUND CLUTTER|GROUND CLUTTER]]
+- [[GROUND COMMUNICATION OUTLET (GCO)|GROUND COMMUNICATION OUTLET (GCO)]]
+- [[GROUND CONTROLLED APPROACH|GROUND CONTROLLED APPROACH]]
+- [[GROUND DELAY PROGRAM (GDP)|GROUND DELAY PROGRAM (GDP)]]
+- [[GROUND SPEED|GROUND SPEED]]
+- [[GROUND STOP (GS)|GROUND STOP (GS)]]
+- [[GROUND VISIBILITY|GROUND VISIBILITY]]
+- [[GROUND-BASED INTERVAL MANAGEMENT-SPACING (GIM-S), SPEED ADVISORY|GROUND–BASED INTERVAL MANAGEMENT–SPACING (GIM–S), SPEED ADVISORY]]
+- [[GS|GS]]
+- [[HAA|HAA]]
+- [[HAL|HAL]]
+- [[HANDOFF|HANDOFF]]
+- [[HAT|HAT]]
+- [[HAVE NUMBERS|HAVE NUMBERS]]
+- [[HAZARDOUS MATERIALS (HAZMAT)|HAZARDOUS MATERIALS (HAZMAT)]]
+- [[HAZARDOUS WEATHER INFORMATION|HAZARDOUS WEATHER INFORMATION]]
+- [[HAZMAT|HAZMAT]]
+- [[HEAVY (AIRCRAFT)|HEAVY (AIRCRAFT)]]
+- [[HEIGHT ABOVE AIRPORT (HAA)|HEIGHT ABOVE AIRPORT (HAA)]]
+- [[HEIGHT ABOVE LANDING (HAL)|HEIGHT ABOVE LANDING (HAL)]]
+- [[HEIGHT ABOVE TOUCHDOWN (HAT)|HEIGHT ABOVE TOUCHDOWN (HAT)]]
+- [[HELICOPTER|HELICOPTER]]
+- [[HELIPAD|HELIPAD]]
+- [[HELIPORT REFERENCE POINT (HRP)|HELIPORT REFERENCE POINT (HRP)]]
+- [[HELIPORT|HELIPORT]]
+- [[HERTZ|HERTZ]]
+- [[HF COMMUNICATIONS|HF COMMUNICATIONS]]
+- [[HF|HF]]
+- [[HIGH FREQUENCY COMMUNICATIONS|HIGH FREQUENCY COMMUNICATIONS]]
+- [[HIGH FREQUENCY|HIGH FREQUENCY]]
+- [[HIGH SPEED EXIT|HIGH SPEED EXIT]]
+- [[HIGH SPEED TAXIWAY|HIGH SPEED TAXIWAY]]
+- [[HIGH SPEED TURNOFF|HIGH SPEED TURNOFF]]
+- [[HOLD FOR RELEASE|HOLD FOR RELEASE]]
+- [[HOLD PROCEDURE|HOLD PROCEDURE]]
+- [[HOLD-IN-LIEU OF PROCEDURE TURN|HOLD-IN-LIEU OF PROCEDURE TURN]]
+- [[HOLD-SHORT POINT|HOLD-SHORT POINT]]
+- [[HOLD-SHORT POSITION LIGHTS|HOLD-SHORT POSITION LIGHTS]]
+- [[HOLD-SHORT POSITION MARKING|HOLD-SHORT POSITION MARKING]]
+- [[HOLD-SHORT POSITION SIGNS|HOLD-SHORT POSITION SIGNS]]
+- [[HOLDING FIX|HOLDING FIX]]
+- [[HOLDING POINT (ICAO)|HOLDING POINT ICAO]]
+- [[HOLDING PROCEDURE|HOLDING PROCEDURE]]
+- [[HOMING (ICAO)|HOMING ICAO]]
+- [[HOMING|HOMING]]
+- [[HOT SPOT|HOT SPOT]]
+- [[HOVER CHECK|HOVER CHECK]]
+- [[HOVER TAXI|HOVER TAXI]]
+- [[HOW DO YOU HEAR ME|HOW DO YOU HEAR ME?]]
+- [[HZ|HZ]]
+- [[I SAY AGAIN|I SAY AGAIN]]
+- [[IAF|IAF]]
+- [[IAP|IAP]]
+- [[IAWP|IAWP]]
+- [[ICAO 3LD|ICAO 3LD]]
+- [[ICAO Three-Letter Designator (3LD)|ICAO Three–Letter Designator (3LD)]]
+- [[ICAO|ICAO]]
+- [[ICING|ICING]]
+- [[IDAC|IDAC]]
+- [[IDENT FEATURE|IDENT FEATURE]]
+- [[IDENT|IDENT]]
+- [[IDENTIFICATION (ICAO)|IDENTIFICATION ICAO]]
+- [[IF NO TRANSMISSION RECEIVED FOR (TIME)|IF NO TRANSMISSION RECEIVED FOR (TIME)]]
+- [[IF-IAWP|IF/IAWP]]
+- [[IF|IF]]
+- [[IFR AIRCRAFT|IFR AIRCRAFT]]
+- [[IFR CONDITIONS|IFR CONDITIONS]]
+- [[IFR DEPARTURE PROCEDURE|IFR DEPARTURE PROCEDURE]]
+- [[IFR FLIGHT|IFR FLIGHT]]
+- [[IFR LANDING MINIMUMS|IFR LANDING MINIMUMS]]
+- [[IFR MILITARY TRAINING ROUTES (IR)|IFR MILITARY TRAINING ROUTES (IR)]]
+- [[IFR TAKEOFF MINIMUMS AND DEPARTURE PROCEDURES|IFR TAKEOFF MINIMUMS AND DEPARTURE PROCEDURES]]
+- [[IFR|IFR]]
+- [[IFWP|IFWP]]
+- [[ILS CATEGORIES|ILS CATEGORIES]]
+- [[ILS|ILS]]
+- [[IM|IM]]
+- [[IMC|IMC]]
+- [[IMMEDIATELY|IMMEDIATELY]]
+- [[INCERFA (Uncertainty Phase) (ICAO)|INCERFA (Uncertainty Phase) ICAO]]
+- [[INCREASE SPEED TO (SPEED)|INCREASE SPEED TO (SPEED)]]
+- [[INERTIAL NAVIGATION SYSTEM (INS)|INERTIAL NAVIGATION SYSTEM (INS)]]
+- [[INFLIGHT REFUELING|INFLIGHT REFUELING]]
+- [[INFLIGHT WEATHER ADVISORY|INFLIGHT WEATHER ADVISORY]]
+- [[INFORMATION REQUEST (INREQ)|INFORMATION REQUEST (INREQ)]]
+- [[INITIAL APPROACH FIX (IAF)|INITIAL APPROACH FIX (IAF)]]
+- [[INITIAL APPROACH SEGMENT (ICAO)|INITIAL APPROACH SEGMENT ICAO]]
+- [[INITIAL APPROACH SEGMENT|INITIAL APPROACH SEGMENT]]
+- [[INLAND NAVIGATION FACILITY|INLAND NAVIGATION FACILITY]]
+- [[INNER MARKER BEACON|INNER MARKER BEACON]]
+- [[INNER MARKER|INNER MARKER]]
+- [[INREQ|INREQ]]
+- [[INS|INS]]
+- [[INSTRUMENT APPROACH OPERATIONS (ICAO)|INSTRUMENT APPROACH OPERATIONS ICAO]]
+- [[INSTRUMENT APPROACH PROCEDURE (ICAO)|INSTRUMENT APPROACH PROCEDURE ICAO]]
+- [[INSTRUMENT APPROACH PROCEDURE CHARTS|INSTRUMENT APPROACH PROCEDURE CHARTS]]
+- [[INSTRUMENT APPROACH PROCEDURE|INSTRUMENT APPROACH PROCEDURE]]
+- [[INSTRUMENT APPROACH|INSTRUMENT APPROACH]]
+- [[INSTRUMENT DEPARTURE PROCEDURE (DP) CHARTS|INSTRUMENT DEPARTURE PROCEDURE (DP) CHARTS]]
+- [[INSTRUMENT DEPARTURE PROCEDURE (DP)|INSTRUMENT DEPARTURE PROCEDURE (DP)]]
+- [[INSTRUMENT FLIGHT RULES (ICAO)|INSTRUMENT FLIGHT RULES ICAO]]
+- [[INSTRUMENT FLIGHT RULES (IFR)|INSTRUMENT FLIGHT RULES (IFR)]]
+- [[INSTRUMENT LANDING SYSTEM (ILS)|INSTRUMENT LANDING SYSTEM (ILS)]]
+- [[INSTRUMENT METEOROLOGICAL CONDITIONS (IMC)|INSTRUMENT METEOROLOGICAL CONDITIONS (IMC)]]
+- [[INSTRUMENT RUNWAY (ICAO)|INSTRUMENT RUNWAY ICAO]]
+- [[INSTRUMENT RUNWAY|INSTRUMENT RUNWAY]]
+- [[INTEGRATED DEPARTURE-ARRIVAL CAPABILITY (IDAC)|INTEGRATED DEPARTURE/ARRIVAL CAPABILITY (IDAC)]]
+- [[INTEGRITY|INTEGRITY]]
+- [[INTERMEDIATE APPROACH SEGMENT (ICAO)|INTERMEDIATE APPROACH SEGMENT ICAO]]
+- [[INTERMEDIATE APPROACH SEGMENT|INTERMEDIATE APPROACH SEGMENT]]
+- [[INTERMEDIATE FIX|INTERMEDIATE FIX]]
+- [[INTERMEDIATE LANDING|INTERMEDIATE LANDING]]
+- [[INTERNATIONAL AIRPORT (ICAO)|INTERNATIONAL AIRPORT ICAO]]
+- [[INTERNATIONAL AIRPORT|INTERNATIONAL AIRPORT]]
+- [[INTERNATIONAL CIVIL AVIATION ORGANIZATION (ICAO)|INTERNATIONAL CIVIL AVIATION ORGANIZATION ICAO]]
+- [[INTERNATIONAL NOTICE|INTERNATIONAL NOTICE]]
+- [[INTERROGATOR|INTERROGATOR]]
+- [[INTERSECTING RUNWAYS|INTERSECTING RUNWAYS]]
+- [[INTERSECTION DEPARTURE|INTERSECTION DEPARTURE]]
+- [[INTERSECTION TAKEOFF|INTERSECTION TAKEOFF]]
+- [[INTERSECTION|INTERSECTION]]
+- [[IR|IR]]
+- [[IRREGULAR SURFACE|IRREGULAR SURFACE]]
+- [[ISR|ISR]]
+- [[JAMMING|JAMMING]]
+- [[JET BLAST|JET BLAST]]
+- [[JET ROUTE|JET ROUTE]]
+- [[JET STREAM|JET STREAM]]
+- [[JETTISONING OF EXTERNAL STORES|JETTISONING OF EXTERNAL STORES]]
+- [[JOINT USE RESTRICTED AREA|JOINT USE RESTRICTED AREA]]
+- [[JUMP ZONE|JUMP ZONE]]
+- [[KNOWN TRAFFIC|KNOWN TRAFFIC]]
+- [[LAA|LAA]]
+- [[LAANC|LAANC]]
+- [[LAHSO|LAHSO]]
+- [[LAND AND HOLD SHORT OPERATIONS|LAND AND HOLD SHORT OPERATIONS]]
+- [[LAND-BASED AIR DEFENSE IDENTIFICATION ZONE (ADIZ)|LAND–BASED AIR DEFENSE IDENTIFICATION ZONE (ADIZ)]]
+- [[LANDING AREA (ICAO)|LANDING AREA ICAO]]
+- [[LANDING AREA|LANDING AREA]]
+- [[LANDING DIRECTION INDICATOR|LANDING DIRECTION INDICATOR]]
+- [[LANDING DISTANCE AVAILABLE (ICAO)|LANDING DISTANCE AVAILABLE ICAO]]
+- [[LANDING DISTANCE AVAILABLE (LDA)|LANDING DISTANCE AVAILABLE (LDA)]]
+- [[LANDING MINIMUMS|LANDING MINIMUMS]]
+- [[LANDING ROLL|LANDING ROLL]]
+- [[LANDING SEQUENCE|LANDING SEQUENCE]]
+- [[LAST ASSIGNED ALTITUDE|LAST ASSIGNED ALTITUDE]]
+- [[LATERAL SEPARATION|LATERAL SEPARATION]]
+- [[LDA|LDA]]
+- [[LF|LF]]
+- [[LIGHT GUN|LIGHT GUN]]
+- [[LIGHT-SPORT AIRCRAFT (LSA)|LIGHT-SPORT AIRCRAFT (LSA)]]
+- [[LIGHTED AIRPORT|LIGHTED AIRPORT]]
+- [[LINE UP AND WAIT (LUAW)|LINE UP AND WAIT (LUAW)]]
+- [[LOCAL AIRPORT ADVISORY (LAA)|LOCAL AIRPORT ADVISORY (LAA)]]
+- [[LOCAL TRAFFIC|LOCAL TRAFFIC]]
+- [[LOCALIZER COURSE (ICAO)|LOCALIZER COURSE ICAO]]
+- [[LOCALIZER OFFSET|LOCALIZER OFFSET]]
+- [[LOCALIZER PERFORMANCE WITH VERTICAL GUIDANCE (LPV)|LOCALIZER PERFORMANCE WITH VERTICAL GUIDANCE (LPV)]]
+- [[LOCALIZER TYPE DIRECTIONAL AID (LDA) PRECISION RUNWAY MONITOR (PRM) APPROACH|LOCALIZER TYPE DIRECTIONAL AID (LDA) PRECISION RUNWAY MONITOR (PRM) APPROACH]]
+- [[LOCALIZER TYPE DIRECTIONAL AID (LDA)|LOCALIZER TYPE DIRECTIONAL AID (LDA)]]
+- [[LOCALIZER USABLE DISTANCE|LOCALIZER USABLE DISTANCE]]
+- [[LOCALIZER|LOCALIZER]]
+- [[LOCATOR (ICAO)|LOCATOR ICAO]]
+- [[LONG RANGE NAVIGATION|LONG RANGE NAVIGATION]]
+- [[LONGITUDINAL SEPARATION|LONGITUDINAL SEPARATION]]
+- [[LORAN|LORAN]]
+- [[LOST COMMUNICATIONS|LOST COMMUNICATIONS]]
+- [[LOST LINK (LL)|LOST LINK (LL)]]
+- [[LOST LINK PROCEDURE|LOST LINK PROCEDURE]]
+- [[LOW ALTITUDE AIRWAY STRUCTURE|LOW ALTITUDE AIRWAY STRUCTURE]]
+- [[LOW ALTITUDE ALERT, CHECK YOUR ALTITUDE IMMEDIATELY|LOW ALTITUDE ALERT, CHECK YOUR ALTITUDE IMMEDIATELY]]
+- [[LOW ALTITUDE AUTHORIZATION AND NOTIFICATION CAPABILITY (LAANC)|LOW ALTITUDE AUTHORIZATION AND NOTIFICATION CAPABILITY (LAANC)]]
+- [[LOW APPROACH|LOW APPROACH]]
+- [[LOW FREQUENCY (LF)|LOW FREQUENCY (LF)]]
+- [[LUAW|LUAW]]
+- [[MAA|MAA]]
+- [[MACH NUMBER|MACH NUMBER]]
+- [[MACH TECHNIQUE (ICAO)|MACH TECHNIQUE ICAO]]
+- [[MAHWP|MAHWP]]
+- [[MAINTAIN|MAINTAIN]]
+- [[MAINTENANCE PLANNING FRICTION LEVEL|MAINTENANCE PLANNING FRICTION LEVEL]]
+- [[MAKE SHORT APPROACH|MAKE SHORT APPROACH]]
+- [[MAN PORTABLE AIR DEFENSE SYSTEMS (MANPADS)|MAN PORTABLE AIR DEFENSE SYSTEMS (MANPADS)]]
+- [[MANDATORY ALTITUDE|MANDATORY ALTITUDE]]
+- [[MANPADS|MANPADS]]
+- [[MAP|MAP]]
+- [[MARKER BEACON|MARKER BEACON]]
+- [[MARSA|MARSA]]
+- [[MAWP|MAWP]]
+- [[MAXIMUM AUTHORIZED ALTITUDE|MAXIMUM AUTHORIZED ALTITUDE]]
+- [[MAXIMUM GROSS OPERATING WEIGHT (MGOW)|MAXIMUM GROSS OPERATING WEIGHT (MGOW)]]
+- [[MAYDAY|MAYDAY]]
+- [[MCA|MCA]]
+- [[MDA|MDA]]
+- [[MEA|MEA]]
+- [[MEARTS|MEARTS]]
+- [[METEOROLOGICAL IMPACT STATEMENT|METEOROLOGICAL IMPACT STATEMENT]]
+- [[METER FIX ARC|METER FIX ARC]]
+- [[METER REFERENCE ELEMENT (MRE)|METER REFERENCE ELEMENT (MRE)]]
+- [[METER REFERENCE POINT LIST (MRP)|METER REFERENCE POINT LIST (MRP)]]
+- [[METERING AIRPORTS|METERING AIRPORTS]]
+- [[METERING FIX|METERING FIX]]
+- [[METERING|METERING]]
+- [[MGOW|MGOW]]
+- [[MHA|MHA]]
+- [[MIA|MIA]]
+- [[MICRO-EN ROUTE AUTOMATED RADAR TRACKING SYSTEM (MEARTS)|MICRO-EN ROUTE AUTOMATED RADAR TRACKING SYSTEM (MEARTS)]]
+- [[MICROBURST|MICROBURST]]
+- [[MID RVR|MID RVR]]
+- [[MIDDLE COMPASS LOCATOR|MIDDLE COMPASS LOCATOR]]
+- [[MIDDLE MARKER|MIDDLE MARKER]]
+- [[MILES-IN-TRAIL|MILES-IN-TRAIL]]
+- [[MILITARY AUTHORITY ASSUMES RESPONSIBILITY FOR SEPARATION OF AIRCRAFT (MARSA)|MILITARY AUTHORITY ASSUMES RESPONSIBILITY FOR SEPARATION OF AIRCRAFT (MARSA)]]
+- [[MILITARY LANDING ZONE|MILITARY LANDING ZONE]]
+- [[MILITARY OPERATIONS AREA|MILITARY OPERATIONS AREA]]
+- [[MILITARY TRAINING ROUTES|MILITARY TRAINING ROUTES]]
+- [[MINIMA|MINIMA]]
+- [[MINIMUM CROSSING ALTITUDE (MCA)|MINIMUM CROSSING ALTITUDE (MCA)]]
+- [[MINIMUM DESCENT ALTITUDE (MDA)|MINIMUM DESCENT ALTITUDE (MDA)]]
+- [[MINIMUM EN ROUTE IFR ALTITUDE (MEA)|MINIMUM EN ROUTE IFR ALTITUDE (MEA)]]
+- [[MINIMUM FRICTION LEVEL|MINIMUM FRICTION LEVEL]]
+- [[MINIMUM FUEL|MINIMUM FUEL]]
+- [[MINIMUM HOLDING ALTITUDE|MINIMUM HOLDING ALTITUDE]]
+- [[MINIMUM IFR ALTITUDES (MIA)|MINIMUM IFR ALTITUDES (MIA)]]
+- [[MINIMUM OBSTRUCTION CLEARANCE ALTITUDE (MOCA)|MINIMUM OBSTRUCTION CLEARANCE ALTITUDE (MOCA)]]
+- [[MINIMUM RECEPTION ALTITUDE (MRA)|MINIMUM RECEPTION ALTITUDE (MRA)]]
+- [[MINIMUM SAFE ALTITUDE (MSA)|MINIMUM SAFE ALTITUDE (MSA)]]
+- [[MINIMUM SAFE ALTITUDE WARNING (MSAW)|MINIMUM SAFE ALTITUDE WARNING (MSAW)]]
+- [[MINIMUM SECTOR ALTITUDE (ICAO)|MINIMUM SECTOR ALTITUDE ICAO]]
+- [[MINIMUM VECTORING ALTITUDE (MVA)|MINIMUM VECTORING ALTITUDE (MVA)]]
+- [[MINIMUMS|MINIMUMS]]
+- [[MINUTES-IN-TRAIL|MINUTES-IN-TRAIL]]
+- [[MIS|MIS]]
+- [[MISSED APPROACH POINT (MAP)|MISSED APPROACH POINT (MAP)]]
+- [[MISSED APPROACH PROCEDURE (ICAO)|MISSED APPROACH PROCEDURE ICAO]]
+- [[MISSED APPROACH SEGMENT|MISSED APPROACH SEGMENT]]
+- [[MISSED APPROACH|MISSED APPROACH]]
+- [[MM|MM]]
+- [[MOA|MOA]]
+- [[MOCA|MOCA]]
+- [[MODE (SSR MODE) (ICAO)|MODE (SSR MODE) ICAO]]
+- [[MODE C INTRUDER ALERT|MODE C INTRUDER ALERT]]
+- [[MODE|MODE]]
+- [[MODEL AIRCRAFT|MODEL AIRCRAFT]]
+- [[MONITOR ALERT (MA)|MONITOR ALERT (MA)]]
+- [[MONITOR ALERT PARAMETER (MAP)|MONITOR ALERT PARAMETER (MAP)]]
+- [[MONITOR|MONITOR]]
+- [[MOSAIC-MULTI-SENSOR MODE|MOSAIC/MULTI–SENSOR MODE]]
+- [[MOVEMENT AREA (ICAO)|MOVEMENT AREA ICAO]]
+- [[MOVEMENT AREA|MOVEMENT AREA]]
+- [[MOVING AIRSPACE RESERVATION|MOVING AIRSPACE RESERVATION]]
+- [[MOVING ALTITUDE RESERVATION|MOVING ALTITUDE RESERVATION]]
+- [[MOVING TARGET INDICATOR|MOVING TARGET INDICATOR]]
+- [[MRA|MRA]]
+- [[MRE|MRE]]
+- [[MRP|MRP]]
+- [[MSA|MSA]]
+- [[MSAW|MSAW]]
+- [[MTI|MTI]]
+- [[MTR|MTR]]
+- [[MULTICOM|MULTICOM]]
+- [[MULTIPLE RUNWAYS|MULTIPLE RUNWAYS]]
+- [[MVA|MVA]]
+- [[NAS|NAS]]
+- [[NATIONAL AIRSPACE SYSTEM|NATIONAL AIRSPACE SYSTEM]]
+- [[NATIONAL BEACON CODE ALLOCATION PLAN AIRSPACE (NBCAP)|NATIONAL BEACON CODE ALLOCATION PLAN AIRSPACE (NBCAP)]]
+- [[NATIONAL FLIGHT DATA DIGEST (NFDD)|NATIONAL FLIGHT DATA DIGEST (NFDD)]]
+- [[NATIONAL SEARCH AND RESCUE PLAN|NATIONAL SEARCH AND RESCUE PLAN]]
+- [[NAVAID CLASSES|NAVAID CLASSES]]
+- [[NAVAID|NAVAID]]
+- [[NAVIGABLE AIRSPACE|NAVIGABLE AIRSPACE]]
+- [[NAVIGATION REFERENCE SYSTEM (NRS)|NAVIGATION REFERENCE SYSTEM (NRS)]]
+- [[NAVIGATION SPECIFICATION (ICAO)|NAVIGATION SPECIFICATION ICAO]]
+- [[NAVIGATIONAL AID|NAVIGATIONAL AID]]
+- [[NAVSPEC|NAVSPEC]]
+- [[NBCAP AIRSPACE|NBCAP AIRSPACE]]
+- [[NDB|NDB]]
+- [[NEGATIVE CONTACT|NEGATIVE CONTACT]]
+- [[NEGATIVE|NEGATIVE]]
+- [[NFDD|NFDD]]
+- [[NIGHT (ICAO)|NIGHT ICAO]]
+- [[NIGHT|NIGHT]]
+- [[NO GYRO APPROACH|NO GYRO APPROACH]]
+- [[NO GYRO VECTOR|NO GYRO VECTOR]]
+- [[NO TRANSGRESSION ZONE (NTZ)|NO TRANSGRESSION ZONE (NTZ)]]
+- [[NON-COOPERATIVE SURVEILLANCE|NON–COOPERATIVE SURVEILLANCE]]
+- [[NON-RESTRICTIVE ROUTING (NRR)|NON–RESTRICTIVE ROUTING (NRR)]]
+- [[NONAPPROACH CONTROL TOWER|NONAPPROACH CONTROL TOWER]]
+- [[NONCOMMON ROUTE-PORTION|NONCOMMON ROUTE/PORTION]]
+- [[NONDIRECTIONAL BEACON|NONDIRECTIONAL BEACON]]
+- [[NONMOVEMENT AREAS|NONMOVEMENT AREAS]]
+- [[NONPRECISION APPROACH PROCEDURE|NONPRECISION APPROACH PROCEDURE]]
+- [[NONPRECISION APPROACH|NONPRECISION APPROACH]]
+- [[NONRADAR|NONRADAR]]
+- [[NOPAC|NOPAC]]
+- [[NORDO (No Radio)|NORDO (No Radio)]]
+- [[NORMAL OPERATING ZONE (NOZ)|NORMAL OPERATING ZONE (NOZ)]]
+- [[NORTH AMERICAN ROUTE PROGRAM (NRP)|NORTH AMERICAN ROUTE PROGRAM (NRP)]]
+- [[NORTH AMERICAN ROUTE|NORTH AMERICAN ROUTE]]
+- [[NORTH ATLANTIC HIGH LEVEL AIRSPACE (NAT HLA)|NORTH ATLANTIC HIGH LEVEL AIRSPACE (NAT HLA)]]
+- [[NORTH PACIFIC|NORTH PACIFIC]]
+- [[NOT STANDARD|NOT STANDARD]]
+- [[NOT STD|NOT STD]]
+- [[NOTAM (ICAO)|NOTAM ICAO]]
+- [[NOTAM|NOTAM]]
+- [[NOTICE TO AIRMEN (NOTAM)|NOTICE TO AIRMEN (NOTAM)]]
+- [[NRR|NRR]]
+- [[NRS|NRS]]
+- [[NUMEROUS TARGETS VICINITY (LOCATION)|NUMEROUS TARGETS VICINITY (LOCATION)]]
+- [[OBSTACLE DEPARTURE PROCEDURE (ODP)|OBSTACLE DEPARTURE PROCEDURE (ODP)]]
+- [[OBSTACLE FREE ZONE|OBSTACLE FREE ZONE]]
+- [[OBSTACLE|OBSTACLE]]
+- [[OBSTRUCTION LIGHT|OBSTRUCTION LIGHT]]
+- [[OBSTRUCTION|OBSTRUCTION]]
+- [[OCEANIC AIRSPACE|OCEANIC AIRSPACE]]
+- [[OCEANIC ERROR REPORT|OCEANIC ERROR REPORT]]
+- [[OCEANIC PUBLISHED ROUTE|OCEANIC PUBLISHED ROUTE]]
+- [[OCEANIC TRANSITION ROUTE|OCEANIC TRANSITION ROUTE]]
+- [[ODP|ODP]]
+- [[OFF COURSE|OFF COURSE]]
+- [[OFF-ROUTE OBSTRUCTION CLEARANCE ALTITUDE (OROCA)|OFF–ROUTE OBSTRUCTION CLEARANCE ALTITUDE (OROCA)]]
+- [[OFF-ROUTE VECTOR|OFF-ROUTE VECTOR]]
+- [[OFFSET PARALLEL RUNWAYS|OFFSET PARALLEL RUNWAYS]]
+- [[OFFSHORE-CONTROL AIRSPACE AREA|OFFSHORE/CONTROL AIRSPACE AREA]]
+- [[OFT|OFT]]
+- [[OM|OM]]
+- [[ON COURSE|ON COURSE]]
+- [[ON-COURSE INDICATION|ON-COURSE INDICATION]]
+- [[ONE-MINUTE WEATHER|ONE-MINUTE WEATHER]]
+- [[ONER|ONER]]
+- [[OOP|OOP]]
+- [[OPEN LOOP CLEARANCE|OPEN LOOP CLEARANCE]]
+- [[OPERATIONAL|OPERATIONAL]]
+- [[OPERATIONS OVER PEOPLE (OOP)|OPERATIONS OVER PEOPLE (OOP)]]
+- [[OPERATIONS SPECIFICATIONS (ICAO)|OPERATIONS SPECIFICATIONS ICAO]]
+- [[OPERATOR (UAS)|OPERATOR (UAS)]]
+- [[OPPOSITE DIRECTION AIRCRAFT|OPPOSITE DIRECTION AIRCRAFT]]
+- [[OPTION APPROACH|OPTION APPROACH]]
+- [[ORGANIZED TRACK SYSTEM|ORGANIZED TRACK SYSTEM]]
+- [[OTR|OTR]]
+- [[OTS|OTS]]
+- [[OUT OF SERVICE-UNSERVICEABLE (U-S)|OUT OF SERVICE/UNSERVICEABLE (U/S)]]
+- [[OUT|OUT]]
+- [[OUTER COMPASS LOCATOR|OUTER COMPASS LOCATOR]]
+- [[OUTER FIX ARC|OUTER FIX ARC]]
+- [[OUTER FIX TIME|OUTER FIX TIME]]
+- [[OUTER FIX|OUTER FIX]]
+- [[OUTER MARKER|OUTER MARKER]]
+- [[OVER|OVER]]
+- [[OVERHEAD MANEUVER|OVERHEAD MANEUVER]]
+- [[OVERLYING CENTER|OVERLYING CENTER]]
+- [[P TIME|P TIME]]
+- [[P-ACP|P-ACP]]
+- [[PAN-PAN|PAN-PAN]]
+- [[PAO|PAO]]
+- [[PAR (ICAO)|PAR ICAO]]
+- [[PAR|PAR]]
+- [[PARALLEL ILS APPROACHES|PARALLEL ILS APPROACHES]]
+- [[PARALLEL OFFSET ROUTE|PARALLEL OFFSET ROUTE]]
+- [[PARALLEL RUNWAYS|PARALLEL RUNWAYS]]
+- [[PBCT|PBCT]]
+- [[PBN|PBN]]
+- [[PDC|PDC]]
+- [[PDRR|PDRR]]
+- [[PERFORMANCE-BASED NAVIGATION (PBN) (ICAO)|PERFORMANCE–BASED NAVIGATION (PBN) ICAO]]
+- [[PERMANENT ECHO|PERMANENT ECHO]]
+- [[PERTI|PERTI]]
+- [[PGUI|PGUI]]
+- [[PHOTO RECONNAISSANCE|PHOTO RECONNAISSANCE]]
+- [[PILOT BRIEFING|PILOT BRIEFING]]
+- [[PILOT IN COMMAND|PILOT IN COMMAND]]
+- [[PILOT INITIATED DOWNLINK (PID)|PILOT INITIATED DOWNLINK (PID)]]
+- [[PILOT WEATHER REPORT|PILOT WEATHER REPORT]]
+- [[PILOT'S DISCRETION|PILOT'S DISCRETION]]
+- [[PIREP|PIREP]]
+- [[PITCH POINT|PITCH POINT]]
+- [[PLAN, EXECUTE, REVIEW, TRAIN, IMPROVE (PERTI)|PLAN, EXECUTE, REVIEW, TRAIN, IMPROVE (PERTI)]]
+- [[PLANS DISPLAY|PLANS DISPLAY]]
+- [[PLANVIEW GRAPHICAL USER INTERFACE (PGUI)|PLANVIEW GRAPHICAL USER INTERFACE (PGUI)]]
+- [[POFZ|POFZ]]
+- [[POINT OUT|POINT OUT]]
+- [[POINT-TO-POINT (PTP)|POINT-TO-POINT (PTP)]]
+- [[POLAR TRACK STRUCTURE|POLAR TRACK STRUCTURE]]
+- [[POSITION REPORT|POSITION REPORT]]
+- [[POSITION SYMBOL|POSITION SYMBOL]]
+- [[POSITIVE CONTROL|POSITIVE CONTROL]]
+- [[POWERED-LIFT|POWERED-LIFT]]
+- [[PRACTICE INSTRUMENT APPROACH|PRACTICE INSTRUMENT APPROACH]]
+- [[PRE-DEPARTURE CLEARANCE|PRE–DEPARTURE CLEARANCE]]
+- [[PRE-DEPARTURE REROUTE (PDRR)|PRE–DEPARTURE REROUTE (PDRR)]]
+- [[PRE-FLIGHT PILOT BRIEFING|PRE-FLIGHT PILOT BRIEFING]]
+- [[PREARRANGED COORDINATION PROCEDURES|PREARRANGED COORDINATION PROCEDURES]]
+- [[PREARRANGED COORDINATION|PREARRANGED COORDINATION]]
+- [[PRECIPITATION|PRECIPITATION]]
+- [[PRECISION APPROACH PROCEDURE|PRECISION APPROACH PROCEDURE]]
+- [[PRECISION APPROACH RADAR (ICAO)|PRECISION APPROACH RADAR ICAO]]
+- [[PRECISION APPROACH RADAR|PRECISION APPROACH RADAR]]
+- [[PRECISION APPROACH|PRECISION APPROACH]]
+- [[PRECISION OBSTACLE FREE ZONE (POFZ)|PRECISION OBSTACLE FREE ZONE (POFZ)]]
+- [[PRECISION RUNWAY MONITOR (PRM) SYSTEM|PRECISION RUNWAY MONITOR (PRM) SYSTEM]]
+- [[PREDICTIVE WIND SHEAR ALERT SYSTEM (PWS)|PREDICTIVE WIND SHEAR ALERT SYSTEM (PWS)]]
+- [[PREFERRED IFR ROUTES|PREFERRED IFR ROUTES]]
+- [[PREVAILING VISIBILITY|PREVAILING VISIBILITY]]
+- [[PRIMARY RADAR TARGET|PRIMARY RADAR TARGET]]
+- [[PRM APPROACH|PRM APPROACH]]
+- [[PRM|PRM]]
+- [[PROCEDURE TURN (ICAO)|PROCEDURE TURN ICAO]]
+- [[PROCEDURE TURN INBOUND|PROCEDURE TURN INBOUND]]
+- [[PROCEDURE TURN|PROCEDURE TURN]]
+- [[PROFILE DESCENT|PROFILE DESCENT]]
+- [[PROGRESS REPORT|PROGRESS REPORT]]
+- [[PROGRESSIVE TAXI|PROGRESSIVE TAXI]]
+- [[PROHIBITED AREA (ICAO)|PROHIBITED AREA ICAO]]
+- [[PROHIBITED AREA|PROHIBITED AREA]]
+- [[PROPELLER (PROP) WASH (PROP BLAST)|PROPELLER (PROP) WASH (PROP BLAST)]]
+- [[PROPOSED BOUNDARY CROSSING TIME|PROPOSED BOUNDARY CROSSING TIME]]
+- [[PROPOSED DEPARTURE TIME|PROPOSED DEPARTURE TIME]]
+- [[PROTECTED AIRSPACE|PROTECTED AIRSPACE]]
+- [[PT|PT]]
+- [[PTP|PTP]]
+- [[PTS|PTS]]
+- [[PUBLIC AIRCRAFT OPERATION (PAO)|PUBLIC AIRCRAFT OPERATION (PAO)]]
+- [[PUBLISHED INSTRUMENT APPROACH PROCEDURE VISUAL SEGMENT|PUBLISHED INSTRUMENT APPROACH PROCEDURE VISUAL SEGMENT]]
+- [[PUBLISHED ROUTE|PUBLISHED ROUTE]]
+- [[PWS|PWS]]
+- [[Q ROUTE|Q ROUTE]]
+- [[QFE|QFE]]
+- [[QNE|QNE]]
+- [[QNH|QNH]]
+- [[QUADRANT|QUADRANT]]
+- [[QUEUING|QUEUING]]
+- [[QUICK LOOK|QUICK LOOK]]
+- [[RAD|RAD]]
+- [[RADAR (ICAO)|RADAR ICAO]]
+- [[RADAR ADVISORY|RADAR ADVISORY]]
+- [[RADAR ALTIMETER|RADAR ALTIMETER]]
+- [[RADAR APPROACH (ICAO)|RADAR APPROACH ICAO]]
+- [[RADAR APPROACH CONTROL FACILITY|RADAR APPROACH CONTROL FACILITY]]
+- [[RADAR APPROACH|RADAR APPROACH]]
+- [[RADAR ARRIVAL|RADAR ARRIVAL]]
+- [[RADAR BEACON|RADAR BEACON]]
+- [[RADAR CLUTTER (ICAO)|RADAR CLUTTER ICAO]]
+- [[RADAR CONTACT (ICAO)|RADAR CONTACT ICAO]]
+- [[RADAR CONTACT LOST|RADAR CONTACT LOST]]
+- [[RADAR CONTACT|RADAR CONTACT]]
+- [[RADAR ENVIRONMENT|RADAR ENVIRONMENT]]
+- [[RADAR FLIGHT FOLLOWING|RADAR FLIGHT FOLLOWING]]
+- [[RADAR IDENTIFICATION|RADAR IDENTIFICATION]]
+- [[RADAR IDENTIFIED AIRCRAFT|RADAR IDENTIFIED AIRCRAFT]]
+- [[RADAR MONITORING|RADAR MONITORING]]
+- [[RADAR NAVIGATIONAL GUIDANCE|RADAR NAVIGATIONAL GUIDANCE]]
+- [[RADAR POINT OUT|RADAR POINT OUT]]
+- [[RADAR REQUIRED|RADAR REQUIRED]]
+- [[RADAR ROUTE|RADAR ROUTE]]
+- [[RADAR SEPARATION|RADAR SEPARATION]]
+- [[RADAR SERVICE (ICAO)|RADAR SERVICE ICAO]]
+- [[RADAR SERVICE TERMINATED|RADAR SERVICE TERMINATED]]
+- [[RADAR SERVICE|RADAR SERVICE]]
+- [[RADAR SURVEILLANCE|RADAR SURVEILLANCE]]
+- [[RADAR TRAFFIC ADVISORIES|RADAR TRAFFIC ADVISORIES]]
+- [[RADAR TRAFFIC INFORMATION SERVICE|RADAR TRAFFIC INFORMATION SERVICE]]
+- [[RADAR VECTORING (ICAO)|RADAR VECTORING ICAO]]
+- [[RADAR|RADAR]]
+- [[RADIAL|RADIAL]]
+- [[RADIO ALTIMETER|RADIO ALTIMETER]]
+- [[RADIO BEACON|RADIO BEACON]]
+- [[RADIO DETECTION AND RANGING|RADIO DETECTION AND RANGING]]
+- [[RADIO MAGNETIC INDICATOR|RADIO MAGNETIC INDICATOR]]
+- [[RADIO-CONTROLLED (RC)|RADIO–CONTROLLED (RC)]]
+- [[RADIO|RADIO]]
+- [[RAIS|RAIS]]
+- [[RAMP|RAMP]]
+- [[RANDOM ALTITUDE|RANDOM ALTITUDE]]
+- [[RANDOM ROUTE|RANDOM ROUTE]]
+- [[RC|RC]]
+- [[RCAG|RCAG]]
+- [[RCC|RCC]]
+- [[RCO|RCO]]
+- [[RCR|RCR]]
+- [[READ BACK|READ BACK]]
+- [[RECEIVER AUTONOMOUS INTEGRITY MONITORING (RAIM)|RECEIVER AUTONOMOUS INTEGRITY MONITORING (RAIM)]]
+- [[RECEIVING CONTROLLER|RECEIVING CONTROLLER]]
+- [[RECEIVING FACILITY|RECEIVING FACILITY]]
+- [[RECONFORMANCE|RECONFORMANCE]]
+- [[RECREATIONAL FLYER|RECREATIONAL FLYER]]
+- [[REDUCE SPEED TO (SPEED)|REDUCE SPEED TO (SPEED)]]
+- [[REDUCED VERTICAL SEPARATION MINIMUM (RVSM) AIRSPACE|REDUCED VERTICAL SEPARATION MINIMUM (RVSM) AIRSPACE]]
+- [[REFINED HAZARD AREA (RHA)|REFINED HAZARD AREA (RHA)]]
+- [[REIL|REIL]]
+- [[RELEASE TIME (ICAO)|RELEASE TIME ICAO]]
+- [[RELEASE TIME|RELEASE TIME]]
+- [[REMOTE AIRPORT INFORMATION SERVICE (RAIS)|REMOTE AIRPORT INFORMATION SERVICE (RAIS)]]
+- [[REMOTE CENTER AIR-GROUND FACILITY (RCAG)|REMOTE CENTER AIR/GROUND FACILITY (RCAG)]]
+- [[REMOTE COMMUNICATIONS OUTLET (RCO)|REMOTE COMMUNICATIONS OUTLET (RCO)]]
+- [[REMOTE IDENTIFICATION (RID)|REMOTE IDENTIFICATION (RID)]]
+- [[REMOTE PILOT IN COMMAND (RPIC)|REMOTE PILOT IN COMMAND (RPIC)]]
+- [[REMOTE PILOT|REMOTE PILOT]]
+- [[REMOTE TRANSMITTER-RECEIVER (RTR)|REMOTE TRANSMITTER/RECEIVER (RTR)]]
+- [[REPORT|REPORT]]
+- [[REPORTING POINT (ICAO)|REPORTING POINT ICAO]]
+- [[REPORTING POINT|REPORTING POINT]]
+- [[REQUEST FULL ROUTE CLEARANCE|REQUEST FULL ROUTE CLEARANCE]]
+- [[REQUIRED NAVIGATION PERFORMANCE (RNP)|REQUIRED NAVIGATION PERFORMANCE (RNP)]]
+- [[REROUTE IMPACT ASSESSMENT (RRIA)|REROUTE IMPACT ASSESSMENT (RRIA)]]
+- [[RESCUE CO-ORDINATION CENTRE (ICAO)|RESCUE CO-ORDINATION CENTRE ICAO]]
+- [[RESCUE COORDINATION CENTER (RCC)|RESCUE COORDINATION CENTER (RCC)]]
+- [[RESOLUTION ADVISORY|RESOLUTION ADVISORY]]
+- [[RESTRICTED AREA (ICAO)|RESTRICTED AREA ICAO]]
+- [[RESTRICTED AREA|RESTRICTED AREA]]
+- [[RESUME NORMAL SPEED|RESUME NORMAL SPEED]]
+- [[RESUME OWN NAVIGATION|RESUME OWN NAVIGATION]]
+- [[RESUME PUBLISHED SPEED|RESUME PUBLISHED SPEED]]
+- [[RHA|RHA]]
+- [[RID|RID]]
+- [[RMI|RMI]]
+- [[RNAV APPROACH|RNAV APPROACH]]
+- [[RNAV VISUAL FLIGHT PROCEDURE (RVFP)|RNAV VISUAL FLIGHT PROCEDURE (RVFP)]]
+- [[RNAV|RNAV]]
+- [[ROAD RECONNAISSANCE (RC)|ROAD RECONNAISSANCE (RC)]]
+- [[ROGER|ROGER]]
+- [[ROLLOUT RVR|ROLLOUT RVR]]
+- [[ROTOR WASH|ROTOR WASH]]
+- [[ROTORCRAFT|ROTORCRAFT]]
+- [[ROUND-ROBIN FLIGHT PLAN|ROUND–ROBIN FLIGHT PLAN]]
+- [[ROUTE ACTION NOTIFICATION|ROUTE ACTION NOTIFICATION]]
+- [[ROUTE AMENDMENT DIALOG (RAD)|ROUTE AMENDMENT DIALOG (RAD)]]
+- [[ROUTE SEGMENT (ICAO)|ROUTE SEGMENT ICAO]]
+- [[ROUTE SEGMENT|ROUTE SEGMENT]]
+- [[ROUTE|ROUTE]]
+- [[RPIC|RPIC]]
+- [[RRIA|RRIA]]
+- [[RSA|RSA]]
+- [[RTR|RTR]]
+- [[RUNWAY (ICAO)|RUNWAY ICAO]]
+- [[RUNWAY CENTERLINE LIGHTING|RUNWAY CENTERLINE LIGHTING]]
+- [[RUNWAY CONDITION CODES (RwyCC)|RUNWAY CONDITION CODES (RwyCC)]]
+- [[RUNWAY CONDITION READING|RUNWAY CONDITION READING]]
+- [[RUNWAY CONDITION REPORT (RwyCR)|RUNWAY CONDITION REPORT (RwyCR)]]
+- [[RUNWAY END IDENTIFIER LIGHTS (REIL)|RUNWAY END IDENTIFIER LIGHTS (REIL)]]
+- [[RUNWAY ENTRANCE LIGHTS (REL)|RUNWAY ENTRANCE LIGHTS (REL)]]
+- [[RUNWAY GRADIENT|RUNWAY GRADIENT]]
+- [[RUNWAY HEADING|RUNWAY HEADING]]
+- [[RUNWAY IN USE-ACTIVE RUNWAY-DUTY RUNWAY|RUNWAY IN USE/ACTIVE RUNWAY/DUTY RUNWAY]]
+- [[RUNWAY LIGHTS|RUNWAY LIGHTS]]
+- [[RUNWAY MARKINGS|RUNWAY MARKINGS]]
+- [[RUNWAY OVERRUN|RUNWAY OVERRUN]]
+- [[RUNWAY PROFILE DESCENT|RUNWAY PROFILE DESCENT]]
+- [[RUNWAY SAFETY AREA|RUNWAY SAFETY AREA]]
+- [[RUNWAY STATUS LIGHTS (RWSL) SYSTEM|RUNWAY STATUS LIGHTS (RWSL) SYSTEM]]
+- [[RUNWAY TRANSITION WAYPOINT|RUNWAY TRANSITION WAYPOINT]]
+- [[RUNWAY TRANSITION|RUNWAY TRANSITION]]
+- [[RUNWAY USE PROGRAM|RUNWAY USE PROGRAM]]
+- [[RUNWAY VISUAL RANGE (RVR)|RUNWAY VISUAL RANGE (RVR)]]
+- [[RUNWAY|RUNWAY]]
+- [[RVFP|RVFP]]
+- [[RwyCC|RwyCC]]
+- [[RwyCR|RwyCR]]
+- [[SAA|SAA]]
+- [[SAFETY ALERT|SAFETY ALERT]]
+- [[SAFETY LOGIC SYSTEM ALERTS|SAFETY LOGIC SYSTEM ALERTS]]
+- [[SAFETY LOGIC SYSTEM|SAFETY LOGIC SYSTEM]]
+- [[SAIL BACK|SAIL BACK]]
+- [[SAME DIRECTION AIRCRAFT|SAME DIRECTION AIRCRAFT]]
+- [[SAR|SAR]]
+- [[SATELLITE-BASED AUGMENTATION SYSTEM (SBAS)|SATELLITE–BASED AUGMENTATION SYSTEM (SBAS)]]
+- [[SAW|SAW]]
+- [[SAY AGAIN|SAY AGAIN]]
+- [[SAY ALTITUDE|SAY ALTITUDE]]
+- [[SAY HEADING|SAY HEADING]]
+- [[SCHEDULED TIME OF ARRIVAL (STA)|SCHEDULED TIME OF ARRIVAL (STA)]]
+- [[SE SAR|SE SAR]]
+- [[SEA LANE|SEA LANE]]
+- [[SEARCH AND RESCUE FACILITY|SEARCH AND RESCUE FACILITY]]
+- [[SEARCH AND RESCUE|SEARCH AND RESCUE]]
+- [[SECNOT|SECNOT]]
+- [[SECONDARY RADAR TARGET|SECONDARY RADAR TARGET]]
+- [[SECTIONAL AERONAUTICAL CHARTS|SECTIONAL AERONAUTICAL CHARTS]]
+- [[SECTOR LIST DROP INTERVAL|SECTOR LIST DROP INTERVAL]]
+- [[SECURITY NOTICE (SECNOT)|SECURITY NOTICE (SECNOT)]]
+- [[SECURITY SERVICES AIRSPACE|SECURITY SERVICES AIRSPACE]]
+- [[SEE AND AVOID|SEE AND AVOID]]
+- [[SEGMENTED CIRCLE|SEGMENTED CIRCLE]]
+- [[SEGMENTS OF A SID-STAR|SEGMENTS OF A SID/STAR]]
+- [[SEGMENTS OF AN INSTRUMENT APPROACH PROCEDURE|SEGMENTS OF AN INSTRUMENT APPROACH PROCEDURE]]
+- [[SELF-BRIEFING|SELF-BRIEFING]]
+- [[SENSE AND AVOID (SAA)|SENSE AND AVOID (SAA)]]
+- [[SEPARATION (ICAO)|SEPARATION ICAO]]
+- [[SEPARATION MINIMA|SEPARATION MINIMA]]
+- [[SEPARATION|SEPARATION]]
+- [[SERVICE|SERVICE]]
+- [[SEVERE WEATHER AVOIDANCE PLAN (SWAP)|SEVERE WEATHER AVOIDANCE PLAN (SWAP)]]
+- [[SEVERE WEATHER FORECAST ALERTS|SEVERE WEATHER FORECAST ALERTS]]
+- [[SFA|SFA]]
+- [[SFO|SFO]]
+- [[SGI|SGI]]
+- [[SHF|SHF]]
+- [[SHORT RANGE CLEARANCE|SHORT RANGE CLEARANCE]]
+- [[SHORT TAKEOFF AND LANDING AIRCRAFT (STOL)|SHORT TAKEOFF AND LANDING AIRCRAFT (STOL)]]
+- [[SIAP|SIAP]]
+- [[SID|SID]]
+- [[SIDESTEP MANEUVER|SIDESTEP MANEUVER]]
+- [[SIGMET INFORMATION (ICAO)|SIGMET INFORMATION ICAO]]
+- [[SIGMET|SIGMET]]
+- [[SIGNIFICANT METEOROLOGICAL INFORMATION|SIGNIFICANT METEOROLOGICAL INFORMATION]]
+- [[SIGNIFICANT POINT|SIGNIFICANT POINT]]
+- [[SIMULATED FLAMEOUT|SIMULATED FLAMEOUT]]
+- [[SIMULTANEOUS (CONVERGING) DEPENDENT APPROACHES|SIMULTANEOUS (CONVERGING) DEPENDENT APPROACHES]]
+- [[SIMULTANEOUS (CONVERGING) INDEPENDENT APPROACHES|SIMULTANEOUS (CONVERGING) INDEPENDENT APPROACHES]]
+- [[SIMULTANEOUS (PARALLEL) DEPENDENT APPROACHES|SIMULTANEOUS (PARALLEL) DEPENDENT APPROACHES]]
+- [[SIMULTANEOUS CLOSE PARALLEL APPROACHES|SIMULTANEOUS CLOSE PARALLEL APPROACHES]]
+- [[SIMULTANEOUS ILS APPROACHES|SIMULTANEOUS ILS APPROACHES]]
+- [[SIMULTANEOUS OFFSET INSTRUMENT APPROACH (SOIA)|SIMULTANEOUS OFFSET INSTRUMENT APPROACH (SOIA)]]
+- [[SINGLE DIRECTION ROUTES|SINGLE DIRECTION ROUTES]]
+- [[SINGLE FREQUENCY APPROACH|SINGLE FREQUENCY APPROACH]]
+- [[SINGLE-PILOTED AIRCRAFT|SINGLE-PILOTED AIRCRAFT]]
+- [[SKYSPOTTER|SKYSPOTTER]]
+- [[SLASH|SLASH]]
+- [[SLDI|SLDI]]
+- [[SLOW TAXI|SLOW TAXI]]
+- [[SMAR|SMAR]]
+- [[SN|SN]]
+- [[SPACE LAUNCH AND REENTRY AREA|SPACE LAUNCH AND REENTRY AREA]]
+- [[SPACE-BASED ADS-B (SBA)|SPACE–BASED ADS–B (SBA)]]
+- [[SPEAK SLOWER|SPEAK SLOWER]]
+- [[SPECIAL ACTIVITY AIRSPACE (SAA)|SPECIAL ACTIVITY AIRSPACE (SAA)]]
+- [[SPECIAL AIR TRAFFIC RULES (SATR)|SPECIAL AIR TRAFFIC RULES (SATR)]]
+- [[SPECIAL EMERGENCY|SPECIAL EMERGENCY]]
+- [[SPECIAL FLIGHT RULES AREA (SFRA)|SPECIAL FLIGHT RULES AREA (SFRA)]]
+- [[SPECIAL GOVERNMENT INTEREST (SGI)|SPECIAL GOVERNMENT INTEREST (SGI)]]
+- [[SPECIAL INSTRUMENT APPROACH PROCEDURE|SPECIAL INSTRUMENT APPROACH PROCEDURE]]
+- [[SPECIAL USE AIRSPACE|SPECIAL USE AIRSPACE]]
+- [[SPECIAL VFR CONDITIONS|SPECIAL VFR CONDITIONS]]
+- [[SPECIAL VFR FLIGHT (ICAO)|SPECIAL VFR FLIGHT ICAO]]
+- [[SPECIAL VFR OPERATIONS|SPECIAL VFR OPERATIONS]]
+- [[SPECIALIST-PROVIDED SERVICES|SPECIALIST–PROVIDED SERVICES]]
+- [[SPEED ADJUSTMENT|SPEED ADJUSTMENT]]
+- [[SPEED ADVISORY|SPEED ADVISORY]]
+- [[SPEED BRAKES|SPEED BRAKES]]
+- [[SPEED SEGMENTS|SPEED SEGMENTS]]
+- [[SPEED|SPEED]]
+- [[SPOOFING|SPOOFING]]
+- [[SQUAWK (Mode, Code, Function)|SQUAWK (Mode, Code, Function)]]
+- [[STA|STA]]
+- [[STAGING-QUEUING|STAGING/QUEUING]]
+- [[STAND BY|STAND BY]]
+- [[STANDARD INSTRUMENT APPROACH PROCEDURE (SIAP)|STANDARD INSTRUMENT APPROACH PROCEDURE (SIAP)]]
+- [[STANDARD INSTRUMENT DEPARTURE (SID)|STANDARD INSTRUMENT DEPARTURE (SID)]]
+- [[STANDARD RATE TURN|STANDARD RATE TURN]]
+- [[STANDARD TERMINAL ARRIVAL (STAR)|STANDARD TERMINAL ARRIVAL (STAR)]]
+- [[STANDARD TERMINAL ARRIVAL CHARTS|STANDARD TERMINAL ARRIVAL CHARTS]]
+- [[STANDARD TERMINAL AUTOMATION REPLACEMENT SYSTEM (STARS)|STANDARD TERMINAL AUTOMATION REPLACEMENT SYSTEM (STARS)]]
+- [[STAR|STAR]]
+- [[STATE AIRCRAFT|STATE AIRCRAFT]]
+- [[STATIC RESTRICTIONS|STATIC RESTRICTIONS]]
+- [[STATIONARY AIRSPACE RESERVATION|STATIONARY AIRSPACE RESERVATION]]
+- [[STATIONARY ALTITUDE RESERVATION (STATIONARY ALTRV)|STATIONARY ALTITUDE RESERVATION (STATIONARY ALTRV)]]
+- [[STEP TAXI|STEP TAXI]]
+- [[STEP TURN|STEP TURN]]
+- [[STEPDOWN FIX|STEPDOWN FIX]]
+- [[STEREO ROUTE|STEREO ROUTE]]
+- [[STOL AIRCRAFT|STOL AIRCRAFT]]
+- [[STOP ALTITUDE SQUAWK|STOP ALTITUDE SQUAWK]]
+- [[STOP AND GO|STOP AND GO]]
+- [[STOP BURST|STOP BURST]]
+- [[STOP BUZZER|STOP BUZZER]]
+- [[STOP SQUAWK (Mode or Code)|STOP SQUAWK (Mode or Code)]]
+- [[STOP STREAM|STOP STREAM]]
+- [[STOPOVER FLIGHT PLAN|STOPOVER FLIGHT PLAN]]
+- [[STOPWAY|STOPWAY]]
+- [[STRAIGHT-IN APPROACH IFR|STRAIGHT-IN APPROACH IFR]]
+- [[STRAIGHT-IN APPROACH VFR|STRAIGHT-IN APPROACH VFR]]
+- [[STRAIGHT-IN LANDING MINIMUMS|STRAIGHT-IN LANDING MINIMUMS]]
+- [[STRAIGHT-IN LANDING|STRAIGHT-IN LANDING]]
+- [[STRAIGHT-IN MINIMUMS|STRAIGHT-IN MINIMUMS]]
+- [[STRATEGIC PLANNING|STRATEGIC PLANNING]]
+- [[SUBSTITUTE ROUTE|SUBSTITUTE ROUTE]]
+- [[SUNSET AND SUNRISE|SUNSET AND SUNRISE]]
+- [[SUPPLEMENTAL WEATHER SERVICE LOCATION|SUPPLEMENTAL WEATHER SERVICE LOCATION]]
+- [[SUPPS|SUPPS]]
+- [[SURFACE AREA|SURFACE AREA]]
+- [[SURFACE METERING PROGRAM|SURFACE METERING PROGRAM]]
+- [[SURFACE VIEWER|SURFACE VIEWER]]
+- [[SURPIC|SURPIC]]
+- [[SURVEILLANCE APPROACH|SURVEILLANCE APPROACH]]
+- [[SWAP|SWAP]]
+- [[SWSL|SWSL]]
+- [[SYSTEM STRATEGIC NAVIGATION|SYSTEM STRATEGIC NAVIGATION]]
+- [[sUAS|sUAS]]
+- [[360 OVERHEAD|360 OVERHEAD]]
+- [[TACAN-ONLY AIRCRAFT|TACAN-ONLY AIRCRAFT]]
+- [[TACAN|TACAN]]
+- [[TACTICAL AIR NAVIGATION (TACAN)|TACTICAL AIR NAVIGATION (TACAN)]]
+- [[TAILWIND|TAILWIND]]
+- [[TAKEOFF AREA|TAKEOFF AREA]]
+- [[TAKEOFF DISTANCE AVAILABLE (ICAO)|TAKEOFF DISTANCE AVAILABLE ICAO]]
+- [[TAKEOFF DISTANCE AVAILABLE (TODA)|TAKEOFF DISTANCE AVAILABLE (TODA)]]
+- [[TAKEOFF ROLL|TAKEOFF ROLL]]
+- [[TAKEOFF RUN AVAILABLE (ICAO)|TAKEOFF RUN AVAILABLE ICAO]]
+- [[TAKEOFF RUN AVAILABLE (TORA)|TAKEOFF RUN AVAILABLE (TORA)]]
+- [[TARGET (ICAO)|TARGET ICAO]]
+- [[TARGET RESOLUTION|TARGET RESOLUTION]]
+- [[TARGET SYMBOL|TARGET SYMBOL]]
+- [[TARGET|TARGET]]
+- [[TARMAC DELAY AIRCRAFT|TARMAC DELAY AIRCRAFT]]
+- [[TARMAC DELAY REQUEST|TARMAC DELAY REQUEST]]
+- [[TARMAC DELAY|TARMAC DELAY]]
+- [[TAS|TAS]]
+- [[TAWS|TAWS]]
+- [[TAXI PATTERNS|TAXI PATTERNS]]
+- [[TAXI|TAXI]]
+- [[TBM|TBM]]
+- [[TBO|TBO]]
+- [[TCAS|TCAS]]
+- [[TCH|TCH]]
+- [[TDLS|TDLS]]
+- [[TDZE|TDZE]]
+- [[TEMPORARY FLIGHT RESTRICTION (TFR)|TEMPORARY FLIGHT RESTRICTION (TFR)]]
+- [[TERMINAL AREA FACILITY|TERMINAL AREA FACILITY]]
+- [[TERMINAL AREA|TERMINAL AREA]]
+- [[TERMINAL AUTOMATION SYSTEMS (TAS)|TERMINAL AUTOMATION SYSTEMS (TAS)]]
+- [[TERMINAL DATA LINK SYSTEM (TDLS)|TERMINAL DATA LINK SYSTEM (TDLS)]]
+- [[TERMINAL FLIGHT DATA MANAGER (TFDM)|TERMINAL FLIGHT DATA MANAGER (TFDM)]]
+- [[TERMINAL RADAR SERVICE AREA|TERMINAL RADAR SERVICE AREA]]
+- [[TERMINAL SEQUENCING AND SPACING (TSAS)|TERMINAL SEQUENCING AND SPACING (TSAS)]]
+- [[TERMINAL-VERY HIGH FREQUENCY OMNIDIRECTIONAL RANGE STATION (TVOR)|TERMINAL-VERY HIGH FREQUENCY OMNIDIRECTIONAL RANGE STATION (TVOR)]]
+- [[TERRAIN AWARENESS WARNING SYSTEM (TAWS)|TERRAIN AWARENESS WARNING SYSTEM (TAWS)]]
+- [[TERRAIN FOLLOWING|TERRAIN FOLLOWING]]
+- [[TETRAHEDRON|TETRAHEDRON]]
+- [[TF|TF]]
+- [[TFDM|TFDM]]
+- [[TGUI|TGUI]]
+- [[THA|THA]]
+- [[THAT IS CORRECT|THAT IS CORRECT]]
+- [[THE RECREATIONAL UAS SAFETY TEST (TRUST)|THE RECREATIONAL UAS SAFETY TEST (TRUST)]]
+- [[THREE-HOUR TARMAC RULE|THREE-HOUR TARMAC RULE]]
+- [[THRESHOLD CROSSING HEIGHT|THRESHOLD CROSSING HEIGHT]]
+- [[THRESHOLD LIGHTS|THRESHOLD LIGHTS]]
+- [[THRESHOLD|THRESHOLD]]
+- [[TIE-IN FACILITY|TIE-IN FACILITY]]
+- [[TIME GROUP|TIME GROUP]]
+- [[TIME-BASED FLOW MANAGEMENT (TBFM)|TIME-BASED FLOW MANAGEMENT (TBFM)]]
+- [[TIME-BASED MANAGEMENT (TBM)|TIME-BASED MANAGEMENT (TBM)]]
+- [[TIMELINE GRAPHICAL USER INTERFACE (TGUI)|TIMELINE GRAPHICAL USER INTERFACE (TGUI)]]
+- [[TIS-B|TIS–B]]
+- [[TMI|TMI]]
+- [[TMPA|TMPA]]
+- [[TMU|TMU]]
+- [[TOD|TOD]]
+- [[TODA|TODA]]
+- [[TOI|TOI]]
+- [[TOP ALTITUDE|TOP ALTITUDE]]
+- [[TOP OF DESCENT (TOD)|TOP OF DESCENT (TOD)]]
+- [[TORA|TORA]]
+- [[TORCHING|TORCHING]]
+- [[TOS|TOS]]
+- [[TOTAL ESTIMATED ELAPSED TIME (ICAO)|TOTAL ESTIMATED ELAPSED TIME ICAO]]
+- [[TOUCH-AND-GO LANDING|TOUCH-AND-GO LANDING]]
+- [[TOUCH-AND-GO|TOUCH-AND-GO]]
+- [[TOUCHDOWN (ICAO)|TOUCHDOWN ICAO]]
+- [[TOUCHDOWN RVR|TOUCHDOWN RVR]]
+- [[TOUCHDOWN ZONE (ICAO)|TOUCHDOWN ZONE ICAO]]
+- [[TOUCHDOWN ZONE ELEVATION|TOUCHDOWN ZONE ELEVATION]]
+- [[TOUCHDOWN ZONE LIGHTING|TOUCHDOWN ZONE LIGHTING]]
+- [[TOUCHDOWN ZONE|TOUCHDOWN ZONE]]
+- [[TOUCHDOWN|TOUCHDOWN]]
+- [[TOWER EN ROUTE CONTROL SERVICE|TOWER EN ROUTE CONTROL SERVICE]]
+- [[TOWER TO TOWER|TOWER TO TOWER]]
+- [[TOWER|TOWER]]
+- [[TRACEABLE PRESSURE STANDARD|TRACEABLE PRESSURE STANDARD]]
+- [[TRACK (ICAO)|TRACK ICAO]]
+- [[TRACK OF INTEREST (TOI)|TRACK OF INTEREST (TOI)]]
+- [[TRACK OF INTEREST RESOLUTION|TRACK OF INTEREST RESOLUTION]]
+- [[TRACK|TRACK]]
+- [[TRAFFIC ADVISORIES|TRAFFIC ADVISORIES]]
+- [[TRAFFIC ALERT (aircraft call sign), TURN (left-right) IMMEDIATELY, (climb-descend) AND MAINTAIN (altitude)|TRAFFIC ALERT (aircraft call sign), TURN (left/right) IMMEDIATELY, (climb/descend) AND MAINTAIN (altitude).]]
+- [[TRAFFIC ALERT AND COLLISION AVOIDANCE SYSTEM (TCAS)|TRAFFIC ALERT AND COLLISION AVOIDANCE SYSTEM (TCAS)]]
+- [[TRAFFIC IN SIGHT|TRAFFIC IN SIGHT]]
+- [[TRAFFIC INFORMATION SERVICE-BROADCAST (TIS-B)|TRAFFIC INFORMATION SERVICE–BROADCAST (TIS–B)]]
+- [[TRAFFIC INFORMATION|TRAFFIC INFORMATION]]
+- [[TRAFFIC MANAGEMENT INITIATIVE (TMI)|TRAFFIC MANAGEMENT INITIATIVE (TMI)]]
+- [[TRAFFIC MANAGEMENT PROGRAM ALERT|TRAFFIC MANAGEMENT PROGRAM ALERT]]
+- [[TRAFFIC MANAGEMENT UNIT|TRAFFIC MANAGEMENT UNIT]]
+- [[TRAFFIC NO FACTOR|TRAFFIC NO FACTOR]]
+- [[TRAFFIC NO LONGER OBSERVED|TRAFFIC NO LONGER OBSERVED]]
+- [[TRAFFIC PATTERN|TRAFFIC PATTERN]]
+- [[TRAFFIC SITUATION DISPLAY (TSD)|TRAFFIC SITUATION DISPLAY (TSD)]]
+- [[TRAFFIC|TRAFFIC]]
+- [[TRAJECTORY MODELING|TRAJECTORY MODELING]]
+- [[TRAJECTORY OPTIONS SET (TOS)|TRAJECTORY OPTIONS SET (TOS)]]
+- [[TRAJECTORY-BASED OPERATIONS (TBO)|TRAJECTORY–BASED OPERATIONS (TBO)]]
+- [[TRAJECTORY|TRAJECTORY]]
+- [[TRANSFER OF CONTROL (ICAO)|TRANSFER OF CONTROL ICAO]]
+- [[TRANSFER OF CONTROL|TRANSFER OF CONTROL]]
+- [[TRANSFERRING CONTROLLER|TRANSFERRING CONTROLLER]]
+- [[TRANSFERRING FACILITY|TRANSFERRING FACILITY]]
+- [[TRANSFERRING UNIT-CONTROLLER (ICAO)|TRANSFERRING UNIT/CONTROLLER ICAO]]
+- [[TRANSITION POINT|TRANSITION POINT]]
+- [[TRANSITION|TRANSITION]]
+- [[TRANSITIONAL AIRSPACE|TRANSITIONAL AIRSPACE]]
+- [[TRANSITIONAL HAZARD AREA (THA)|TRANSITIONAL HAZARD AREA (THA)]]
+- [[TRANSMISSOMETER|TRANSMISSOMETER]]
+- [[TRANSMITTING IN THE BLIND|TRANSMITTING IN THE BLIND]]
+- [[TRANSPONDER (ICAO)|TRANSPONDER ICAO]]
+- [[TRANSPONDER CODES|TRANSPONDER CODES]]
+- [[TRANSPONDER OBSERVED|TRANSPONDER OBSERVED]]
+- [[TRANSPONDER|TRANSPONDER]]
+- [[TRIAL PLAN|TRIAL PLAN]]
+- [[TRSA|TRSA]]
+- [[TRUST|TRUST]]
+- [[TSAS|TSAS]]
+- [[TSD|TSD]]
+- [[TURBOJET AIRCRAFT|TURBOJET AIRCRAFT]]
+- [[TURBOPROP AIRCRAFT|TURBOPROP AIRCRAFT]]
+- [[TURBULENCE|TURBULENCE]]
+- [[TURN ANTICIPATION|TURN ANTICIPATION]]
+- [[TVOR|TVOR]]
+- [[TWO-WAY RADIO COMMUNICATIONS FAILURE|TWO-WAY RADIO COMMUNICATIONS FAILURE]]
+- [[UAM|UAM]]
+- [[UAP|UAP]]
+- [[UAS FACILITY MAP (UASFM)|UAS FACILITY MAP (UASFM)]]
+- [[UAS TEST SITE|UAS TEST SITE]]
+- [[UAS TRAFFIC MANAGEMENT (UTM)|UAS TRAFFIC MANAGEMENT (UTM)]]
+- [[UASFM|UASFM]]
+- [[UHF|UHF]]
+- [[ULTRAHIGH FREQUENCY (UHF)|ULTRAHIGH FREQUENCY (UHF)]]
+- [[ULTRALIGHT VEHICLE|ULTRALIGHT VEHICLE]]
+- [[UNABLE|UNABLE]]
+- [[UNASSOCIATED|UNASSOCIATED]]
+- [[UNCONTROLLED AIRSPACE|UNCONTROLLED AIRSPACE]]
+- [[UNDER THE HOOD|UNDER THE HOOD]]
+- [[UNFROZEN|UNFROZEN]]
+- [[UNICOM|UNICOM]]
+- [[UNIDENTIFIED ANOMALOUS PHENOMENA (UAP)|UNIDENTIFIED ANOMALOUS PHENOMENA (UAP)]]
+- [[UNMANNED AIRCRAFT (UA)|UNMANNED AIRCRAFT (UA)]]
+- [[UNMANNED AIRCRAFT SYSTEM (UAS)|UNMANNED AIRCRAFT SYSTEM (UAS)]]
+- [[UNPUBLISHED ROUTE|UNPUBLISHED ROUTE]]
+- [[UNRELIABLE (GPS-WAAS)|UNRELIABLE (GPS/WAAS)]]
+- [[UNSERVICEABLE (U-S)|UNSERVICEABLE (U/S)]]
+- [[UPWIND LEG|UPWIND LEG]]
+- [[URBAN AIR MOBILITY (UAM)|URBAN AIR MOBILITY (UAM)]]
+- [[URGENCY (ICAO)|URGENCY ICAO]]
+- [[URGENCY|URGENCY]]
+- [[USAFIB|USAFIB]]
+- [[UTM|UTM]]
+- [[VASI|VASI]]
+- [[VCOA|VCOA]]
+- [[VDP|VDP]]
+- [[VECTOR|VECTOR]]
+- [[VERIFY SPECIFIC DIRECTION OF TAKEOFF (OR TURNS AFTER TAKEOFF)|VERIFY SPECIFIC DIRECTION OF TAKEOFF (OR TURNS AFTER TAKEOFF)]]
+- [[VERIFY|VERIFY]]
+- [[VERTICAL SEPARATION|VERTICAL SEPARATION]]
+- [[VERTICAL TAKEOFF AND LANDING AIRCRAFT (VTOL)|VERTICAL TAKEOFF AND LANDING AIRCRAFT (VTOL)]]
+- [[VERTIPAD|VERTIPAD]]
+- [[VERTIPORT|VERTIPORT]]
+- [[VERY HIGH FREQUENCY (VHF)|VERY HIGH FREQUENCY (VHF)]]
+- [[VERY HIGH FREQUENCY OMNIDIRECTIONAL RANGE STATION|VERY HIGH FREQUENCY OMNIDIRECTIONAL RANGE STATION]]
+- [[VERY LOW FREQUENCY (VLF)|VERY LOW FREQUENCY (VLF)]]
+- [[VFR AIRCRAFT|VFR AIRCRAFT]]
+- [[VFR CONDITIONS|VFR CONDITIONS]]
+- [[VFR FLIGHT|VFR FLIGHT]]
+- [[VFR MILITARY TRAINING ROUTES (VR)|VFR MILITARY TRAINING ROUTES (VR)]]
+- [[VFR NOT RECOMMENDED|VFR NOT RECOMMENDED]]
+- [[VFR TERMINAL AREA CHARTS|VFR TERMINAL AREA CHARTS]]
+- [[VFR WAYPOINT|VFR WAYPOINT]]
+- [[VFR-ON-TOP|VFR-ON-TOP]]
+- [[VFR|VFR]]
+- [[VHF OMNIDIRECTIONAL RANGE-TACTICAL AIR NAVIGATION|VHF OMNIDIRECTIONAL RANGE/TACTICAL AIR NAVIGATION]]
+- [[VHF|VHF]]
+- [[VIDEO MAP|VIDEO MAP]]
+- [[VISIBILITY (ICAO)|VISIBILITY ICAO]]
+- [[VISIBILITY|VISIBILITY]]
+- [[VISUAL APPROACH (ICAO)|VISUAL APPROACH ICAO]]
+- [[VISUAL APPROACH SLOPE INDICATOR (VASI)|VISUAL APPROACH SLOPE INDICATOR (VASI)]]
+- [[VISUAL APPROACH|VISUAL APPROACH]]
+- [[VISUAL CLIMB OVER AIRPORT (VCOA)|VISUAL CLIMB OVER AIRPORT (VCOA)]]
+- [[VISUAL DESCENT POINT|VISUAL DESCENT POINT]]
+- [[VISUAL FLIGHT RULES|VISUAL FLIGHT RULES]]
+- [[VISUAL HOLDING|VISUAL HOLDING]]
+- [[VISUAL LINE OF SIGHT (VLOS)|VISUAL LINE OF SIGHT (VLOS)]]
+- [[VISUAL METEOROLOGICAL CONDITIONS|VISUAL METEOROLOGICAL CONDITIONS]]
+- [[VISUAL OBSERVER (VO)|VISUAL OBSERVER (VO)]]
+- [[VISUAL SEGMENT|VISUAL SEGMENT]]
+- [[VISUAL SEPARATION|VISUAL SEPARATION]]
+- [[VLF|VLF]]
+- [[VMC|VMC]]
+- [[VOICE SWITCHING AND CONTROL SYSTEM (VSCS)|VOICE SWITCHING AND CONTROL SYSTEM (VSCS)]]
+- [[VOR TEST SIGNAL|VOR TEST SIGNAL]]
+- [[VOR|VOR]]
+- [[VORTAC|VORTAC]]
+- [[VORTICES|VORTICES]]
+- [[VOT|VOT]]
+- [[VR|VR]]
+- [[VSCS|VSCS]]
+- [[VTOL AIRCRAFT|VTOL AIRCRAFT]]
+- [[WA|WA]]
+- [[WAAS|WAAS]]
+- [[WAKE TURBULENCE|WAKE TURBULENCE]]
+- [[WARNING AREA|WARNING AREA]]
+- [[WAYPOINT|WAYPOINT]]
+- [[WEATHER ADVISORY|WEATHER ADVISORY]]
+- [[WEATHER RADAR PRECIPITATION INTENSITY|WEATHER RADAR PRECIPITATION INTENSITY]]
+- [[WEATHER RECONNAISSANCE AREA (WRA)|WEATHER RECONNAISSANCE AREA (WRA)]]
+- [[WHEN ABLE|WHEN ABLE]]
+- [[WIDE-AREA AUGMENTATION SYSTEM (WAAS)|WIDE-AREA AUGMENTATION SYSTEM (WAAS)]]
+- [[WILCO|WILCO]]
+- [[WIND GRID DISPLAY|WIND GRID DISPLAY]]
+- [[WIND SHEAR ESCAPE|WIND SHEAR ESCAPE]]
+- [[WIND SHEAR|WIND SHEAR]]
+- [[WING TIP VORTICES|WING TIP VORTICES]]
+- [[WORDS TWICE|WORDS TWICE]]
+- [[WS|WS]]
+- [[WST|WST]]
+
+**Added (8)**
+
+- [[Enhanced Flight Vision System (EFVS)|Enhanced Flight Vision System (EFVS)]]
+- [[FINAL Guard Service|FINAL Guard Service]]
+- [[GLOBAL NAVIGATION SATELLITE SYSTEM Minimum En Route IFR Altitude (GNSS MEA)|GLOBAL NAVIGATION SATELLITE SYSTEM Minimum En Route IFR Altitude (GNSS MEA)]]
+- [[Ground Based Augmentation System (GBAS) Landing System (GLS)|Ground Based Augmentation System (GBAS) Landing System (GLS)]]
+- [[Ground Based Augmentation System (GBAS)|Ground Based Augmentation System (GBAS)]]
+- [[Protected Segment|Protected Segment]]
+- [[SURFACE AWARENESS INITIATIVE DISPLAY (SAID)|SURFACE AWARENESS INITIATIVE DISPLAY (SAID)]]
+- [[VFR RADAR SERVICE|VFR RADAR SERVICE]]
+
+**Removed (9)**
+
+- CONFLICT RESOLUTION
+- ENHANCED FLIGHT VISION SYSTEM (EFVS)
+- FINAL GUARD SERVICE
+- GLOBAL NAVIGATION SATELLITE SYSTEM MINIMUM EN ROUTE IFR ALTITUDE (GNSS MEA)
+- GROUND BASED AUGMENTATION SYSTEM (GBAS) LANDING SYSTEM (GLS)
+- GROUND BASED AUGMENTATION SYSTEM (GBAS)
+- OUTER AREA (associated with Class C airspace)
+- PROTECTED SEGMENT
+- TERMINAL VFR RADAR SERVICE

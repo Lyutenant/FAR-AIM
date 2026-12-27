@@ -4,9 +4,9 @@ type: "glossary"
 term: "CWT"
 letter: "C"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:89e2205dc15e4660f477133a904ea5cca23d0718cb958d839014998b11c08089"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:12e335db776c1426bb9573ff2b8805d76601df4cdc1ade56e5436ad6d4753b89"
 generated: true
 title: "CWT"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # CWT
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html#CWT)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html#pcg-cwt)
 
 ## Official Text
 
-CWT-
+CWT–
 
 ## See Also
 

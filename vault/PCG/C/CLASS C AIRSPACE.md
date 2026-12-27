@@ -4,9 +4,9 @@ type: "glossary"
 term: "CLASS C AIRSPACE"
 letter: "C"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:2dfffd00a0d1b02c2e632fd83667261f46f853fb54dc968f5a8956bbee02f04b"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:6944d8216e8951e8767aec5b7547519b89407c35bababb3f32fae70a686d77c1"
 generated: true
 title: "CLASS C AIRSPACE"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # CLASS C AIRSPACE
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html#CLASS_C_AIRSPACE)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html#pcg-class-c-airspace)
 
 ## Official Text
 
-CLASS C AIRSPACE-
+CLASS C AIRSPACE–
 
 ## See Also
 

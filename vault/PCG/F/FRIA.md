@@ -4,9 +4,9 @@ type: "glossary"
 term: "FRIA"
 letter: "F"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:9829ec7be6dd4402f88353f006017ee8bc38b372f257979a18beaeb2fd80c7ef"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:43926fb24c7b75a9a16e6e5140523c1bdf063be55c0890c99569ddfbfe9ee8d6"
 generated: true
 title: "FRIA"
 tags:
@@ -18,12 +18,12 @@ cssclasses:
 # FRIA
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-f.html#FRIA)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-f.html#pcg-fria)
 
 ## Official Text
 
-FRIA-
+FRIA–
 
 ## See Also
 
-- [[FAA-RECOGNIZED IDENTIFICATION AREA (FRIA)|FAA-RECOGNIZED IDENTIFICATION AREA (FRIA)]]
+- [[FAA-RECOGNIZED IDENTIFICATION AREA (FRIA)|FAA–RECOGNIZED IDENTIFICATION AREA (FRIA)]]

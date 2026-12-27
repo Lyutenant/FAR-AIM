@@ -4,9 +4,9 @@ type: "glossary"
 term: "SIGMET"
 letter: "S"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:4c062b811ee6277fa3afacbe00187d71cc51e29bb3eaff17e0dc2e21a3cd2afb"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:9925a8891256ef4bc01f1dc3691c41493820502b8ce7eac52719fb79f49aabec"
 generated: true
 title: "SIGMET"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # SIGMET
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-s.html#SIGMET)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-s.html#pcg-sigmet)
 
 ## Official Text
 
-SIGMET- A weather advisory issued concerning weather significant to the safety of all aircraft. SIGMET advisories cover severe and extreme turbulence, severe icing, and widespread dust or sandstorms that reduce visibility to less than 3 miles.
+SIGMET– A weather advisory issued concerning weather significant to the safety of all aircraft. SIGMET advisories cover severe and extreme turbulence, severe icing, and widespread dust or sandstorms that reduce visibility to less than 3 miles.
 
 ## See Also
 

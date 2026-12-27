@@ -4,9 +4,9 @@ type: "glossary"
 term: "CRITICAL ENGINE"
 letter: "C"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:abb0342c99f107a01bd42a958e5a7f6f6e533292a4c2fead7d3b30db2576aec1"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:05f2506712fdc78a5bd7b9563ed73c7961a4077c5742a4b9c498c5621b182e56"
 generated: true
 title: "CRITICAL ENGINE"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # CRITICAL ENGINE
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html#CRITICAL_ENGINE)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html#pcg-critical-engine)
 
 ## Official Text
 
-CRITICAL ENGINE- The engine which, upon failure, would most adversely affect the performance or handling qualities of an aircraft.
+CRITICAL ENGINE– The engine which, upon failure, would most adversely affect the performance or handling qualities of an aircraft.

@@ -4,9 +4,9 @@ type: "glossary"
 term: "NATIONAL SEARCH AND RESCUE PLAN"
 letter: "N"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:58b50baed832892dc5d7c1747ef7c66ed90eba534552e8261659281d5bddb016"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:6eb3a20613b840f2f45c4226e0f117a3399d63d6c2a9626c3e436d61e70f788c"
 generated: true
 title: "NATIONAL SEARCH AND RESCUE PLAN"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # NATIONAL SEARCH AND RESCUE PLAN
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-n.html#NATIONAL_SEARCH_AND_RESCUE_PLAN)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-n.html#pcg-national-search-and-rescue-plan)
 
 ## Official Text
 
-NATIONAL SEARCH AND RESCUE PLAN- An interagency agreement which provides for the effective utilization of all available facilities in all types of search and rescue missions.
+NATIONAL SEARCH AND RESCUE PLAN– An interagency agreement which provides for the effective utilization of all available facilities in all types of search and rescue missions.

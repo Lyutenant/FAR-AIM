@@ -4,9 +4,9 @@ type: "glossary"
 term: "RADAR ROUTE"
 letter: "R"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:835a9a479d767fea709869759cd6f1b5c0335b83b7f288f249cc21c308c362f8"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:19d19a710a33f82227469fb50ac80aa52ef32346b519984a4a1ab74064d4f035"
 generated: true
 title: "RADAR ROUTE"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # RADAR ROUTE
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#RADAR_ROUTE)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#pcg-radar-route)
 
 ## Official Text
 
-RADAR ROUTE- A flight path or route over which an aircraft is vectored. Navigational guidance and altitude assignments are provided by ATC.
+RADAR ROUTE– A flight path or route over which an aircraft is vectored. Navigational guidance and altitude assignments are provided by ATC.
 
 ## See Also
 

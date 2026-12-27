@@ -4,9 +4,9 @@ type: "glossary"
 term: "IFR"
 letter: "I"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:b901b68842310373e838433454a41505f85c7dc24d874dc81ef96c16d100a6bd"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:9b251aaca6dc9891b6bdb26c5ee07702162c146bc1fee69bc1bb9086c632fe85"
 generated: true
 title: "IFR"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # IFR
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-i.html#IFR)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-i.html#pcg-ifr)
 
 ## Official Text
 
-IFR-
+IFR–
 
 ## See Also
 

@@ -4,9 +4,9 @@ type: "glossary"
 term: "CONTINENTAL UNITED STATES"
 letter: "C"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:99203f2deea8486fc34f906a2aef05ecd7ef1875058eff636e9a3e8d73162d8b"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:a6c67829eca27d72944ecb5be144f715f73ade9531a5e0f093ba18e4e495629d"
 generated: true
 title: "CONTINENTAL UNITED STATES"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # CONTINENTAL UNITED STATES
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html#CONTINENTAL_UNITED_STATES)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html#pcg-continental-united-states)
 
 ## Official Text
 
-CONTINENTAL UNITED STATES- The 49 States located on the continent of North America and the District of Columbia.
+CONTINENTAL UNITED STATES– The 49 States located on the continent of North America and the District of Columbia.

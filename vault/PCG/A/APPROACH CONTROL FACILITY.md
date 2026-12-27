@@ -4,9 +4,9 @@ type: "glossary"
 term: "APPROACH CONTROL FACILITY"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:99eba84b2e907b71e9e7ed0060e328a3d18e63044b3cc638cebd3da01848f146"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:d092553caeb84aba27fcd29fd639e9a9c1b6f0bfa3a677c6d5ff15d414d29c65"
 generated: true
 title: "APPROACH CONTROL FACILITY"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # APPROACH CONTROL FACILITY
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#APPROACH_CONTROL_FACILITY)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-approach-control-facility)
 
 ## Official Text
 
-APPROACH CONTROL FACILITY- A terminal ATC facility that provides approach control service in a terminal area.
+APPROACH CONTROL FACILITY– A terminal ATC facility that provides approach control service in a terminal area.
 
 ## See Also
 

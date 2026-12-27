@@ -4,9 +4,9 @@ type: "glossary"
 term: "POSITION REPORT"
 letter: "P"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:162759dec19021b0ab6ad17ab9c9205b4634ddd0495f14f10471d7ba273446a8"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:6aa27e64372ac196f5696f7ad18b61913873b07d6c5250f13412124ab71df60d"
 generated: true
 title: "POSITION REPORT"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # POSITION REPORT
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-p.html#POSITION_REPORT)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-p.html#pcg-position-report)
 
 ## Official Text
 
-POSITION REPORT- A report over a known location as transmitted by an aircraft to ATC.
+POSITION REPORT– A report over a known location as transmitted by an aircraft to ATC.
 
 ## References
 

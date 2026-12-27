@@ -4,9 +4,9 @@ type: "glossary"
 term: "IF"
 letter: "I"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:6c8ba7d28a58840cc83fc00eaa0252973c6cd291e22000ab9b47cae8a40f90a3"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:624553efe63eb4de199a38ac2be7d1da3c741412736c5a77fea043ce75097201"
 generated: true
 title: "IF"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # IF
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-i.html#IF)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-i.html#pcg-if)
 
 ## Official Text
 
-IF-
+IF–
 
 ## See Also
 

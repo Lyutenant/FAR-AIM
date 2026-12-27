@@ -4,9 +4,9 @@ type: "glossary"
 term: "WHEN ABLE"
 letter: "W"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:1f6f5f3895fe56917a5b8e340c742154c959c2fe0c609b4389bdbf4d55801a20"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:359b0b3c1a4c74ab8d1f4828dd16fc0b9ea3622225432aba89ca243750361ac6"
 generated: true
 title: "WHEN ABLE"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # WHEN ABLE
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-w.html#WHEN_ABLE)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-w.html#pcg-when-able)
 
 ## Official Text
 
-WHEN ABLE-
+WHEN ABLE–
 
 - **a.** In conjunction with ATC instructions, gives the pilot the latitude to delay compliance until a condition or event has been reconciled. Unlike “pilot discretion,” when instructions are prefaced “when able,” the pilot is expected to seek the first opportunity to comply.
 

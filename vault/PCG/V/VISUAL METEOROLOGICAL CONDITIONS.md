@@ -4,9 +4,9 @@ type: "glossary"
 term: "VISUAL METEOROLOGICAL CONDITIONS"
 letter: "V"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:7b8e220ebf2f649c1d743158270cdc5af527b63289f60f69f2ab30869c50bf57"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:07ecd804bb48715de0371a1626448ca8dd89062659f8fac49e64ff16375bf80b"
 generated: true
 title: "VISUAL METEOROLOGICAL CONDITIONS"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # VISUAL METEOROLOGICAL CONDITIONS
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-v.html#VISUAL_METEOROLOGICAL_CONDITIONS)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-v.html#pcg-visual-meteorological-conditions)
 
 ## Official Text
 
-VISUAL METEOROLOGICAL CONDITIONS- Meteorological conditions expressed in terms of visibility, distance from cloud, and ceiling equal to or better than specified minima.
+VISUAL METEOROLOGICAL CONDITIONS– Meteorological conditions expressed in terms of visibility, distance from cloud, and ceiling equal to or better than specified minima.
 
 ## See Also
 

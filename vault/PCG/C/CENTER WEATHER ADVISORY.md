@@ -4,9 +4,9 @@ type: "glossary"
 term: "CENTER WEATHER ADVISORY"
 letter: "C"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:da3c0eadd357967cf8200e51d4dd417fe2cc6a3f73e7f14598fc805c47246879"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:4eb242b60b0ad7a97defecd6a393d584f4867539ffc5d214c3d8b2f7c353ec9e"
 generated: true
 title: "CENTER WEATHER ADVISORY"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # CENTER WEATHER ADVISORY
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html#CENTER_WEATHER_ADVISORY)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html#pcg-center-weather-advisory)
 
 ## Official Text
 
-CENTER WEATHER ADVISORY- An unscheduled weather advisory issued by Center Weather Service Unit meteorologists for ATC use to alert pilots of existing or anticipated adverse weather conditions within the next 2 hours. A CWA may modify or redefine a SIGMET.
+CENTER WEATHER ADVISORY– An unscheduled weather advisory issued by Center Weather Service Unit meteorologists for ATC use to alert pilots of existing or anticipated adverse weather conditions within the next 2 hours. A CWA may modify or redefine a SIGMET.
 
 ## See Also
 

@@ -5,9 +5,9 @@ citation: "AIM Chapter 7, Section 7"
 chapter: 7
 section: 7
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:e667fc8f2c6d0567e43da4978950f34eda3e8e4a7da35d11848430b02286c11a"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:7258c2bd0312754ae6c84b6312446827f9b8b17f545654a0e204765b4d411473"
 generated: true
 title: "Safety, Accident, and Hazard Reports"
 aliases:
@@ -21,7 +21,7 @@ cssclasses:
 # AIM Chapter 7, Section 7 — Safety, Accident, and Hazard Reports
 
 > [!info] Source
-> FAA Aeronautical Information Manual, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_7.html)
+> FAA Aeronautical Information Manual, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_7.html)
 
 ## Paragraphs
 

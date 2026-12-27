@@ -4,9 +4,9 @@ type: "glossary"
 term: "REPORTING POINT [ICAO]"
 letter: "R"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:17a589e42f865a47476544eb70ea07cac9dc930a62aafa03100301e92a53a248"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:3fded74c9b1dadbdc703d53a43fccc81402302fa65fab2a7cfdeca0b232ba54c"
 generated: true
 title: "REPORTING POINT [ICAO]"
 aliases:
@@ -20,8 +20,8 @@ cssclasses:
 # REPORTING POINT \[ICAO]
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#REPORTING_POINT)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#pcg-reporting-point-icao)
 
 ## Official Text
 
-REPORTING POINT \[ICAO]- A specified geographical location in relation to which the position of an aircraft can be reported.
+REPORTING POINT \[ICAO]– A specified geographical location in relation to which the position of an aircraft can be reported.

@@ -4,9 +4,9 @@ type: "aim_chapter"
 citation: "AIM Chapter 10"
 chapter: 10
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:5966ad5d22869e4dd5f9288eab061711ddd0219128722835f86df949b4f1a30c"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:de71411e21705146541754cddce5bd346eabda9e9581f8c1ac264b7e183a914f"
 generated: true
 title: "Helicopter Operations"
 aliases:
@@ -18,7 +18,7 @@ tags:
 # AIM Chapter 10 — Helicopter Operations
 
 > [!info] Source
-> FAA Aeronautical Information Manual, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap_10.html)
+> FAA Aeronautical Information Manual, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap_10.html)
 
 ## Contents
 

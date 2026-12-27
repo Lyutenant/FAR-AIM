@@ -4,9 +4,9 @@ type: "glossary"
 term: "COA"
 letter: "C"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:a8d6cd0fcbf19bf78f62b41063edb4fa92df56e0cf7bab6554cc5a6072971e16"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:bc533a33fcae5aee846146d2250f07a76ea22374410ccbfbd4b9ce9a3e64adea"
 generated: true
 title: "COA"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # COA
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html#COA)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html#pcg-coa)
 
 ## Official Text
 
-COA-
+COA–
 
 ## See Also
 

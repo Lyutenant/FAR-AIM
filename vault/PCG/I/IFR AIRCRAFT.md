@@ -4,9 +4,9 @@ type: "glossary"
 term: "IFR AIRCRAFT"
 letter: "I"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:01f2d5e4442280f2657db036241b104ddcfc906c0402e2620e4cd1b9846fe507"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:a860fec0f2e5ff6b2203a78353ef712f22c77eb18e9f986c152b758a45546961"
 generated: true
 title: "IFR AIRCRAFT"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # IFR AIRCRAFT
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-i.html#IFR_AIRCRAFT)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-i.html#pcg-ifr-aircraft)
 
 ## Official Text
 
-IFR AIRCRAFT- An aircraft conducting flight in accordance with instrument flight rules.
+IFR AIRCRAFT– An aircraft conducting flight in accordance with instrument flight rules.

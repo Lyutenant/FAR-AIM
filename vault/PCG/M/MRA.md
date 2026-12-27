@@ -4,9 +4,9 @@ type: "glossary"
 term: "MRA"
 letter: "M"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:3422204cc3c2941303cae21946fcfae32af52090f93d0fd20086ee15d08a9779"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:cc7b96c9963d176a0dd1d8e0d95fba4095d5e53206aefcde64c38df1860eac79"
 generated: true
 title: "MRA"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # MRA
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-m.html#MRA)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-m.html#pcg-mra)
 
 ## Official Text
 
-MRA-
+MRA–
 
 ## See Also
 

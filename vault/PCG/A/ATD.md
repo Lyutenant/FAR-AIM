@@ -4,9 +4,9 @@ type: "glossary"
 term: "ATD"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:4c156f304f3ba6c733bf6550b92cb157943578ac3fafdf5e07e76fad1ceef646"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:7d285cf47d9d9c9f670ca162780216fe63c7f230683118e1c491278958e25671"
 generated: true
 title: "ATD"
 tags:
@@ -18,12 +18,12 @@ cssclasses:
 # ATD
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#ATD)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-atd)
 
 ## Official Text
 
-ATD-
+ATD–
 
 ## See Also
 
-- [[ALONG-TRACK DISTANCE (ATD)|ALONG-TRACK DISTANCE (ATD)]]
+- [[ALONG-TRACK DISTANCE (ATD)|ALONG–TRACK DISTANCE (ATD)]]

@@ -4,9 +4,9 @@ type: "glossary"
 term: "OVERLYING CENTER"
 letter: "O"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:b680da9c97083636ebcc1b52b7599dbfd3d2889b6924eb656b9023f1c5435940"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:5db637db2cc343f7edfe52ec30adab412f9ba13c3c748ed772c9a21235bfd33a"
 generated: true
 title: "OVERLYING CENTER"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # OVERLYING CENTER
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-o.html#OVERLYING_CENTER)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-o.html#pcg-overlying-center)
 
 ## Official Text
 
-OVERLYING CENTER- The ARTCC facility that is responsible for arrival/departure operations at a specific terminal.
+OVERLYING CENTER– The ARTCC facility that is responsible for arrival/departure operations at a specific terminal.

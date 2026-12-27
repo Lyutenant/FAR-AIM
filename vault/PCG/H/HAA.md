@@ -4,9 +4,9 @@ type: "glossary"
 term: "HAA"
 letter: "H"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:f1619e169329914c3c163da51b0b773c5088c1e058db8f04b35a3d60b93905e5"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:c8a28090b5fccad781f551c043a819e898803ac1bdce8bca1db15f5727e0a529"
 generated: true
 title: "HAA"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # HAA
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-h.html#HAA)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-h.html#pcg-haa)
 
 ## Official Text
 
-HAA-
+HAA–
 
 ## See Also
 

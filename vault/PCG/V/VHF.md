@@ -4,9 +4,9 @@ type: "glossary"
 term: "VHF"
 letter: "V"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:e9db1b00036f03898ffc3e698bf61c54c926e44e1955e3969affbecfd77bb031"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:af7e9db92bbdf877e87efdfb93c42c422702c3b771f9f512e6b44467cc130e7e"
 generated: true
 title: "VHF"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # VHF
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-v.html#VHF)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-v.html#pcg-vhf)
 
 ## Official Text
 
-VHF-
+VHF–
 
 ## See Also
 

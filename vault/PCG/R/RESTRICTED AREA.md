@@ -4,9 +4,9 @@ type: "glossary"
 term: "RESTRICTED AREA"
 letter: "R"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:b2f2792cfec4c51c355de76ec1bcc8a9e5b2ccc3ae0f5acb4d25804a5f7edd00"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:c7e0d5fdf49e95e40b66638fb723a0b8953bab4e29442f7af9ebe28065f7c6a4"
 generated: true
 title: "RESTRICTED AREA"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # RESTRICTED AREA
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#RESTRICTED_AREA)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#pcg-restricted-area)
 
 ## Official Text
 
-RESTRICTED AREA-
+RESTRICTED AREA–
 
 ## See Also
 

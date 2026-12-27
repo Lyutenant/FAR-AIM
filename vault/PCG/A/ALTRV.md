@@ -4,9 +4,9 @@ type: "glossary"
 term: "ALTRV"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:9b5d0b1fa7f6d20186f1f1f7702b2a8714e08928d7d2dc10631f02447700bc80"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:05002849b2e063c87cf24a4871af8d5579c05e55b8c1593fb75e14009736fb74"
 generated: true
 title: "ALTRV"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # ALTRV
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#ALTRV)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-altrv)
 
 ## Official Text
 
-ALTRV-
+ALTRV–
 
 ## See Also
 

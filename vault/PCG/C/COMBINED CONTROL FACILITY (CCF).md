@@ -4,9 +4,9 @@ type: "glossary"
 term: "COMBINED CONTROL FACILITY (CCF)"
 letter: "C"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:aa296d00f0c163c722090032ce74b8a91aeb6286911fab8d0a7e5dbeb5fd4503"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:b150b76ce88033fa2d9e4354ad826f95306835b73caf471c0229d08f25eda186"
 generated: true
 title: "COMBINED CONTROL FACILITY (CCF)"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # COMBINED CONTROL FACILITY (CCF)
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html#COMBINED_CONTROL_FACILITY_CCF)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html#pcg-combined-control-facility-ccf)
 
 ## Official Text
 
-COMBINED CONTROL FACILITY (CCF)- An air traffic facility that combines the functions of an ARTCC and a radar approach control facility.
+COMBINED CONTROL FACILITY (CCF)– – An air traffic facility that combines the functions of an ARTCC and a radar approach control facility.
 
 ## See Also
 

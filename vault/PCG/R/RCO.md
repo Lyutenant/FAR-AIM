@@ -4,9 +4,9 @@ type: "glossary"
 term: "RCO"
 letter: "R"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:e07753d5ca50c435c9d8f392519ca0a5f10b0177f45c6b08478570d311a7e885"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:da70c21c6cbdfa6f506681f051769161a60b816d80c95a3a33afb9a6130af95f"
 generated: true
 title: "RCO"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # RCO
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#RCO)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#pcg-rco)
 
 ## Official Text
 
-RCO-
+RCO–
 
 ## See Also
 

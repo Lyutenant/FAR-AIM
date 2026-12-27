@@ -4,9 +4,9 @@ type: "glossary"
 term: "VTOL AIRCRAFT"
 letter: "V"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:c83571a891cdbf045e619c9338b34597b0f0d3551ca0dc371f82a04404afe789"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:43c86cd60753b290288e1e7febe8393441c0be99cead7938dfa554a7aaca845c"
 generated: true
 title: "VTOL AIRCRAFT"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # VTOL AIRCRAFT
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-v.html#VTOL_AIRCRAFT)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-v.html#pcg-vtol-aircraft)
 
 ## Official Text
 
-VTOL AIRCRAFT-
+VTOL AIRCRAFT–
 
 ## See Also
 

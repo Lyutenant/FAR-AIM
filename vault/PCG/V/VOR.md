@@ -4,9 +4,9 @@ type: "glossary"
 term: "VOR"
 letter: "V"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:93491da4c86e6a5ff5afd5181ee638f11a65510a1b3f297ccec7f7e73c235fc9"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:8d568ae1b704a991bad5e49d289fc26dbcec35b9f49421f8cac19ea53e9b688c"
 generated: true
 title: "VOR"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # VOR
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-v.html#VOR)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-v.html#pcg-vor)
 
 ## Official Text
 
-VOR- A ground‐based electronic navigation aid transmitting very high frequency navigation signals, 360 degrees in azimuth, oriented from magnetic north. Used as the basis for navigation in the National Airspace System. The VOR periodically identifies itself by Morse Code and may have an additional voice identification feature. Voice features may be used by ATC or FSS for transmitting instructions/information to pilots.
+VOR– A ground-based electronic navigation aid transmitting very high frequency navigation signals, 360 degrees in azimuth, oriented from magnetic north. Used as the basis for navigation in the National Airspace System. The VOR periodically identifies itself by Morse Code and may have an additional voice identification feature. Voice features may be used by ATC or FSS for transmitting instructions/information to pilots.
 
 ## See Also
 

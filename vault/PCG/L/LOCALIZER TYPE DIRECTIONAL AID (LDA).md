@@ -4,9 +4,9 @@ type: "glossary"
 term: "LOCALIZER TYPE DIRECTIONAL AID (LDA)"
 letter: "L"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:aac98a4fc4118aca2e00ea93f9ecfcb0a8a5fe56817959fe277fc49aaa1f8b1d"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:f17ca34fe4bef0afdb3e25c5de9208ec11509b709c279b7af9f3689400dc3be2"
 generated: true
 title: "LOCALIZER TYPE DIRECTIONAL AID (LDA)"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # LOCALIZER TYPE DIRECTIONAL AID (LDA)
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-l.html#LOCALIZER_TYPE_DIRECTIONAL_AID_LDA)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-l.html#pcg-localizer-type-directional-aid-lda)
 
 ## Official Text
 
-LOCALIZER TYPE DIRECTIONAL AID (LDA)- A localizer with an angular offset that exceeds 3° of the runway alignment, used for nonprecision instrument approaches with utility and accuracy comparable to a localizer, but which are not part of a complete ILS.
+LOCALIZER TYPE DIRECTIONAL AID (LDA)– A localizer with an angular offset that exceeds 3° of the runway alignment, used for nonprecision instrument approaches with utility and accuracy comparable to a localizer, but which are not part of a complete ILS.
 
 ## References
 

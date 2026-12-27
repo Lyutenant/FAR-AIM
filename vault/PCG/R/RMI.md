@@ -4,9 +4,9 @@ type: "glossary"
 term: "RMI"
 letter: "R"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:697b239608c631fe85a47527246e63abf1b29ab5e01cc6e7a0b024ad976fb66d"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:165fead57a8b983924fc19857795d9d2c79c82cdd1f93518e1a54bb36fc65d9d"
 generated: true
 title: "RMI"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # RMI
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#RMI)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#pcg-rmi)
 
 ## Official Text
 
-RMI-
+RMI–
 
 ## See Also
 

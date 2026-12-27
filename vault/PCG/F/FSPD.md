@@ -4,9 +4,9 @@ type: "glossary"
 term: "FSPD"
 letter: "F"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:78a39f43f8d438373a831cdc85e3f55a59aacb9cfe99a416f85ad2259e2fbea8"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:5c2a533aba2df5d71279e8735db6f66c8b556729f8ba3cff658b3ac6884cb9d3"
 generated: true
 title: "FSPD"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # FSPD
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-f.html#FSPD)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-f.html#pcg-fspd)
 
 ## Official Text
 
-FSPD-
+FSPD–
 
 ## See Also
 

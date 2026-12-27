@@ -4,9 +4,9 @@ type: "glossary"
 term: "UPWIND LEG"
 letter: "U"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:0854ad04db871f43bef0de045f28253dc697ebd4eeb49f7210cca9ef8354afd1"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:60bc2ce3d7bdfeb82dba76c3e6ddea49e2209fbf7a5f8b336227fe90cb0d79ed"
 generated: true
 title: "UPWIND LEG"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # UPWIND LEG
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-u.html#UPWIND_LEG)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-u.html#pcg-upwind-leg)
 
 ## Official Text
 
-UPWIND LEG-
+UPWIND LEG–
 
 ## See Also
 

@@ -4,9 +4,9 @@ type: "glossary"
 term: "BLIND ZONE"
 letter: "B"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:201c0ea1e84f43fd7524bd2b43c8b32f2d696773b2da14586851b57fe8904779"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:113a3de2c105e309f502076670c98782fe1149b4efd968fafeecc43d0f18d1f8"
 generated: true
 title: "BLIND ZONE"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # BLIND ZONE
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-b.html#BLIND_ZONE)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-b.html#pcg-blind-zone)
 
 ## Official Text
 
-BLIND ZONE-
+BLIND ZONE–
 
 ## See Also
 

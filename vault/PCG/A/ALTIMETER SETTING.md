@@ -4,9 +4,9 @@ type: "glossary"
 term: "ALTIMETER SETTING"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:1a0c1b60f602f3cc360ebb70a39dd9fadd66a6a1e5c8abf4d9e8c88e08c0e6c8"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:c0550a29808f57df7105bff79c5c9bba193839d96d1b2e71041c355a32dd1cca"
 generated: true
 title: "ALTIMETER SETTING"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # ALTIMETER SETTING
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#ALTIMETER_SETTING)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-altimeter-setting)
 
 ## Official Text
 
-ALTIMETER SETTING- The barometric pressure reading used to adjust a pressure altimeter for variations in existing atmospheric pressure or to the standard altimeter setting (29.92).
+ALTIMETER SETTING– The barometric pressure reading used to adjust a pressure altimeter for variations in existing atmospheric pressure or to the standard altimeter setting (29.92).
 
 ## References
 

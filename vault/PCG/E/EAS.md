@@ -4,9 +4,9 @@ type: "glossary"
 term: "EAS"
 letter: "E"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:fdf00e178d836a61323c31730cc2e3d40f5e8813d377f651a08b279f53d5ac80"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:d6f1baf87c909eb87cae8b42cd3f0d113775999d580ad032a2f1d76e1bee02a3"
 generated: true
 title: "EAS"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # EAS
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-e.html#EAS)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-e.html#pcg-eas)
 
 ## Official Text
 
-EAS-
+EAS–
 
 ## See Also
 

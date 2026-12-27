@@ -4,9 +4,9 @@ type: "glossary"
 term: "ADAPTED ROUTES"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:a84ff2e5c0141eaf280ed594e7f83e099ac3be9567dbe00c8dbc64fa61ec0056"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:bc7d8ae5647a65ce5359877cf0fd1e1be6160fa42fa53902a3d826af19b61b5d"
 generated: true
 title: "ADAPTED ROUTES"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # ADAPTED ROUTES
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#ADAPTED_ROUTES)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-adapted-routes)
 
 ## Official Text
 
-ADAPTED ROUTES- Departure and/or arrival routes that are adapted in ARTCC ERAM computers to accomplish inter/intrafacility controller coordination and to ensure that flight data is posted at the proper control positions. Adapted routes are automatically applied to flight plans where appropriate. When the workload or traffic situation permits, controllers may provide radar vectors or assign requested routes to minimize circuitous routing. Adapted routes are usually confined to one ARTCC's area and are referred to by the following names or abbreviations:
+ADAPTED ROUTES– Departure and/or arrival routes that are adapted in ARTCC ERAM computers to accomplish inter/intrafacility controller coordination and to ensure that flight data is posted at the proper control positions. Adapted routes are automatically applied to flight plans where appropriate. When the workload or traffic situation permits, controllers may provide radar vectors or assign requested routes to minimize circuitous routing. Adapted routes are usually confined to one ARTCC's area and are referred to by the following names or abbreviations:
 
 - **a.** Adapted Arrival Route (AAR). A specific arrival route from an appropriate en route point to an airport or terminal area. A Standard Terminal Arrival (STAR) and/or a partial Preferred IFR Route may be included in an AAR.
 

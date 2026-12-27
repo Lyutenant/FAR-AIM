@@ -4,9 +4,9 @@ type: "glossary"
 term: "CONSOLAN"
 letter: "C"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:ffe7d6d855f3f108b9e35a67cd252c615700c9648fbee259e3a00505052333c8"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:2dda43cb95ebb8fb798d7917c91f832b6c027e6a5477e42c5c258fe7a2510a12"
 generated: true
 title: "CONSOLAN"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # CONSOLAN
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html#CONSOLAN)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html#pcg-consolan)
 
 ## Official Text
 
-CONSOLAN- A low frequency, long‐distance NAVAID used principally for transoceanic navigations.
+CONSOLAN– A low frequency, long-distance NAVAID used principally for transoceanic navigations.

@@ -4,9 +4,9 @@ type: "glossary"
 term: "POLAR TRACK STRUCTURE"
 letter: "P"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:de80801aef89ebae3b5d0ad42dd054230f855efff59ece5547631d548d994d9c"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:15bcb21d6dc68e793f650aec9648fc11e7580fa86f8e72af7c998c66a7700de5"
 generated: true
 title: "POLAR TRACK STRUCTURE"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # POLAR TRACK STRUCTURE
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-p.html#POLAR_TRACK_STRUCTURE)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-p.html#pcg-polar-track-structure)
 
 ## Official Text
 
-POLAR TRACK STRUCTURE- A system of organized routes between Iceland and Alaska which overlie Canadian MNPS Airspace.
+POLAR TRACK STRUCTURE– A system of organized routes between Iceland and Alaska which overlie Canadian MNPS Airspace.

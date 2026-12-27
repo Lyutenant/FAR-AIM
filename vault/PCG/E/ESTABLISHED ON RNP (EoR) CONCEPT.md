@@ -4,8 +4,8 @@ type: "glossary"
 term: "ESTABLISHED ON RNP (EoR) CONCEPT"
 letter: "E"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
+effective_date: "2026-12-24"
+change: 0
 canonical_hash: "sha256:bb096bb2875ed54240c77e97d145895feed595cb2ebc17f7b24e55d9e33c2297"
 generated: true
 title: "ESTABLISHED ON RNP (EoR) CONCEPT"
@@ -18,7 +18,7 @@ cssclasses:
 # ESTABLISHED ON RNP (EoR) CONCEPT
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-e.html)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-e.html#pcg-established-on-rnp-eor-concept)
 
 ## Official Text
 

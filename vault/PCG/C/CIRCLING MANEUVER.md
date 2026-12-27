@@ -4,9 +4,9 @@ type: "glossary"
 term: "CIRCLING MANEUVER"
 letter: "C"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:e960a2de2d439eb1b3c1d9defdacccc1bf5d257c0a67e2d5ff5a11bf09e1aa0c"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:a6f29f278bbbf7678f0eb9fead96ddcc1bb19c0231804e07deae8e7fe4dbff6f"
 generated: true
 title: "CIRCLING MANEUVER"
 tags:
@@ -18,12 +18,12 @@ cssclasses:
 # CIRCLING MANEUVER
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html#CIRCLING_MANEUVER)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html#pcg-circling-maneuver)
 
 ## Official Text
 
-CIRCLING MANEUVER-
+CIRCLING MANEUVER–
 
 ## See Also
 
-- [[CIRCLE-TO-LAND MANEUVER|CIRCLE‐TO‐LAND MANEUVER]]
+- [[CIRCLE-TO-LAND MANEUVER|CIRCLE-TO-LAND MANEUVER]]

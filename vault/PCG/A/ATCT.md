@@ -4,9 +4,9 @@ type: "glossary"
 term: "ATCT"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:97a0e52babd419791d379923f2627b9015d4387d99875c1ce69cc8972fd12d53"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:4a332ec684e92abbabf99721c65440ff7156cc23911a094510427fb61fe98550"
 generated: true
 title: "ATCT"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # ATCT
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#ATCT)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-atct)
 
 ## Official Text
 
-ATCT-
+ATCT–
 
 ## See Also
 

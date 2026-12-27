@@ -4,9 +4,9 @@ type: "glossary"
 term: "PBCT"
 letter: "P"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:37578b55011eaa0475f42bcb591aa3673990da5dd2160cb67da1f150be4d453a"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:a4391328988b1a4de650287b5eb3b1ebeed9bf2a19a5cd6e2dc31d2c507b993f"
 generated: true
 title: "PBCT"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # PBCT
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-p.html#PBCT)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-p.html#pcg-pbct)
 
 ## Official Text
 
-PBCT-
+PBCT–
 
 ## See Also
 

@@ -4,9 +4,9 @@ type: "glossary"
 term: "STAGING/QUEUING"
 letter: "S"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:8dd31b4c680dc0ed9779a847dda4a68e5ba3c51e39af9b1c1d70e999f2abfbc2"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:bfae1f7b62185e2535036c5451ebaaf5e84a697deefc531299fb1dd887434c89"
 generated: true
 title: "STAGING/QUEUING"
 aliases:
@@ -20,8 +20,8 @@ cssclasses:
 # STAGING/QUEUING
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-s.html#STAGINGQUEUING)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-s.html#pcg-staging-queuing)
 
 ## Official Text
 
-STAGING/QUEUING- The placement, integration, and segregation of departure aircraft in designated movement areas of an airport by departure fix, EDCT, and/or restriction.
+STAGING/QUEUING– The placement, integration, and segregation of departure aircraft in designated movement areas of an airport by departure fix, EDCT, and/or restriction.

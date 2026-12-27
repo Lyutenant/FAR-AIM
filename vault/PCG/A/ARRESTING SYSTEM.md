@@ -4,9 +4,9 @@ type: "glossary"
 term: "ARRESTING SYSTEM"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:3210a7121f51d1f7ccac89213a7682ada87337de1ec81db785a6138b1909312f"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:0237c236f0508316a4170bb2588655bfab2b29c736205c6b0b0d8c0d027cfe18"
 generated: true
 title: "ARRESTING SYSTEM"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # ARRESTING SYSTEM
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#ARRESTING_SYSTEM)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-arresting-system)
 
 ## Official Text
 
-ARRESTING SYSTEM- A safety device consisting of two major components, namely, engaging or catching devices and energy absorption devices for the purpose of arresting both tailhook and/or nontailhook‐equipped aircraft. It is used to prevent aircraft from overrunning runways when the aircraft cannot be stopped after landing or during aborted takeoff. Arresting systems have various names; e.g., arresting gear, hook device, wire barrier cable.
+ARRESTING SYSTEM– A safety device consisting of two major components, namely, engaging or catching devices and energy absorption devices for the purpose of arresting both tailhook and/or nontailhook-equipped aircraft. It is used to prevent aircraft from overrunning runways when the aircraft cannot be stopped after landing or during aborted takeoff. Arresting systems have various names; e.g., arresting gear, hook device, wire barrier cable.
 
 ## See Also
 

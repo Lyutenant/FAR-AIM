@@ -4,9 +4,9 @@ type: "glossary"
 term: "TARMAC DELAY"
 letter: "T"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:bfeb5fe6e373e7141bd93401710e29b6a0eb09f4fd12f0e4f80da56aff10c7b8"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:c5b7976b71174b2b0622c404004d85894348588230c9774286320abf20ad0a5d"
 generated: true
 title: "TARMAC DELAY"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # TARMAC DELAY
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#TARMAC_DELAY)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#pcg-tarmac-delay)
 
 ## Official Text
 
-TARMAC DELAY- The holding of an aircraft on the ground either before departure or after landing with no opportunity for its passengers to deplane.
+TARMAC DELAY– The holding of an aircraft on the ground either before departure or after landing with no opportunity for its passengers to deplane.

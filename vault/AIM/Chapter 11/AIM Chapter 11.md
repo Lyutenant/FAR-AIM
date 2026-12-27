@@ -4,9 +4,9 @@ type: "aim_chapter"
 citation: "AIM Chapter 11"
 chapter: 11
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:0cd1a3ed13ff97fbeb0a9146dfd3e7ebe35f1d74e27dcd14927e8f32973677f5"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:d7ed9c24a23e9f8cad05b649522e5014371e8f0111ff437040f73ca07b6ca64e"
 generated: true
 title: "Unmanned Aircraft Systems (UAS)"
 aliases:
@@ -18,7 +18,7 @@ tags:
 # AIM Chapter 11 — Unmanned Aircraft Systems (UAS)
 
 > [!info] Source
-> FAA Aeronautical Information Manual, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap_11.html)
+> FAA Aeronautical Information Manual, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap_11.html)
 
 ## Contents
 

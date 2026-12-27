@@ -4,9 +4,9 @@ type: "glossary"
 term: "ONER"
 letter: "O"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:77d290ad8eb3c3ddcc4780fc13f20dff395599055edbbf4ea51abc00874330ac"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:22f8b5535971dc93e3374e2ebdabd0e8fa9718ecdc0bd3a23d1cbdd61a71574d"
 generated: true
 title: "ONER"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # ONER
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-o.html#ONER)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-o.html#pcg-oner)
 
 ## Official Text
 
-ONER-
+ONER–
 
 ## See Also
 

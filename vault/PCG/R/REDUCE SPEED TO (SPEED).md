@@ -4,9 +4,9 @@ type: "glossary"
 term: "REDUCE SPEED TO (SPEED)"
 letter: "R"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:e4dad077a7724879023be034bcfcd9fc80efe8142878ed94a30ed631e07e0c28"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:016e4ebb4ccf8933e70969326ef0502bfbcbd356121591958fe77c52e84182f7"
 generated: true
 title: "REDUCE SPEED TO (SPEED)"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # REDUCE SPEED TO (SPEED)
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#REDUCE_SPEED_TO_SPEED)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#pcg-reduce-speed-to-speed)
 
 ## Official Text
 
-REDUCE SPEED TO (SPEED)-
+REDUCE SPEED TO (SPEED)–
 
 ## See Also
 

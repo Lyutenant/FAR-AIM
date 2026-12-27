@@ -4,9 +4,9 @@ type: "glossary"
 term: "HELICOPTER"
 letter: "H"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:9fea23960365b84f110ff77b11731b438195a159b5a5f6b9ab4f1a26660ec34b"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:5d597c21bbf9ecc862fcb44d1df4bc59806b27fb7c342ad405d49581e08217a8"
 generated: true
 title: "HELICOPTER"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # HELICOPTER
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-h.html#HELICOPTER)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-h.html#pcg-helicopter)
 
 ## Official Text
 
-HELICOPTER- A rotorcraft that, for its horizontal motion, depends principally on its engine‐driven rotors.
+HELICOPTER– A rotorcraft that, for its horizontal motion, depends principally on its engine-driven rotors.
 
 ## See Also
 

@@ -4,9 +4,9 @@ type: "glossary"
 term: "INFLIGHT REFUELING"
 letter: "I"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:df608687f7afe14819c06448f6b096df61969e3cb0e6fa378966555b64896dea"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:5fc56332bc9c7409dbb4e238dc48b64e155ffa51e10092ce6d313b9ebf1881f1"
 generated: true
 title: "INFLIGHT REFUELING"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # INFLIGHT REFUELING
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-i.html#INFLIGHT_REFUELING)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-i.html#pcg-inflight-refueling)
 
 ## Official Text
 
-INFLIGHT REFUELING-
+INFLIGHT REFUELING–
 
 ## See Also
 

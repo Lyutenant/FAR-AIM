@@ -4,9 +4,9 @@ type: "glossary"
 term: "EN ROUTE LOW ALTITUDE CHARTS"
 letter: "E"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:e39953a49d7908cb5b4329653d85bd9c081e108a0d4360f2b68421fcdc14f6bd"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:3f5f1e0be20c6ebf056a4c179219ef897cdc90c9162f8fba1b043027c66aa514"
 generated: true
 title: "EN ROUTE LOW ALTITUDE CHARTS"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # EN ROUTE LOW ALTITUDE CHARTS
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-e.html#EN_ROUTE_LOW_ALTITUDE_CHARTS)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-e.html#pcg-en-route-low-altitude-charts)
 
 ## Official Text
 
-EN ROUTE LOW ALTITUDE CHARTS-
+EN ROUTE LOW ALTITUDE CHARTS–
 
 ## See Also
 

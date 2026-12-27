@@ -4,9 +4,9 @@ type: "glossary"
 term: "RADAR IDENTIFIED AIRCRAFT"
 letter: "R"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:26ab1186bc269c361507d93d6e1c261a5458356d600a21cac033401b6fe074f9"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:e21975c8313b47645e4253d2db540fa83c6c77da485561475d3e45b631314788"
 generated: true
 title: "RADAR IDENTIFIED AIRCRAFT"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # RADAR IDENTIFIED AIRCRAFT
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#RADAR_IDENTIFIED_AIRCRAFT)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#pcg-radar-identified-aircraft)
 
 ## Official Text
 
-RADAR IDENTIFIED AIRCRAFT- An aircraft, the position of which has been correlated with an observed target or symbol on the radar display.
+RADAR IDENTIFIED AIRCRAFT– An aircraft, the position of which has been correlated with an observed target or symbol on the radar display.
 
 ## See Also
 

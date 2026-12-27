@@ -4,9 +4,9 @@ type: "glossary"
 term: "TARGET [ICAO]"
 letter: "T"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:2914e7a39b2b5f3b96bfd733b95664568ba78e81717f4ec963cd7373d23de5ff"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:6998f263f24e3c2b866e6ec3453b6eec1ae8349e7a4f23b4a75f14ac67fdb4f1"
 generated: true
 title: "TARGET [ICAO]"
 aliases:
@@ -20,11 +20,11 @@ cssclasses:
 # TARGET \[ICAO]
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#TARGET)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#pcg-target-icao)
 
 ## Official Text
 
-TARGET \[ICAO]- In radar:
+TARGET \[ICAO]– In radar:
 
 - **a.** Generally, any discrete object which reflects or retransmits energy back to the radar equipment.
 

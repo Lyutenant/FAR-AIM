@@ -4,9 +4,9 @@ type: "glossary"
 term: "PROPOSED DEPARTURE TIME"
 letter: "P"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:edc6064eeda4dfab129a8f7ae6af09c7fc2b5b645cb0d5293519f7eebda5d11c"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:6a67c159e574cd3bbe1b0534d4a3f35e77ccfd69aa0c5f2efc45a6c36f10dea7"
 generated: true
 title: "PROPOSED DEPARTURE TIME"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # PROPOSED DEPARTURE TIME
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-p.html#PROPOSED_DEPARTURE_TIME)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-p.html#pcg-proposed-departure-time)
 
 ## Official Text
 
-PROPOSED DEPARTURE TIME- The time that the aircraft expects to become airborne.
+PROPOSED DEPARTURE TIME– The time that the aircraft expects to become airborne.

@@ -4,9 +4,9 @@ type: "glossary"
 term: "MIA"
 letter: "M"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:a9863a690386e5dc6b1b5868e4469aefaa1e48a859d22da2ac3dada7f9236f40"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:666b14088d325a0beefac9a8778a8e2419e3d3da78557d34b39260d706945097"
 generated: true
 title: "MIA"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # MIA
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-m.html#MIA)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-m.html#pcg-mia)
 
 ## Official Text
 
-MIA-
+MIA–
 
 ## See Also
 

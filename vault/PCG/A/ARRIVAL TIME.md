@@ -4,9 +4,9 @@ type: "glossary"
 term: "ARRIVAL TIME"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:3ebd438d317ff80a22c48352653ed464776e37ec4a734b8db73b13a158eacd3a"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:bd6f181b37c597f77410db9e6a9b93f5d3c8cc1d984fec08b914ab571746d7e0"
 generated: true
 title: "ARRIVAL TIME"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # ARRIVAL TIME
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#ARRIVAL_TIME)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-arrival-time)
 
 ## Official Text
 
-ARRIVAL TIME- The time an aircraft touches down on arrival.
+ARRIVAL TIME– The time an aircraft touches down on arrival.

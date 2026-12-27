@@ -4,9 +4,9 @@ type: "glossary"
 term: "DROP ZONE"
 letter: "D"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:31c39d113df0c7bb07ee86d2de079e85b24d6dde7d9425849c9278b2a0d5c85d"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:5e7d28d68c0fbc4f4075a27593a7d24bb6fd000fbc188bd480db17c5ab3a4e46"
 generated: true
 title: "DROP ZONE"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # DROP ZONE
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-d.html#DROP_ZONE)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-d.html#pcg-drop-zone)
 
 ## Official Text
 
-DROP ZONE- Any pre-determined area upon which parachutists or objects land after making an intentional parachute jump or drop.
+DROP ZONE– Any pre-determined area upon which parachutists or objects land after making an intentional parachute jump or drop.
 
 ## References
 

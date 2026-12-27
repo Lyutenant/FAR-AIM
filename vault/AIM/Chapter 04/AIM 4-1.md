@@ -5,9 +5,9 @@ citation: "AIM Chapter 4, Section 1"
 chapter: 4
 section: 1
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:d3862e34b93f3959c1cb548fc1cbc59b5931640065e3a08c28fe4e81db698164"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:ffc0b208205127db75c8ba0c0bffb1c00d813514cd3f7d3aa5af8c97006ac0fa"
 generated: true
 title: "Services Available to Pilots"
 aliases:
@@ -21,7 +21,7 @@ cssclasses:
 # AIM Chapter 4, Section 1 — Services Available to Pilots
 
 > [!info] Source
-> FAA Aeronautical Information Manual, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_1.html)
+> FAA Aeronautical Information Manual, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_1.html)
 
 ## Paragraphs
 
@@ -42,7 +42,7 @@ cssclasses:
 - [[4-1-15|4-1-15 — Radar Traffic Information Service]]
 - [[4-1-16|4-1-16 — Safety Alert]]
 - [[4-1-17|4-1-17 — Radar Assistance to VFR Aircraft]]
-- [[4-1-18|4-1-18 — Terminal Radar Services for VFR Aircraft]]
+- [[4-1-18|4-1-18 — Radar Services for VFR Aircraft]]
 - [[4-1-19|4-1-19 — Tower En Route Control (TEC)]]
 - [[4-1-20|4-1-20 — Transponder and ADS-B Out Operation]]
 - [[4-1-21|4-1-21 — Airport Reservation Operations and Special Traffic Management Programs]]

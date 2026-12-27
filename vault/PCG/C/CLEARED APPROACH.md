@@ -4,9 +4,9 @@ type: "glossary"
 term: "CLEARED APPROACH"
 letter: "C"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:e84acaf179f9fec7a02e78e4bf1f6c78e9a65fc62ce58ca93dd6aee10623f464"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:6f14ab3cd6729fbb044de53c69c027dc831bdc332ad51e285d4341c4600897e8"
 generated: true
 title: "CLEARED APPROACH"
 tags:
@@ -18,15 +18,15 @@ cssclasses:
 # CLEARED APPROACH
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html#CLEARED_APPROACH)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html#pcg-cleared-approach)
 
 ## Official Text
 
-CLEARED APPROACH- ATC authorization for an aircraft to execute any standard or special instrument approach procedure for that airport. Normally, an aircraft will be cleared for a specific instrument approach procedure.
+CLEARED APPROACH– ATC authorization for an aircraft to execute any standard or special instrument approach procedure for that airport. Normally, an aircraft will be cleared for a specific instrument approach procedure.
 
 ## See Also
 
-- CLEARED (Type of APPROACH.)
+- [[CLEARED (Type of) APPROACH|CLEARED (Type of) APPROACH]]
 - [[INSTRUMENT APPROACH PROCEDURE|INSTRUMENT APPROACH PROCEDURE]]
 
 ## References

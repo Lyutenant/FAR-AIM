@@ -4,9 +4,9 @@ type: "glossary"
 term: "ACL"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:ce4ab1879c34fe8dff01cc82e7f3854578bb6f3958d29a4e9a92e3e249ef96ed"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:b084377ec6a8cdfe541d8a3647571bee0ab0b6f7d0a0d342e3e2ee89553bc73c"
 generated: true
 title: "ACL"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # ACL
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#ACL)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-acl)
 
 ## Official Text
 
-ACL-
+ACL–
 
 ## See Also
 

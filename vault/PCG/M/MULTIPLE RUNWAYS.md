@@ -4,9 +4,9 @@ type: "glossary"
 term: "MULTIPLE RUNWAYS"
 letter: "M"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:0eca727200c072d4da92ef8edae6a363724020d46848e9e1f5782d0b97462973"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:944f25fd51bd2d55095b4169f3dec431c2e0d62b350144617fff22d3661c2e37"
 generated: true
 title: "MULTIPLE RUNWAYS"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # MULTIPLE RUNWAYS
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-m.html#MULTIPLE_RUNWAYS)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-m.html#pcg-multiple-runways)
 
 ## Official Text
 
-MULTIPLE RUNWAYS- The utilization of a dedicated arrival runway(s) for departures and a dedicated departure runway(s) for arrivals when feasible to reduce delays and enhance capacity.
+MULTIPLE RUNWAYS– The utilization of a dedicated arrival runway(s) for departures and a dedicated departure runway(s) for arrivals when feasible to reduce delays and enhance capacity.

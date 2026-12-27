@@ -4,9 +4,9 @@ type: "glossary"
 term: "ADVISORY FREQUENCY"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:8c0dfb0c9579466ca9e2311b03f8249baa399fee565c6643ef8043cf5856b9e2"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:f352cb9d74fde961c23255ac9ffba1aaedffe64d209213a2c46db58c7b86129d"
 generated: true
 title: "ADVISORY FREQUENCY"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # ADVISORY FREQUENCY
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#ADVISORY_FREQUENCY)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-advisory-frequency)
 
 ## Official Text
 
-ADVISORY FREQUENCY- The appropriate frequency to be used for Airport Advisory Service.
+ADVISORY FREQUENCY– The appropriate frequency to be used for Airport Advisory Service.
 
 ## See Also
 
@@ -31,5 +31,5 @@ ADVISORY FREQUENCY- The appropriate frequency to be used for Airport Advisory Se
 
 ## References
 
-- ADVISORY CIRCULAR NO. 90‐66
+- ADVISORY CIRCULAR NO. 90-66
 - [[AIM]]

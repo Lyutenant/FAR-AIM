@@ -4,9 +4,9 @@ type: "glossary"
 term: "CLEARANCE"
 letter: "C"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:9cd6abfd4c63e3d42f7d9f180ad4eed72d13b09336aa6850d0ada5c9a7fe9540"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:817ceda1308420ada8196076a598cc5c028242917916341f872d589900912a76"
 generated: true
 title: "CLEARANCE"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # CLEARANCE
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html#CLEARANCE)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html#pcg-clearance)
 
 ## Official Text
 
-CLEARANCE-
+CLEARANCE–
 
 ## See Also
 

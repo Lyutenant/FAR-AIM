@@ -4,9 +4,9 @@ type: "glossary"
 term: "TURBOJET AIRCRAFT"
 letter: "T"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:d342d68062c2dda327a899fa898fb459db42be554f4d64f24427e35b79bf44fa"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:e6929fcabec02d6fb8614fa2b2657b47f3ae8a166bccf999bd913f72ec0b1c7b"
 generated: true
 title: "TURBOJET AIRCRAFT"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # TURBOJET AIRCRAFT
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#TURBOJET_AIRCRAFT)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#pcg-turbojet-aircraft)
 
 ## Official Text
 
-TURBOJET AIRCRAFT- An aircraft having a jet engine in which the energy of the jet operates a turbine which in turn operates the air compressor.
+TURBOJET AIRCRAFT– An aircraft having a jet engine in which the energy of the jet operates a turbine which in turn operates the air compressor.

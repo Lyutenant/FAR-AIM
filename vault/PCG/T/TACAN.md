@@ -4,9 +4,9 @@ type: "glossary"
 term: "TACAN"
 letter: "T"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:048e3bf5d8c393bc8ed4a42a62106fcb5aa42f216d338f635099aa9b6fd6d99f"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:4bf7cccc1a7fb55ea3c9e97f76b99adc1bcdd8668bfef2b56ab882beb4a6b631"
 generated: true
 title: "TACAN"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # TACAN
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#TACAN)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#pcg-tacan)
 
 ## Official Text
 
-TACAN-
+TACAN– –
 
 ## See Also
 

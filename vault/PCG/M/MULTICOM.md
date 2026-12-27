@@ -4,9 +4,9 @@ type: "glossary"
 term: "MULTICOM"
 letter: "M"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:4050ab9f9f4d3babfb3b107e6b3b914db5f66a18e7676a392786fc4bc45192f8"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:8b406306e20eacb8436d959f7e5d246e410d7597e99081968e110abf3488adc3"
 generated: true
 title: "MULTICOM"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # MULTICOM
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-m.html#MULTICOM)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-m.html#pcg-multicom)
 
 ## Official Text
 
-MULTICOM- A mobile service not open to public correspondence used to provide communications essential to conduct the activities being performed by or directed from private aircraft.
+MULTICOM– A mobile service not open to public correspondence used to provide communications essential to conduct the activities being performed by or directed from private aircraft.

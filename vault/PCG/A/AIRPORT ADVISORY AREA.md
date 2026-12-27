@@ -4,9 +4,9 @@ type: "glossary"
 term: "AIRPORT ADVISORY AREA"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:334b2f5eb38d6498c427b4374a6a13e42b82d334693779294b36dcc8a3d1cd46"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:3f3cae6dc1f77a2d03db12b10319a6382c46a7e9e9ed4f73c2a2b435905a8bb9"
 generated: true
 title: "AIRPORT ADVISORY AREA"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # AIRPORT ADVISORY AREA
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#AIRPORT_ADVISORY_AREA)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-airport-advisory-area)
 
 ## Official Text
 
-AIRPORT ADVISORY AREA- The area within ten miles of an airport without a control tower or where the tower is not in operation, and on which a Flight Service Station is located.
+AIRPORT ADVISORY AREA– The area within ten miles of an airport without a control tower or where the tower is not in operation, and on which a Flight Service Station is located.
 
 ## See Also
 

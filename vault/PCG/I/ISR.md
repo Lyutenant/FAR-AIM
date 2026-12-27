@@ -4,9 +4,9 @@ type: "glossary"
 term: "ISR"
 letter: "I"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:b670ceb2bc6338c11305785d049af87c163b78d74ad149a841071aeb56f87d1d"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:d6e2037b85497bc783c2f05fd7105e5471d521661f604cf423ab13de94c4d3d3"
 generated: true
 title: "ISR"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # ISR
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-i.html#ISR)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-i.html#pcg-isr)
 
 ## Official Text
 
-ISR-
+ISR–
 
 ## See Also
 

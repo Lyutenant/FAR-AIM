@@ -42,7 +42,7 @@ Checkride-style scenarios for this Area of Operation, one section per Task. The 
 
 **Scenario 3.** What NOTAMs did you check and where would a TFR appear?
 **Answer (study aid):** Airport NOTAM (D)s for the departure, destination and alternates (runways, lighting, obstructions), FDC NOTAMs for TFRs and procedure changes, the ARTCC NOTAMs for GPS and airspace, and the Domestic Notices for temporary SUA; TFRs are FDC NOTAMs.
-**Cites:** [[5-1-3|AIM 5-1-3 — Notice to Airmen (NOTAM) System]], [[91.103|§ 91.103 — Preflight action]]
+**Cites:** [[5-1-3|AIM 5-1-3 — Notice to Airmen (NOTAM) Service]], [[91.103|§ 91.103 — Preflight action]]
 
 **Scenario 4.** Someone you do not know asks a lot of questions about your airplane and how to start it. What do you do?
 **Answer (study aid):** Treat it as a security concern: do not leave the airplane unattended and unlocked, report suspicious activity to the airport operator or the AOPA Airport Watch line, and follow the airport's security procedures.

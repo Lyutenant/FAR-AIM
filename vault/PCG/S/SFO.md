@@ -4,9 +4,9 @@ type: "glossary"
 term: "SFO"
 letter: "S"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:a1506c5af0aa2655afa79eb13440f17259711ee7e34565698e1575acf0deaccc"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:8585f01387acf89130cda5f17668357f63dd63382fd82fd8f270a9f2e9bc27d2"
 generated: true
 title: "SFO"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # SFO
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-s.html#SFO)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-s.html#pcg-sfo)
 
 ## Official Text
 
-SFO-
+SFO–
 
 ## See Also
 

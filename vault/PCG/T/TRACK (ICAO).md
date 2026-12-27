@@ -4,9 +4,9 @@ type: "glossary"
 term: "TRACK [ICAO]"
 letter: "T"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:e38e1423d0fa557bac6c8e72d9e74875f2d8aab0446fbdaecf14e8ef0d9bd599"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:c202958a685f20b88acf0e7ee2ea9d6bb963552a563115f533d3c6d6e91a11bf"
 generated: true
 title: "TRACK [ICAO]"
 aliases:
@@ -20,8 +20,8 @@ cssclasses:
 # TRACK \[ICAO]
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#TRACK)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#pcg-track-icao)
 
 ## Official Text
 
-TRACK \[ICAO]- The projection on the earth's surface of the path of an aircraft, the direction of which path at any point is usually expressed in degrees from North (True, Magnetic, or Grid).
+TRACK \[ICAO]– The projection on the earth's surface of the path of an aircraft, the direction of which path at any point is usually expressed in degrees from North (True, Magnetic, or Grid).

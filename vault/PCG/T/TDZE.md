@@ -4,9 +4,9 @@ type: "glossary"
 term: "TDZE"
 letter: "T"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:761016ed26bcd283ea0186ccea2bfb3cab840e4dbb2370ea446416bde3c73b91"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:bc1ecfb71a8d2d439eaac62b8a33757d14f52cba6661336756a9e0899b57dc7a"
 generated: true
 title: "TDZE"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # TDZE
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#TDZE)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#pcg-tdze)
 
 ## Official Text
 
-TDZE-
+TDZE– –
 
 ## See Also
 

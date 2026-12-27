@@ -4,9 +4,9 @@ type: "aim_chapter"
 citation: "AIM Chapter 5"
 chapter: 5
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:e51e00dd8076c6321ba18491b568193881cdf27fd94f5e041df17a9f09017128"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:ae607b5e06aa3de116a8aa0457cbd2c45728230ef8a05cb4438503111a40d08c"
 generated: true
 title: "Air Traffic Procedures"
 aliases:
@@ -18,14 +18,14 @@ tags:
 # AIM Chapter 5 — Air Traffic Procedures
 
 > [!info] Source
-> FAA Aeronautical Information Manual, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap_5.html)
+> FAA Aeronautical Information Manual, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap_5.html)
 
 ## Contents
 
 - [[AIM 5-1|Section 1 — Preflight]]
   - [[5-1-1|5-1-1 — Preflight Preparation]]
   - [[5-1-2|5-1-2 — Follow IFR Procedures Even When Operating VFR]]
-  - [[5-1-3|5-1-3 — Notice to Airmen (NOTAM) System]]
+  - [[5-1-3|5-1-3 — Notice to Airmen (NOTAM) Service]]
   - [[5-1-4|5-1-4 — Operational Information System (OIS)]]
   - [[5-1-5|5-1-5 — Flight Plan - VFR Flights]]
   - [[5-1-6|5-1-6 — Flight Plan - IFR Flights]]
@@ -68,7 +68,7 @@ tags:
   - [[5-4-6|5-4-6 — Approach Clearance]]
   - [[5-4-7|5-4-7 — Instrument Approach Procedures]]
   - [[5-4-8|5-4-8 — Special Instrument Approach Procedures]]
-  - [[5-4-9|5-4-9 — Procedure Turn and Hold-in-lieu of Procedure Turn]]
+  - [[5-4-9|5-4-9 — Procedure Turn and Hold in Lieu of Procedure Turn]]
   - [[5-4-10|5-4-10 — Timed Approaches from a Holding Fix]]
   - [[5-4-11|5-4-11 — Radar Approaches]]
   - [[5-4-12|5-4-12 — Radar Monitoring of Instrument Approaches]]

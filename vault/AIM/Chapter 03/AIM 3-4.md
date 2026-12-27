@@ -5,9 +5,9 @@ citation: "AIM Chapter 3, Section 4"
 chapter: 3
 section: 4
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:685af42a7bff6940b3c8e5c3436d265d5cb95c214b65a81354593c1d947d206f"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:6441f88d1914dff21506f7dd7378b104135ede3a9fc9e1ccd15dd44bb4602b7c"
 generated: true
 title: "Special Use Airspace"
 tags:
@@ -19,7 +19,7 @@ cssclasses:
 # AIM Chapter 3, Section 4 — Special Use Airspace
 
 > [!info] Source
-> FAA Aeronautical Information Manual, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap3_section_4.html)
+> FAA Aeronautical Information Manual, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap3_section_4.html)
 
 ## Paragraphs
 

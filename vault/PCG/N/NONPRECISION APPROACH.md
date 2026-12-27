@@ -4,9 +4,9 @@ type: "glossary"
 term: "NONPRECISION APPROACH"
 letter: "N"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:58af390d35027bfbfcda580b8da7a44b28d928bec5d78bc50aa732824b0eff75"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:ac1a477ff74ec801376ced54b294b37ecc9295a39a70057c2bcdde055f1fe885"
 generated: true
 title: "NONPRECISION APPROACH"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # NONPRECISION APPROACH
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-n.html#NONPRECISION_APPROACH)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-n.html#pcg-nonprecision-approach)
 
 ## Official Text
 
-NONPRECISION APPROACH-
+NONPRECISION APPROACH–
 
 ## See Also
 

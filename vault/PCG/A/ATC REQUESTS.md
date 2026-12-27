@@ -4,9 +4,9 @@ type: "glossary"
 term: "ATC REQUESTS"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:87491b4f05127a84741c7209bc3931fe16d0093902a9a6fe7c32103565aa2a04"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:d7364101bc18393e9e5b36f58eb98fd40324d78cf3a6ad200dfdca2038f6bec4"
 generated: true
 title: "ATC REQUESTS"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # ATC REQUESTS
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#ATC_REQUESTS)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-atc-requests)
 
 ## Official Text
 
-ATC REQUESTS- Used to prefix an ATC request when it is relayed to an aircraft by other than an air traffic controller.
+ATC REQUESTS– Used to prefix an ATC request when it is relayed to an aircraft by other than an air traffic controller.

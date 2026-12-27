@@ -4,9 +4,9 @@ type: "glossary"
 term: "WST"
 letter: "W"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:c75786d4ebc340a16907c936a4d1c29ab49d7d3637c8e64338719443fc541f6a"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:e38b81c54b0ddfd03184891514dd19c098e6f3b7c60ff4345f1cfe9f1ebf2922"
 generated: true
 title: "WST"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # WST
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-w.html#WST)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-w.html#pcg-wst)
 
 ## Official Text
 
-WST-
+WST–
 
 ## See Also
 

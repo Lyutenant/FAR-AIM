@@ -4,9 +4,9 @@ type: "glossary"
 term: "CLIMB TO VFR"
 letter: "C"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:5aee361efd31a57fe9a6cbbe234f7ada8c57ac50c8152a4a8b886bc38ed9b895"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:61479ef74e2e71dd8ff6ee989b1352bc7ffa7e74624692fa8eb0bf3e6e9800a6"
 generated: true
 title: "CLIMB TO VFR"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # CLIMB TO VFR
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html#CLIMB_TO_VFR)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html#pcg-climb-to-vfr)
 
 ## Official Text
 
-CLIMB TO VFR- ATC authorization for an aircraft to climb to VFR conditions within Class B, C, D, and E surface areas when the only weather limitation is restricted visibility. The aircraft must remain clear of clouds while climbing to VFR.
+CLIMB TO VFR– ATC authorization for an aircraft to climb to VFR conditions within Class B, C, D, and E surface areas when the only weather limitation is restricted visibility. The aircraft must remain clear of clouds while climbing to VFR.
 
 ## See Also
 

@@ -4,9 +4,9 @@ type: "glossary"
 term: "TRANSITIONAL HAZARD AREA (THA)"
 letter: "T"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:012057b9193ac5f4d6efb5914aca8bb8ca4585d97c2700476e6a18bca69a2ebe"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:1f6e3a80004c2b8a6ba1e54482105545f39bfd880c505f3230c5de2e49592ec9"
 generated: true
 title: "TRANSITIONAL HAZARD AREA (THA)"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # TRANSITIONAL HAZARD AREA (THA)
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#TRANSITIONAL_HAZARD_AREA_THA)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#pcg-transitional-hazard-area-tha)
 
 ## Official Text
 
-TRANSITIONAL HAZARD AREA (THA)- Used by ATC. Airspace normally associated with an Aircraft Hazard Area within which the flight of aircraft is subject to restrictions.
+TRANSITIONAL HAZARD AREA (THA)– Used by ATC. Airspace normally associated with an Aircraft Hazard Area within which the flight of aircraft is subject to restrictions.
 
 ## See Also
 

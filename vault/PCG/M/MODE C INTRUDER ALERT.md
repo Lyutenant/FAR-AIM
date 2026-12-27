@@ -4,9 +4,9 @@ type: "glossary"
 term: "MODE C INTRUDER ALERT"
 letter: "M"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:d0af0000dbdca53a1de9b0146775585d8c3cb7143998adf5ef3b1c29e8b93344"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:4b7773c2e225d99da3418fe06c59416cc1d1abfc3da1cfda28b7de2b4755e63b"
 generated: true
 title: "MODE C INTRUDER ALERT"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # MODE C INTRUDER ALERT
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-m.html#MODE_C_INTRUDER_ALERT)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-m.html#pcg-mode-c-intruder-alert)
 
 ## Official Text
 
-MODE C INTRUDER ALERT- A function of certain air traffic control automated systems designed to alert radar controllers to existing or pending situations between a tracked target (known IFR or VFR aircraft) and an untracked target (unknown IFR or VFR aircraft) that requires immediate attention/action.
+MODE C INTRUDER ALERT– A function of certain air traffic control automated systems designed to alert radar controllers to existing or pending situations between a tracked target (known IFR or VFR aircraft) and an untracked target (unknown IFR or VFR aircraft) that requires immediate attention/action.
 
 ## See Also
 

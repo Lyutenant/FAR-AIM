@@ -4,9 +4,9 @@ type: "glossary"
 term: "VASI"
 letter: "V"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:fc81b7ffa77c63796de4be3dd61d2d70f31538de8460212e021272afaa589532"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:8da48ebcf8bdab6aa76d875e1194836b4cdce5c99c1e29b0908f67b573fbc446"
 generated: true
 title: "VASI"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # VASI
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-v.html#VASI)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-v.html#pcg-vasi)
 
 ## Official Text
 
-VASI-
+VASI–
 
 ## See Also
 

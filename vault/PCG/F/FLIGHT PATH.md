@@ -4,9 +4,9 @@ type: "glossary"
 term: "FLIGHT PATH"
 letter: "F"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:da87068967b3498c230168616d6820116280b4057e378da026bae0d872940d40"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:430c595fd44146484bbb73730ed8734e295c4cd67bf4ba6c3715ad217088056e"
 generated: true
 title: "FLIGHT PATH"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # FLIGHT PATH
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-f.html#FLIGHT_PATH)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-f.html#pcg-flight-path)
 
 ## Official Text
 
-FLIGHT PATH- A line, course, or track along which an aircraft is flying or intended to be flown.
+FLIGHT PATH– A line, course, or track along which an aircraft is flying or intended to be flown.
 
 ## See Also
 

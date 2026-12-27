@@ -4,9 +4,9 @@ type: "glossary"
 term: "APRON [ICAO]"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:c737247763a1e213c6bd34924141d860138d4cd46419e363dd586306ef3550b0"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:db8968c4a14c8fd7cb41ea502c74278769605ee6d78b5e5685009a5cd5606f0e"
 generated: true
 title: "APRON [ICAO]"
 aliases:
@@ -20,8 +20,8 @@ cssclasses:
 # APRON \[ICAO]
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#APRON)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-apron-icao)
 
 ## Official Text
 
-APRON \[ICAO]- A defined area, on a land aerodrome, intended to accommodate aircraft for purposes of loading or unloading passengers, mail or cargo, refueling, parking or maintenance.
+APRON \[ICAO]– A defined area, on a land aerodrome, intended to accommodate aircraft for purposes of loading or unloading passengers, mail or cargo, refueling, parking or maintenance.

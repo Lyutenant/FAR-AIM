@@ -4,9 +4,9 @@ type: "glossary"
 term: "AIRWAY"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:9d6ff24a5aa1464a96da125eb2de3680b83498a5d94d45bc1804bff59b1ece58"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:345a73be40338d9e8a4e13466fdf6ded5e6838b0d6234a3e8419b5612d526469"
 generated: true
 title: "AIRWAY"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # AIRWAY
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#AIRWAY)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-airway)
 
 ## Official Text
 
-AIRWAY- A Class E airspace area established in the form of a corridor, the centerline of which is defined by radio navigational aids.
+AIRWAY– A Class E airspace area established in the form of a corridor, the centerline of which is defined by radio navigational aids.
 
 ## See Also
 

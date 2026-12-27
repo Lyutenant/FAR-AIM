@@ -4,9 +4,9 @@ type: "glossary"
 term: "SEE AND AVOID"
 letter: "S"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:b0dcec88098d8217fa297c2e90e32e663c4f7d8a60fc4f68f5abd1bf24f06737"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:35bcf8427188b470c24fc3e2c0ed750c491f3121468aa9e1731919538cec6f4a"
 generated: true
 title: "SEE AND AVOID"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # SEE AND AVOID
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-s.html#SEE_AND_AVOID)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-s.html#pcg-see-and-avoid)
 
 ## Official Text
 
-SEE AND AVOID- When weather conditions permit, pilots operating IFR or VFR are required to observe and maneuver to avoid other aircraft. Right‐of‐way rules are contained in 14 CFR part 91.
+SEE AND AVOID– When weather conditions permit, pilots operating IFR or VFR are required to observe and maneuver to avoid other aircraft. Right-of-way rules are contained in 14 CFR part 91.

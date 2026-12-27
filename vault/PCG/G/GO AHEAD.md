@@ -4,9 +4,9 @@ type: "glossary"
 term: "GO AHEAD"
 letter: "G"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:fef1e198ad8d73e2c3fd9009c5da2301720893fd3861e994da73834976599fef"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:57d4b69cadbf315c7d087013a8b161a9dda894a9f49bc830ff15f19d1bb7d609"
 generated: true
 title: "GO AHEAD"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # GO AHEAD
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-g.html#GO_AHEAD)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-g.html#pcg-go-ahead)
 
 ## Official Text
 
-GO AHEAD- Proceed with your message. Not to be used for any other purpose.
+GO AHEAD– Proceed with your message. Not to be used for any other purpose.

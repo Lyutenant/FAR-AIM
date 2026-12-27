@@ -4,9 +4,9 @@ type: "glossary"
 term: "TBO"
 letter: "T"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:dce5442aa2b6e24394a76d9c6287bf1d6ab76ad71eef595ab51325363efd25fc"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:b3d1afed433d44ef6b5334ab60d99e74b77107a1bdfa8d2eb4269d19ddb2998c"
 generated: true
 title: "TBO"
 tags:
@@ -18,12 +18,12 @@ cssclasses:
 # TBO
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#TBO)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#pcg-tbo)
 
 ## Official Text
 
-TBO-
+TBO–
 
 ## See Also
 
-- [[TRAJECTORY-BASED OPERATIONS (TBO)|TRAJECTORY-BASED OPERATIONS (TBO)]]
+- [[TRAJECTORY-BASED OPERATIONS (TBO)|TRAJECTORY–BASED OPERATIONS (TBO)]]

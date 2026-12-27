@@ -4,9 +4,9 @@ type: "glossary"
 term: "TRAJECTORY"
 letter: "T"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:8a8d8ecaaf16eb6470c45c8ab2be7c071a7de8c10b82e2ef24fb3b75284649b6"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:c71a8a03e0016954b136eea03cf1021d1ffbbbecdf07de832026a9856556e362"
 generated: true
 title: "TRAJECTORY"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # TRAJECTORY
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#TRAJECTORY)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#pcg-trajectory)
 
 ## Official Text
 
-TRAJECTORY- A EDST representation of the path an aircraft is predicted to fly based upon a Current Plan or Trial Plan.
+TRAJECTORY– A EDST representation of the path an aircraft is predicted to fly based upon a Current Plan or Trial Plan.
 
 ## See Also
 

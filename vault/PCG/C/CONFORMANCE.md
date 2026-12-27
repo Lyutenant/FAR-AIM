@@ -4,9 +4,9 @@ type: "glossary"
 term: "CONFORMANCE"
 letter: "C"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:6264c331961be67da7406f2cf9a3499cb7fa914b7add536282ccf45ece03b6b2"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:88000f88d9990b8905d9fe20646c2f97d4df75b93aa4906787bdb42743b9aaa1"
 generated: true
 title: "CONFORMANCE"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # CONFORMANCE
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html#CONFORMANCE)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html#pcg-conformance)
 
 ## Official Text
 
-CONFORMANCE- The condition established when an aircraft's actual position is within the conformance region constructed around that aircraft at its position, according to the trajectory associated with the aircraft's Current Plan.
+CONFORMANCE– The condition established when an aircraft's actual position is within the conformance region constructed around that aircraft at its position, according to the trajectory associated with the aircraft's Current Plan.

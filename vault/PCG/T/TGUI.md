@@ -4,9 +4,9 @@ type: "glossary"
 term: "TGUI"
 letter: "T"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:bc72a4bc5417fa1af414b9cec9fa8f58c5d6af13f016007b23c77c3706adbd2d"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:a4e93f9997e60365b2f3d3deadb5d5b6d77247255c4ac98bc98d6101f41e4073"
 generated: true
 title: "TGUI"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # TGUI
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#TGUI)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#pcg-tgui)
 
 ## Official Text
 
-TGUI-
+TGUI–
 
 ## See Also
 

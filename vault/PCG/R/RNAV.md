@@ -4,9 +4,9 @@ type: "glossary"
 term: "RNAV"
 letter: "R"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:367de1cfad0069600697c90c188de2d03f39a35f4523351724a51364c4e68b2e"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:c9848a45a68f89b05384bccc0e02946fb08815728f2c3e37a39e28b68d546a6f"
 generated: true
 title: "RNAV"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # RNAV
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#RNAV)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-r.html#pcg-rnav)
 
 ## Official Text
 
-RNAV-
+RNAV–
 
 ## See Also
 

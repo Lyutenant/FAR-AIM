@@ -5,9 +5,9 @@ citation: "AIM Chapter 5, Section 5"
 chapter: 5
 section: 5
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:4dbdb106cdf2e6e2fcb4bc60a7f428f0dbb929dae716d39ce275fe3bbb0ca143"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:34e387c18ec014aaed1e6e190278df60b7a821075a6b5df4c2dfb6be35c2891f"
 generated: true
 title: "Pilot/Controller Roles and Responsibilities"
 aliases:
@@ -21,7 +21,7 @@ cssclasses:
 # AIM Chapter 5, Section 5 — Pilot/Controller Roles and Responsibilities
 
 > [!info] Source
-> FAA Aeronautical Information Manual, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_5.html)
+> FAA Aeronautical Information Manual, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_5.html)
 
 ## Paragraphs
 

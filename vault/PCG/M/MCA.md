@@ -4,9 +4,9 @@ type: "glossary"
 term: "MCA"
 letter: "M"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:1119d4e71575f36b262ec48004659e5b784f1658cb177db6e6dbaf27643c6a02"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:5527dd0e7565d4099a01720c0143e87f831cf97af2ae7f030d4d629d35be36a5"
 generated: true
 title: "MCA"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # MCA
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-m.html#MCA)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-m.html#pcg-mca)
 
 ## Official Text
 
-MCA-
+MCA–
 
 ## See Also
 

@@ -4,9 +4,9 @@ type: "glossary"
 term: "DP"
 letter: "D"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:9c81b630c531c0f52f62e2c85599124bd5c3bdae9dc71df129a968ce8bd752a5"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:8801e6bb84adcbb3696d65e626d6d4cd10228592d0ddeb555999c95a6109ccad"
 generated: true
 title: "DP"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # DP
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-d.html#DP)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-d.html#pcg-dp)
 
 ## Official Text
 
-DP-
+DP–
 
 ## See Also
 

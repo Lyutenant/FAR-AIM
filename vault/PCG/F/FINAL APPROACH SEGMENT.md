@@ -4,9 +4,9 @@ type: "glossary"
 term: "FINAL APPROACH SEGMENT"
 letter: "F"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:315f44067e91855eead6a7919d1555aa2fa07b284abc16e1e89a9b462823602d"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:bde9b27850340b3b3257aa8d22cd16314ed591ae519e2735a0272508724db109"
 generated: true
 title: "FINAL APPROACH SEGMENT"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # FINAL APPROACH SEGMENT
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-f.html#FINAL_APPROACH_SEGMENT)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-f.html#pcg-final-approach-segment)
 
 ## Official Text
 
-FINAL APPROACH SEGMENT-
+FINAL APPROACH SEGMENT–
 
 ## See Also
 

@@ -4,9 +4,9 @@ type: "glossary"
 term: "DIGITAL TARGET"
 letter: "D"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:170eb3842cc574d5588be720bb0f793ab1cc7ba42513e00df5af74f57c073823"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:5c237ca81137288d5750c6cacb1c0c7fdd5de5083144f15aa47c2bf28a95a3ae"
 generated: true
 title: "DIGITAL TARGET"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # DIGITAL TARGET
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-d.html#DIGITAL_TARGET)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-d.html#pcg-digital-target)
 
 ## Official Text
 
-DIGITAL TARGET- A computer-generated symbol representing an aircraft's position, based on a primary return or radar beacon reply, shown on a digital display.
+DIGITAL TARGET– A computer–generated symbol representing an aircraft's position, based on a primary return or radar beacon reply, shown on a digital display.

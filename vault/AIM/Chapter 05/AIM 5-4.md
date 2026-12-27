@@ -5,9 +5,9 @@ citation: "AIM Chapter 5, Section 4"
 chapter: 5
 section: 4
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:2b5d6960b694887ab2fe0e346cba292d299aa90524c473e6ee8145a3bf8104cc"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:eaf1e7987ed1551eb5792f4f327f1d143074596f92162d7893270ade07333e8f"
 generated: true
 title: "Arrival Procedures"
 aliases:
@@ -21,7 +21,7 @@ cssclasses:
 # AIM Chapter 5, Section 4 — Arrival Procedures
 
 > [!info] Source
-> FAA Aeronautical Information Manual, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html)
+> FAA Aeronautical Information Manual, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html)
 
 ## Paragraphs
 
@@ -33,7 +33,7 @@ cssclasses:
 - [[5-4-6|5-4-6 — Approach Clearance]]
 - [[5-4-7|5-4-7 — Instrument Approach Procedures]]
 - [[5-4-8|5-4-8 — Special Instrument Approach Procedures]]
-- [[5-4-9|5-4-9 — Procedure Turn and Hold-in-lieu of Procedure Turn]]
+- [[5-4-9|5-4-9 — Procedure Turn and Hold in Lieu of Procedure Turn]]
 - [[5-4-10|5-4-10 — Timed Approaches from a Holding Fix]]
 - [[5-4-11|5-4-11 — Radar Approaches]]
 - [[5-4-12|5-4-12 — Radar Monitoring of Instrument Approaches]]

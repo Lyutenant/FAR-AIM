@@ -4,9 +4,9 @@ type: "glossary"
 term: "TF"
 letter: "T"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:cdcfb2ec0c3984ab410b7d5098173271707f3b3e0a53c22fce3cff1954b67fd6"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:3d963dd35f214fe1000f1bcd82326a616d17ae89a3188fc2ff6e556896abb37d"
 generated: true
 title: "TF"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # TF
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#TF)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#pcg-tf)
 
 ## Official Text
 
-TF-
+TF– –
 
 ## See Also
 

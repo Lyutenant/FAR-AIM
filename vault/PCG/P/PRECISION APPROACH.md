@@ -4,9 +4,9 @@ type: "glossary"
 term: "PRECISION APPROACH"
 letter: "P"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:85be1b907078373f1745948ba8828e47c01ceee73f674de5bb3001ab04f56907"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:8cd54b2a975c938d196bbd14f0f4ddc538365b6b850bd3a1534e0be8fb76f7ad"
 generated: true
 title: "PRECISION APPROACH"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # PRECISION APPROACH
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-p.html#PRECISION_APPROACH)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-p.html#pcg-precision-approach)
 
 ## Official Text
 
-PRECISION APPROACH-
+PRECISION APPROACH–
 
 ## See Also
 

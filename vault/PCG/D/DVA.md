@@ -4,9 +4,9 @@ type: "glossary"
 term: "DVA"
 letter: "D"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:73feba61345e26280536a8a594ea3dc60934fc7fda15d211f621d906eec862cd"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:12dd0521f92041b9535a7d70d0dd1cb3354e84bb289c649db43ffc732a6fd86d"
 generated: true
 title: "DVA"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # DVA
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-d.html#DVA)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-d.html#pcg-dva)
 
 ## Official Text
 
-DVA-
+DVA–
 
 ## See Also
 

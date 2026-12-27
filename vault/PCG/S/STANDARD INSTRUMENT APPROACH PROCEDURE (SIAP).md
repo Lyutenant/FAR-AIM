@@ -4,9 +4,9 @@ type: "glossary"
 term: "STANDARD INSTRUMENT APPROACH PROCEDURE (SIAP)"
 letter: "S"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:01177156947b76e76718a6e60358a871e83a1fea230b01fe5c119baadb5adf31"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:7e77287159787c58c0d352405d0a739384e90880626ec94b63b68995e21ad2f4"
 generated: true
 title: "STANDARD INSTRUMENT APPROACH PROCEDURE (SIAP)"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # STANDARD INSTRUMENT APPROACH PROCEDURE (SIAP)
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-s.html#STANDARD_INSTRUMENT_APPROACH_PROCEDURE_SIAP)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-s.html#pcg-standard-instrument-approach-procedure-siap)
 
 ## Official Text
 
-STANDARD INSTRUMENT APPROACH PROCEDURE (SIAP)-
+STANDARD INSTRUMENT APPROACH PROCEDURE (SIAP)–
 
 ## See Also
 

@@ -4,9 +4,9 @@ type: "glossary"
 term: "TRAFFIC ADVISORIES"
 letter: "T"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:d1922db45ae2b476291731a79833ad0018bc78bf56f0b631925914b2450888ab"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:d5f69621cc59edb657f44f09c94d4d6dc0d6c3354479bb4ee97d9bd3f1772d97"
 generated: true
 title: "TRAFFIC ADVISORIES"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # TRAFFIC ADVISORIES
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#TRAFFIC_ADVISORIES)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#pcg-traffic-advisories)
 
 ## Official Text
 
-TRAFFIC ADVISORIES- Advisories issued to alert pilots to other known or observed air traffic which may be in such proximity to the position or intended route of flight of their aircraft to warrant their attention. Such advisories may be based on:
+TRAFFIC ADVISORIES– Advisories issued to alert pilots to other known or observed air traffic which may be in such proximity to the position or intended route of flight of their aircraft to warrant their attention. Such advisories may be based on:
 
 - **a.** Visual observation.
 

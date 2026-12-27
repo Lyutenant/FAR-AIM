@@ -4,9 +4,9 @@ type: "glossary"
 term: "AAM"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:ddd967254d0c9a61e998d9e020cb575f1ff0e77449e4129eae09cad1c029bbf7"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:9a2644ee564120a02454a8d835a340c119287739ddfd108348c7f13ed881b07c"
 generated: true
 title: "AAM"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # AAM
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#AAM)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-aam)
 
 ## Official Text
 
-AAM-
+AAM–
 
 ## See Also
 

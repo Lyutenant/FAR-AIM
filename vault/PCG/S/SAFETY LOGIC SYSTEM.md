@@ -4,9 +4,9 @@ type: "glossary"
 term: "SAFETY LOGIC SYSTEM"
 letter: "S"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:95b4580e9f48d3de0def13b1602c110bf2f786b0a38afd6dda1afda3cb105115"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:d50f938ca4fed3b4c2482af3c69c02ea428fa672c1b5ad6fe27f3f7ddb5fe822"
 generated: true
 title: "SAFETY LOGIC SYSTEM"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # SAFETY LOGIC SYSTEM
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-s.html#SAFETY_LOGIC_SYSTEM)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-s.html#pcg-safety-logic-system)
 
 ## Official Text
 
-SAFETY LOGIC SYSTEM- A software enhancement to ASDE-3, ASDE-X, and ASSC, that predicts the path of aircraft landing and/or departing, and/or vehicular movements on runways. Visual and aural alarms are activated when the safety logic projects a potential collision. The Airport Movement Area Safety System (AMASS) is a safety logic system enhancement to the ASDE-3. The Safety Logic System for ASDE-X and ASSC is an integral part of the software program.
+SAFETY LOGIC SYSTEM– A software enhancement to ASDE–X and ASSC that predicts the path of aircraft landing and/or departing, and/or vehicular movements on runways. Visual and aural alarms are activated when the safety logic projects a potential collision. The Safety Logic System for ASDE–X and ASSC is an integral part of the software program.

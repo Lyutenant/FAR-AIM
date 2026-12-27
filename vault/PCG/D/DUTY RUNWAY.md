@@ -4,9 +4,9 @@ type: "glossary"
 term: "DUTY RUNWAY"
 letter: "D"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:6c9338cd1a64818854941f773fa5aa7bb1df91782e5e6221e657dc70ea70fd71"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:c41aae9b0279d85588cdfce60f5cda28c20e0ff72401cd0551fa29f9cf770655"
 generated: true
 title: "DUTY RUNWAY"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # DUTY RUNWAY
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-d.html#DUTY_RUNWAY)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-d.html#pcg-duty-runway)
 
 ## Official Text
 
-DUTY RUNWAY-
+DUTY RUNWAY–
 
 ## See Also
 

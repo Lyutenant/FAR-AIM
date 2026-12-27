@@ -4,9 +4,9 @@ type: "glossary"
 term: "ASSOCIATED"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:f7b01bc90dfebe8422ce4bab72f118896165a6d5dee1f42c2e801ce828bdee04"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:78b65e822c677b4c828a0a1a02cf58cca50e8378c81d10209fe92dd4b99e073b"
 generated: true
 title: "ASSOCIATED"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # ASSOCIATED
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#ASSOCIATED)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-associated)
 
 ## Official Text
 
-ASSOCIATED- A radar target displaying a data block with flight identification and altitude information.
+ASSOCIATED– A radar target displaying a data block with flight identification and altitude information.
 
 ## See Also
 

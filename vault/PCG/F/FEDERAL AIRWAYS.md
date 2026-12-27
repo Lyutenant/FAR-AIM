@@ -4,9 +4,9 @@ type: "glossary"
 term: "FEDERAL AIRWAYS"
 letter: "F"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:94aa7e39fcde9e6737be71c52cd04f01cb2be94f7cf8d4569b08957375df008c"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:b8398cb1cf975ad1bc31259d3c8b652bed7a8b0bff6f30c92030e7d473896991"
 generated: true
 title: "FEDERAL AIRWAYS"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # FEDERAL AIRWAYS
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-f.html#FEDERAL_AIRWAYS)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-f.html#pcg-federal-airways)
 
 ## Official Text
 
-FEDERAL AIRWAYS-
+FEDERAL AIRWAYS–
 
 ## See Also
 

@@ -4,9 +4,9 @@ type: "glossary"
 term: "NONMOVEMENT AREAS"
 letter: "N"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:98fcf2b67c1508a1fff0a6b4e1e6d8c1388349f53182865e9a7af1abe56653aa"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:618a44a268fd7c2f1fb602544ce2ef2d550a604baf0c3a34b47b17daac286658"
 generated: true
 title: "NONMOVEMENT AREAS"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # NONMOVEMENT AREAS
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-n.html#NONMOVEMENT_AREAS)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-n.html#pcg-nonmovement-areas)
 
 ## Official Text
 
-NONMOVEMENT AREAS- Taxiways and apron (ramp) areas not under the control of air traffic.
+NONMOVEMENT AREAS– Taxiways and apron (ramp) areas not under the control of air traffic.

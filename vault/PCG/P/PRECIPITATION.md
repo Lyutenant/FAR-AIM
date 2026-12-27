@@ -4,9 +4,9 @@ type: "glossary"
 term: "PRECIPITATION"
 letter: "P"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:df6844741e22adb2befe004c1e538a1dadcdd03ca4a7aea2fdfdfa90c0f03a16"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:ac6b1fad564f27fcb0ac315645b94544b68d44db8f8a6c0e8a6ac3fbb96ac911"
 generated: true
 title: "PRECIPITATION"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # PRECIPITATION
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-p.html#PRECIPITATION)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-p.html#pcg-precipitation)
 
 ## Official Text
 
-PRECIPITATION- Any or all forms of water particles (rain, sleet, hail, or snow) that fall from the atmosphere and reach the surface.
+PRECIPITATION– Any or all forms of water particles (rain, sleet, hail, or snow) that fall from the atmosphere and reach the surface.

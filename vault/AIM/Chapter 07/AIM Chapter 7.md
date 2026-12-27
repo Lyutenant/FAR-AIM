@@ -4,9 +4,9 @@ type: "aim_chapter"
 citation: "AIM Chapter 7"
 chapter: 7
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:44ddd777e4965ec5782516b8a575af1f1fa787dcafc1d301b0d415858aed40cd"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:b1368df95a55ad0d67829afc66a5fac0de57be38fe8046410e826757ab414dd7"
 generated: true
 title: "Safety of Flight"
 aliases:
@@ -18,7 +18,7 @@ tags:
 # AIM Chapter 7 — Safety of Flight
 
 > [!info] Source
-> FAA Aeronautical Information Manual, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap_7.html)
+> FAA Aeronautical Information Manual, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap_7.html)
 
 ## Contents
 

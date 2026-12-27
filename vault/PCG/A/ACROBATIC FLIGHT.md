@@ -4,9 +4,9 @@ type: "glossary"
 term: "ACROBATIC FLIGHT"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:0b5bf3eacd25d00da6c20b4b52c0348c2da4b4a6e855bc3f3c51e1c19c4a0edb"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:4789ce96bbdfe1e73fa1eb5c1f71764d23c2ebeeab6c34f51f9dd30a5ae6358f"
 generated: true
 title: "ACROBATIC FLIGHT"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # ACROBATIC FLIGHT
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#ACROBATIC_FLIGHT)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-acrobatic-flight)
 
 ## Official Text
 
-ACROBATIC FLIGHT- An intentional maneuver involving an abrupt change in an aircraft's attitude, an abnormal attitude, or abnormal acceleration not necessary for normal flight.
+ACROBATIC FLIGHT– An intentional maneuver involving an abrupt change in an aircraft's attitude, an abnormal attitude, or abnormal acceleration not necessary for normal flight.
 
 ## See Also
 

@@ -5,9 +5,9 @@ citation: "AIM Chapter 7, Section 3"
 chapter: 7
 section: 3
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:7f8af86938e76530e6bfb926bb706a6722060a25d8fe1ce84d36519e00b1f90a"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:470568b625ea5930904091e24d609339b5ae55da89a59b208f82e7464181cdbd"
 generated: true
 title: "Cold Temperature Barometric Altimeter Errors, Setting Procedures and Cold Temperature Airports (CTA)"
 aliases:
@@ -21,7 +21,7 @@ cssclasses:
 # AIM Chapter 7, Section 3 — Cold Temperature Barometric Altimeter Errors, Setting Procedures and Cold Temperature Airports (CTA)
 
 > [!info] Source
-> FAA Aeronautical Information Manual, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_3.html)
+> FAA Aeronautical Information Manual, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_3.html)
 
 ## Paragraphs
 

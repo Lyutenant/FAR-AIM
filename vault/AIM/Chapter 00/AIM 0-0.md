@@ -5,9 +5,9 @@ citation: "AIM Chapter 0, Section 1"
 chapter: 0
 section: 0
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:1516838cb74dd5e4c213917fc34b3e51cf2aeadeb655b70f8288bc0499cfa328"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:5bf3803d6ddf4b7ad7b13f9fe49e15d7af04b3505aaec38f6a6518c731089b66"
 generated: true
 title: "Explanation of Changes"
 aliases:
@@ -21,7 +21,7 @@ cssclasses:
 # AIM Chapter 0, Section 1 — Explanation of Changes
 
 > [!info] Source
-> FAA Aeronautical Information Manual, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap0_section_0.html)
+> FAA Aeronautical Information Manual, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap0_section_0.html)
 
 ## Official Text
 
@@ -29,57 +29,103 @@ cssclasses:
 
 Explanation of Changes
 
-Effective: July 9, 2026
+Effective: December 24, 2026
 
-a. 4-7-4. AUTHORITY FOR OPERATONS WITH A SINGLE LONG-RANGE NAVIGATION SYSTEM
+a. 1−1−18. WIDE AREA AUGMENTATION SYSTEM (WAAS)
 
-This change updates all references from the B054 authorization to be replaced with B036 authorization.
+5−1−3. NOTICE TO AIRMEN (NOTAM) SERVICE
 
-b. 5-1-1. PREFLIGHT PREPARATION\
-5-4-5. INSTRUMENT APPROACH PROCEDURE (IAP) CHARTS
+This change updates the NOTAM examples for Global Positioning System (GPS) to include “GPS TESTING” in subparagraph 1−1−18 and TBL 5−1−1 in subparagraph 5−1−3.
 
-This change updates AIM paragraph 5-4-5 to clarify that PPR requirements may also apply to civil airports, not just military locations, based on NOTAM publication. These updates promote standardization across FAA publications and provide clearer guidance to users of the NAS. This change also adds a reference to 5–1–1 for added support and understanding.
+b. 3−2−3. CLASS B AIRSPACE
 
-c. 5-1-2. FOLLOW IFR PROCEDURES EVEN WHEN OPERATING VFR
+4−1−8. APPROACH CONTROL SERVICE FOR VFR ARRIVING AIRCRAFT
 
-This change adds the recommended practice of preloading intended GPS waypoints into the GPS receiver while the aircraft is on the ground.
+4−1−18. RADAR SERVICES FOR VFR AIRCRAFT
 
-d. 5-5-5. MISSED APPROACH
+4−4−14. VISUAL SEPARATION
 
-This change reverts the text to a previous version, which matches the tense and context of the Pilot/Controller Roles/Responsibilities. The information being removed is contained in the referenced Chapter 7, Section 3, and in paragraph 5-1-17.
+5−5−12. VISUAL SEPARATION
 
-e. 7-1-6. INFLIGHT AVIATION WEATHER ADVISORIES
+This change removes “terminal” from the reference in subparagraph 3−2−3e and subparagraph 4−1−8d, and from the title of paragraph 4−1−18. This change adds separation to paragraph 4−1−18. The Note was deleted in paragraph 4−1−18, subparagraph a1(d) due to outdated language. A Note was added to paragraph 4−4−14, subparagraph a2 stating ATCs responsibilities during the application of pilot-applied visual separation. Paragraph 5−5−12, subparagraph b2 was amended to describe the controller’s responsibility during pilot-applied visual separation.
 
-This change updates language, stating the new forecast valid time and changes the outlook valid time period in the example to 1 hour.
+c. 3−2−4. CLASS C AIRSPACE
 
-f. 10-1-4. THE GULF OF AMERICA GRID SYSTEM
+This change deletes TBL 3−2−1, which listed Class C airspace areas by state. Pilots and other users should now refer to the current FAA charts and FAA Order JO 7400.11 for Class C and all other airspace designated pursuant to part 71 of title 14, Code of Federal Regulations. This update also helps resolve minor inconsistencies such as the recent reclassification of Harrisburg International Airport (KMDT) to Class C airspace effective July 11, 2024, which has not appeared in the AIM table yet. By removing the table and referencing FAA Order JO 7400.11 instead, all official sources will remain consistent and up to date.
 
-This change updates language and removes some of the historical background, as the technologies involved are more common than they were at the last update.
+d. 5−3−2. POSITION REPORTING
 
-g. Editorial Changes
+This change adds the term “ATC” in front of the existing words “flight plan” to clearly indicate that the guidance in this subparagraph applies to the flight plan an operator would file with ATC.
 
-Editorial changes include adding 23 NM Lateral and 20 NM Longitudinal separation standards to TBL 4-16 in Appendix 4; replacing the term Decision Height with Decision Altitude when referring to what minima is published for a Precision Approach (PAR); removing the term Center Radar Approach Control (CERAP) and adding Combined Control Facility (CCF) to Appendix 3, Abbreviations/Acronyms; updating verbiage in an example in paragraph 5-2-9 for consistency; and replacing FIG 4-3-1 with a higher quality graphic.
+e. 5−4−6. APPROACH CLEARANCE
 
-h. Entire Publication
+This change updates the language throughout the paragraph and makes grammatical updates.
+
+f. 5−4−9. PROCEDURE TURN AND HOLD IN LIEU OF PROCEDURE TURN
+
+This change updates language throughout the paragraph and adds information concerning procedure turn and hold in lieu of procedure turn “at or below” and minimum/maximum altitudes.
+
+g. 5−4−10. TIMED APPROACHES FROM A HOLDING FIX
+
+This change updates language throughout the paragraph, removes air traffic control criteria for timed approaches that pilots are not required to know, and removes a lengthy example.
+
+h. 5−5−4. INSTRUMENT APPROACH
+
+This change reverts the text to a previous version, which matches the tense and context of the Pilot/Controller Roles/Responsibilities. This change also adds a note that pilots do not have to advise ATC of an altitude correction in the final approach segment. The information proposed to be removed is contained in the referenced AIM Chapter 7, Section 3 and in the proposed referenced AIM Chapter 5, Section 1, Paragraph 17.
+
+i. 7−2−3. ALTIMETER ERRORS
+
+This change rephrases the guidance authorizing Air Traffic Organization (ATO) Service Center Directors to issue temporary waivers to high barometric pressure procedures under 14 CFR §91.144(b) for emergency operations.
+
+j. 9−1−1. GENERAL
+
+9−1−2. OBTAINING AERONAUTICAL CHARTS
+
+9−1−5. GENERAL DESCRIPTION OF EACH CHART SERIES
+
+9−1−6. WHERE AND HOW TO GET CHARTS OF FOREIGN AREAS
+
+This change details available charts offered through Aeronautical Information Services (AIS), including FAA-authorized print providers for purchase of charts. It also details how topographical charts may be obtained from the U.S. Geological Survey (USGS) website for pilot planning purposes. Additionally, this change updates the ways of obtaining both Canadian and Mexican charts for transborder flights.
+
+k. Editorial Changes
+
+Editorial changes include: Updating any reference akin to the old terminology, “NOTAM system”, “Federal NOTAM System (FNS)”, “United States NOTAM System (USNS)” within this order to either “NOTAM Service” or “NOTAM Management Service (NMS)”. Websites have been updated accordingly. This change also removes an outdated reference to a document called “Approved NOTAM Contractions”. Correcting the usage of the terms “go around” and “go-around” and the terms “read back” and “readback” depending on their context. Adding verbiage to subparagraph 3−2−1h to make the paragraph more accurate: the restriction applies to an unmanned free balloon that meets the criteria defined in 14 CFR § 101.1.
+
+l. Entire Publication
 
 Additional editorial/format changes were made where necessary. Revision bars were not used because of the insignificant nature of these changes.
 
+## Explicit Cross-References
+
+- [[91.144|14 CFR § 91.144]]
+- [[101.1|14 CFR § 101.1]]
+- [[Part 71|14 CFR Part 71]]
+
 ## Glossary Terms
 
-- [[CCF|CCF]]
-- [[COMBINED CONTROL FACILITY (CCF)|COMBINED CONTROL FACILITY (CCF)]]
-- [[DECISION ALTITUDE (DA)|DECISION ALTITUDE (DA)]]
-- [[DECISION HEIGHT (DH)|DECISION HEIGHT (DH)]]
+- [[AERONAUTICAL INFORMATION SERVICES (AIS)|AERONAUTICAL INFORMATION SERVICES (AIS)]]
+- [[AIR TRAFFIC CONTROL|AIR TRAFFIC CONTROL]]
+- [[AIR TRAFFIC ORGANIZATION (ATO)|AIR TRAFFIC ORGANIZATION (ATO)]]
+- [[AIS|AIS]]
+- [[APPROACH CLEARANCE|APPROACH CLEARANCE]]
+- [[APPROACH CONTROL SERVICE|APPROACH CONTROL SERVICE]]
+- [[ATC|ATC]]
+- [[ATO|ATO]]
+- [[CLASS B AIRSPACE|CLASS B AIRSPACE]]
+- [[CLASS C AIRSPACE|CLASS C AIRSPACE]]
+- [[FINAL APPROACH SEGMENT|FINAL APPROACH SEGMENT]]
+- [[FLIGHT PLAN|FLIGHT PLAN]]
+- [[GLOBAL POSITIONING SYSTEM (GPS)|GLOBAL POSITIONING SYSTEM (GPS)]]
+- [[GO AROUND|GO AROUND]]
 - [[GPS|GPS]]
-- [[IAP|IAP]]
-- [[IFR|IFR]]
-- [[INSTRUMENT APPROACH PROCEDURE|INSTRUMENT APPROACH PROCEDURE]]
-- [[LONGITUDINAL SEPARATION|LONGITUDINAL SEPARATION]]
-- [[MISSED APPROACH|MISSED APPROACH]]
-- [[NAS|NAS]]
+- [[HOLDING FIX|HOLDING FIX]]
+- [[INSTRUMENT APPROACH|INSTRUMENT APPROACH]]
+- [[INTERNATIONAL AIRPORT|INTERNATIONAL AIRPORT]]
 - [[NOTAM|NOTAM]]
-- [[PAR|PAR]]
-- [[PRECISION APPROACH|PRECISION APPROACH]]
-- [[PRIOR PERMISSION REQUIRED (PPR)|PRIOR PERMISSION REQUIRED (PPR)]]
-- [[RADAR APPROACH|RADAR APPROACH]]
+- [[NOTICE TO AIRMEN (NOTAM)|NOTICE TO AIRMEN (NOTAM)]]
+- [[PROCEDURE TURN|PROCEDURE TURN]]
+- [[READ BACK|READ BACK]]
 - [[VFR|VFR]]
+- [[VFR AIRCRAFT|VFR AIRCRAFT]]
+- [[VISUAL SEPARATION|VISUAL SEPARATION]]
+- [[WAAS|WAAS]]

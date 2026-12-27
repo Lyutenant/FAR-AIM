@@ -4,9 +4,9 @@ type: "glossary"
 term: "INTERSECTION DEPARTURE"
 letter: "I"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:45437c1c58e468ac4b03faa81aa83fb3f18ef32dc1d5e05b5bd887fb6904f22f"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:d2d9964d28fc6c45dbf44235b668aa905e86558602d2863a2474a013f8af7003"
 generated: true
 title: "INTERSECTION DEPARTURE"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # INTERSECTION DEPARTURE
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-i.html#INTERSECTION_DEPARTURE)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-i.html#pcg-intersection-departure)
 
 ## Official Text
 
-INTERSECTION DEPARTURE- A departure from any runway intersection except the end of the runway.
+INTERSECTION DEPARTURE– A departure from any runway intersection except the end of the runway.
 
 ## See Also
 

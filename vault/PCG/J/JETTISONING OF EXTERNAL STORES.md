@@ -4,9 +4,9 @@ type: "glossary"
 term: "JETTISONING OF EXTERNAL STORES"
 letter: "J"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:a0350e10fb2b301e3b8cac51de1118322da5350da1a8621b1d678699d717ebc7"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:660bc50ad9e535a8d376feef33cfd015e10d9cd2288f890c91db3ff8e4ececc4"
 generated: true
 title: "JETTISONING OF EXTERNAL STORES"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # JETTISONING OF EXTERNAL STORES
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-j.html#JETTISONING_OF_EXTERNAL_STORES)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-j.html#pcg-jettisoning-of-external-stores)
 
 ## Official Text
 
-JETTISONING OF EXTERNAL STORES- Airborne release of external stores; e.g., tiptanks, ordnance.
+JETTISONING OF EXTERNAL STORES– Airborne release of external stores; e.g., tiptanks, ordnance.
 
 ## See Also
 

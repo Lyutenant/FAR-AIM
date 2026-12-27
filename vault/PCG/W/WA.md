@@ -4,9 +4,9 @@ type: "glossary"
 term: "WA"
 letter: "W"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:ce1ed249b004158bd256b9ebdb9adfff02c93bd535be4f5a809d8cab2e6a2853"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:d6837fb1648ba2f61c563192d9f2cc54273e04dff3d98f70a122d158d9e168bc"
 generated: true
 title: "WA"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # WA
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-w.html#WA)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-w.html#pcg-wa)
 
 ## Official Text
 
-WA-
+WA–
 
 ## See Also
 

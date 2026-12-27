@@ -4,9 +4,9 @@ type: "glossary"
 term: "INSTRUMENT LANDING SYSTEM (ILS)"
 letter: "I"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:35627944f842db2849fbae948666374ddb38ac366c48c6a0632d3b6edbfe8f6f"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:d6de05908649e0063b6e902cccf4881af4d9ac4a4aca717b77624694b2bbd71d"
 generated: true
 title: "INSTRUMENT LANDING SYSTEM (ILS)"
 tags:
@@ -18,21 +18,21 @@ cssclasses:
 # INSTRUMENT LANDING SYSTEM (ILS)
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-i.html#INSTRUMENT_LANDING_SYSTEM_ILS)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-i.html#pcg-instrument-landing-system-ils)
 
 ## Official Text
 
-INSTRUMENT LANDING SYSTEM (ILS)- A precision instrument approach system which normally consists of the following electronic components and visual aids:
+INSTRUMENT LANDING SYSTEM (ILS)– A precision instrument approach system which normally consists of the following electronic components and visual aids:
 
-- **a.**
+- **a.** Localizer.
 
-- **a.**
+- **b.** Glideslope.
 
-- **a.** Outer Marker.
+- **c.** Outer Marker.
 
-- **a.** Middle Marker.
+- **d.** Middle Marker.
 
-- **a.** Approach Lights.
+- **e.** Approach Lights.
 
 ## See Also
 

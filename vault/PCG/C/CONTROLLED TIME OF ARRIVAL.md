@@ -4,9 +4,9 @@ type: "glossary"
 term: "CONTROLLED TIME OF ARRIVAL"
 letter: "C"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:c3f1f1bec5c20f06a681359d70b1d14d1717814bdc71186c662cb60da92070ce"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:fde6dbf6aa02f4a857f4880c287d308ee7b7a0594f959413b6141efa69cec9d3"
 generated: true
 title: "CONTROLLED TIME OF ARRIVAL"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # CONTROLLED TIME OF ARRIVAL
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html#CONTROLLED_TIME_OF_ARRIVAL)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html#pcg-controlled-time-of-arrival)
 
 ## Official Text
 
-CONTROLLED TIME OF ARRIVAL- Arrival time assigned during a Traffic Management Program. This time may be modified due to adjustments or user options.
+CONTROLLED TIME OF ARRIVAL– Arrival time assigned during a Traffic Management Program. This time may be modified due to adjustments or user options.

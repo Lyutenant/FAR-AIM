@@ -4,9 +4,9 @@ type: "glossary"
 term: "EFC"
 letter: "E"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:a0e45e0df4efea8bc5f2b947b0ffd166e8b5e7abb3f2f125b88ef993e63a13e0"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:71890982b18b4156dea30aacaa427b8db52f2a5dbb5a22e40776b76e2c9230e8"
 generated: true
 title: "EFC"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # EFC
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-e.html#EFC)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-e.html#pcg-efc)
 
 ## Official Text
 
-EFC-
+EFC–
 
 ## See Also
 

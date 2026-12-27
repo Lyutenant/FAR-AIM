@@ -4,9 +4,9 @@ type: "glossary"
 term: "NOT STANDARD"
 letter: "N"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:396fee8774846d50fd7e6595d8505f107902219ceeccd6e6b2da49bdb8e05664"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:ad965c268a3ce48e47ae56b37a62dc9dd0bd8f16458062a5c9836b0ca7f2a5e1"
 generated: true
 title: "NOT STANDARD"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # NOT STANDARD
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-n.html#NOT_STANDARD)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-n.html#pcg-not-standard)
 
 ## Official Text
 
-NOT STANDARD- Varying from what is expected or published. For use in NOTAMs only.
+NOT STANDARD– Varying from what is expected or published. For use in NOTAMs only.

@@ -4,9 +4,9 @@ type: "glossary"
 term: "WEATHER RADAR PRECIPITATION INTENSITY"
 letter: "W"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:5484a8b817e30e94ef3dd8aeb146f8e04438095f8adb02bd0210e878dcf6b54c"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:dff6e557cbeaf9105df71240a558445904db3059ffc3bc6266d530fa34b16b18"
 generated: true
 title: "WEATHER RADAR PRECIPITATION INTENSITY"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # WEATHER RADAR PRECIPITATION INTENSITY
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-w.html#WEATHER_RADAR_PRECIPITATION_INTENSITY)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-w.html#pcg-weather-radar-precipitation-intensity)
 
 ## Official Text
 
-WEATHER RADAR PRECIPITATION INTENSITY- Existing radar systems cannot detect turbulence, however, there is a direct correlation between turbulence intensity and precipitation intensity. Controllers must issue all precipitation displayed on their user display systems. When precipitation intensity is not available, controllers will report intensity as UNKNOWN. When precipitation intensity levels are available, they will be described as follows:
+WEATHER RADAR PRECIPITATION INTENSITY– Existing radar systems cannot detect turbulence, however, there is a direct correlation between turbulence intensity and precipitation intensity. Controllers must issue all precipitation displayed on their user display systems. When precipitation intensity is not available, controllers will report intensity as UNKNOWN. When precipitation intensity levels are available, they will be described as follows:
 
 - **a.** LIGHT (\< 26 dBZ)
 

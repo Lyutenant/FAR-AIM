@@ -4,9 +4,9 @@ type: "glossary"
 term: "TOI"
 letter: "T"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:3805fe62af23c724efc275222912c48dee1796c49eaece4b7c46beb1e76e31c8"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:9071a44edc150002f94340cf1da689f778d61909bb4baae3d388b2fddd3b4587"
 generated: true
 title: "TOI"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # TOI
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#TOI)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#pcg-toi)
 
 ## Official Text
 
-TOI-
+TOI–
 
 ## See Also
 

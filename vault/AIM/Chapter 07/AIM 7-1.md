@@ -5,9 +5,9 @@ citation: "AIM Chapter 7, Section 1"
 chapter: 7
 section: 1
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:eec9664a74ed0a845a0d1dfc540334e8926d317cda0eb9234a4e40c3f2d4ebd5"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:db0178214ff379cf7059badec61f8f1877bedeb22b9230b69f185175ddbf3354"
 generated: true
 title: "Meteorology"
 aliases:
@@ -21,7 +21,7 @@ cssclasses:
 # AIM Chapter 7, Section 1 — Meteorology
 
 > [!info] Source
-> FAA Aeronautical Information Manual, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html)
+> FAA Aeronautical Information Manual, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html)
 
 ## Paragraphs
 

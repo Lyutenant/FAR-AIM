@@ -4,9 +4,9 @@ type: "glossary"
 term: "INFORMATION REQUEST (INREQ)"
 letter: "I"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:f14ffd3f373b0fb78743303f57d7506e2027907a67a0991d3fe5da4515db47cd"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:bc70f7718ff2852ff061ef23161480396c92ff567ffe815abf36fd61129ad259"
 generated: true
 title: "INFORMATION REQUEST (INREQ)"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # INFORMATION REQUEST (INREQ)
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-i.html#INFORMATION_REQUEST_INREQ)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-i.html#pcg-information-request-inreq)
 
 ## Official Text
 
-INFORMATION REQUEST (INREQ)- A request originated by an FSS for information concerning an overdue VFR aircraft.
+INFORMATION REQUEST (INREQ)– A request originated by an FSS for information concerning an overdue VFR aircraft.

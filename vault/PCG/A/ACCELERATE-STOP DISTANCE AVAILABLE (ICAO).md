@@ -1,27 +1,27 @@
 ---
 id: "pcg-accelerate-stop-distance-available-icao"
 type: "glossary"
-term: "ACCELERATE‐STOP DISTANCE AVAILABLE [ICAO]"
+term: "ACCELERATE-STOP DISTANCE AVAILABLE [ICAO]"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:037411438ae8319639c22effef1675fd8390926f589b91a4848a40ce65d5896b"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:1587b8516106ec5905941233a56be55ec003394634dc5c0f3dd6617571eba00a"
 generated: true
-title: "ACCELERATE‐STOP DISTANCE AVAILABLE [ICAO]"
+title: "ACCELERATE-STOP DISTANCE AVAILABLE [ICAO]"
 aliases:
-  - "ACCELERATE‐STOP DISTANCE AVAILABLE [ICAO]"
+  - "ACCELERATE-STOP DISTANCE AVAILABLE [ICAO]"
 tags:
   - "pcg"
 cssclasses:
   - "far-aim-text"
 ---
 
-# ACCELERATE‐STOP DISTANCE AVAILABLE \[ICAO]
+# ACCELERATE-STOP DISTANCE AVAILABLE \[ICAO]
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-accelerate-stop-distance-available-icao)
 
 ## Official Text
 
-ACCELERATE‐STOP DISTANCE AVAILABLE \[ICAO]- The length of the take‐off run available plus the length of the stopway if provided.
+ACCELERATE-STOP DISTANCE AVAILABLE \[ICAO]– The length of the take-off run available plus the length of the stopway if provided.

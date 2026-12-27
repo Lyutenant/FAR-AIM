@@ -4,9 +4,9 @@ type: "glossary"
 term: "NOTAM"
 letter: "N"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:5a676c08c683bb0f7d59ecbbe6812e6e79e7ed15244573a1cc98efde5511e7cd"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:9fd8f7e5d1676476daf8ef3c27b430c7a1b4f005ffb752f8e895ae8710836a7d"
 generated: true
 title: "NOTAM"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # NOTAM
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-n.html#NOTAM)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-n.html#pcg-notam)
 
 ## Official Text
 
-NOTAM-
+NOTAM–
 
 ## See Also
 

@@ -4,9 +4,9 @@ type: "glossary"
 term: "TFDM"
 letter: "T"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:e22abd1f90aca58649f06b10d97ff055f88cd869c605a90f71f6f29bb37b607f"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:b60232e13135c6dab407bcffc7f83fd38e338207cce74940997d2403dd3d72d1"
 generated: true
 title: "TFDM"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # TFDM
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#TFDM)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#pcg-tfdm)
 
 ## Official Text
 
-TFDM-
+TFDM–
 
 ## See Also
 

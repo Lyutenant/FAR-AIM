@@ -4,9 +4,9 @@ type: "glossary"
 term: "LOW ALTITUDE AUTHORIZATION AND NOTIFICATION CAPABILITY (LAANC)"
 letter: "L"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:74984d2af9a28b6932476a9912c4d39087b1e04e5385287905bb72ef93b8a583"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:b0df0bbb3ec037217cb7769b974e34d537c2eefc1055d9922bd413b93983fbce"
 generated: true
 title: "LOW ALTITUDE AUTHORIZATION AND NOTIFICATION CAPABILITY (LAANC)"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # LOW ALTITUDE AUTHORIZATION AND NOTIFICATION CAPABILITY (LAANC)
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-l.html#LOW_ALTITUDE_AUTHORIZATION_AND_NOTIFICATION_CAPABILITY_LAANC)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-l.html#pcg-low-altitude-authorization-and-notification-capability-laanc)
 
 ## Official Text
 
-LOW ALTITUDE AUTHORIZATION AND NOTIFICATION CAPABILITY (LAANC)- FAA and industry collaboration which automates the process of obtaining a required authorization for operations in controlled airspace.
+LOW ALTITUDE AUTHORIZATION AND NOTIFICATION CAPABILITY (LAANC)– FAA and industry collaboration which automates the process of obtaining a required authorization for operations in controlled airspace.

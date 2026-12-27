@@ -1,25 +1,27 @@
 ---
 id: "pcg-trajectory-based-operations-tbo"
 type: "glossary"
-term: "TRAJECTORY-BASED OPERATIONS (TBO)"
+term: "TRAJECTORY–BASED OPERATIONS (TBO)"
 letter: "T"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:7d6cd38eb158af2acdb5bd81b840d1db0ebddcb7c98e8308a07b85f17db72628"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:aacd33bf7634b7be739d9cf86f87e04fa4955526a7cfb6682933ae1e3537ba6e"
 generated: true
-title: "TRAJECTORY-BASED OPERATIONS (TBO)"
+title: "TRAJECTORY–BASED OPERATIONS (TBO)"
+aliases:
+  - "TRAJECTORY–BASED OPERATIONS (TBO)"
 tags:
   - "pcg"
 cssclasses:
   - "far-aim-text"
 ---
 
-# TRAJECTORY-BASED OPERATIONS (TBO)
+# TRAJECTORY–BASED OPERATIONS (TBO)
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#TRAJECTORY-BASED_OPERATIONS_TBO)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#pcg-trajectory-based-operations-tbo)
 
 ## Official Text
 
-TRAJECTORY-BASED OPERATIONS (TBO)- An Air Traffic Management method for strategically planning and managing flights throughout the operation by using Time-Based Management (TBM), information exchange between air and ground systems, and the aircraft's ability to fly trajectories in time and space. Aircraft trajectory is defined in four dimensions – latitude, longitude, altitude, and time.
+TRAJECTORY–BASED OPERATIONS (TBO)– An Air Traffic Management method for strategically planning and managing flights throughout the operation by using Time–Based Management (TBM), information exchange between air and ground systems, and the aircraft's ability to fly trajectories in time and space. Aircraft trajectory is defined in four dimensions – latitude, longitude, altitude, and time.

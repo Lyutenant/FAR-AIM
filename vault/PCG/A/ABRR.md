@@ -4,9 +4,9 @@ type: "glossary"
 term: "ABRR"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:5b3343d7b750af5008c1482d0d895706e5a63c66e6c16e9b222bff3d4c44c761"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:2f504e52d4c2016f9e119e3048c8c4e4d19d1f908563b13c6eb61ec14b8057fb"
 generated: true
 title: "ABRR"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # ABRR
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#ABRR)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-abrr)
 
 ## Official Text
 
-ABRR-
+ABRR–
 
 ## See Also
 

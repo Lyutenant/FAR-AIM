@@ -5,9 +5,9 @@ citation: "AIM Chapter 4, Section 7"
 chapter: 4
 section: 7
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:15f812eedcb0c87c165cb272e834034011d4c6dfea728d42c3182205dbae4bb3"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:558756ac4be3b4d71df4a5c0281d4ac6c2524d94507fefe16841866cbf4ff8ee"
 generated: true
 title: "Operational Policy/Procedures for the Gulf of America 50 NM Lateral Separation Initiative"
 aliases:
@@ -21,7 +21,7 @@ cssclasses:
 # AIM Chapter 4, Section 7 — Operational Policy/Procedures for the Gulf of America 50 NM Lateral Separation Initiative
 
 > [!info] Source
-> FAA Aeronautical Information Manual, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_7.html)
+> FAA Aeronautical Information Manual, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_7.html)
 
 ## Paragraphs
 

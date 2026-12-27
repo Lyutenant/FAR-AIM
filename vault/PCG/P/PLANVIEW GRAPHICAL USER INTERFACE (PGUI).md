@@ -4,9 +4,9 @@ type: "glossary"
 term: "PLANVIEW GRAPHICAL USER INTERFACE (PGUI)"
 letter: "P"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:1de77c27e361bca7f875dca4d9bf0aa52f61473e0919808f7c107da14d036b93"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:d9a6f79defa88e4e6f7f02cac7294db4cf2c222e60f5a54bb74c2079dd83271d"
 generated: true
 title: "PLANVIEW GRAPHICAL USER INTERFACE (PGUI)"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # PLANVIEW GRAPHICAL USER INTERFACE (PGUI)
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-p.html#PLANVIEW_GRAPHICAL_USER_INTERFACE_PGUI)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-p.html#pcg-planview-graphical-user-interface-pgui)
 
 ## Official Text
 
-PLANVIEW GRAPHICAL USER INTERFACE (PGUI)- A TBFM display that provides a spatial display of individual aircraft track information.
+PLANVIEW GRAPHICAL USER INTERFACE (PGUI)– A TBFM display that provides a spatial display of individual aircraft track information.

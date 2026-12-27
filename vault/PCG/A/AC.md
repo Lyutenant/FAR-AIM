@@ -4,9 +4,9 @@ type: "glossary"
 term: "AC"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:95ac9879787da3efb9569b9e5bb639a7c99d28cb156d62670d0c27e154366066"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:d8c64b2ab2912e9cf3f4cdde8e1c7a6bd45d3913c341e8bf21ef39adfe08f74b"
 generated: true
 title: "AC"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # AC
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#AC)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-ac)
 
 ## Official Text
 
-AC-
+AC–
 
 ## See Also
 

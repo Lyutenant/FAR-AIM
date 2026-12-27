@@ -4,9 +4,9 @@ type: "glossary"
 term: "IDAC"
 letter: "I"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:d66809b7ebb5d74f578605d57afe15c92de8b56ba8acc6744b9f58cde70a14e6"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:20a62689bbb9e8299f6abb7748cfaeeb0b39658b1b3b500fa6e7c41a689eac20"
 generated: true
 title: "IDAC"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # IDAC
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-i.html#IDAC)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-i.html#pcg-idac)
 
 ## Official Text
 
-IDAC-
+IDAC–
 
 ## See Also
 

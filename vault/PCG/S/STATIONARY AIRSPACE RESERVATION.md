@@ -4,9 +4,9 @@ type: "glossary"
 term: "STATIONARY AIRSPACE RESERVATION"
 letter: "S"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:089e38c92240abaad103539f85d5b5cb1c55b0e0f782c7e160888b3831186c4f"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:5e265d3dd7f8a433d351bb4f71da65a4f99732456619c8ed448148b52da19e46"
 generated: true
 title: "STATIONARY AIRSPACE RESERVATION"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # STATIONARY AIRSPACE RESERVATION
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-s.html#STATIONARY_AIRSPACE_RESERVATION)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-s.html#pcg-stationary-airspace-reservation)
 
 ## Official Text
 
-STATIONARY AIRSPACE RESERVATION- The term used in oceanic ATC for airspace that encompasses activities in a fixed volume of airspace to be occupied for a specified time period. Stationary Airspace Reservations may include activities such as special tests of weapons systems or equipment; certain U.S. Navy carrier, fleet, and anti-submarine operations; rocket, missile, and drone operations; and certain aerial refueling or similar operations.
+STATIONARY AIRSPACE RESERVATION– The term used in oceanic ATC for airspace that encompasses activities in a fixed volume of airspace to be occupied for a specified time period. Stationary Airspace Reservations may include activities such as special tests of weapons systems or equipment; certain U.S. Navy carrier, fleet, and anti–submarine operations; rocket, missile, and drone operations; and certain aerial refueling or similar operations.
 
 ## See Also
 

@@ -4,9 +4,9 @@ type: "glossary"
 term: "ALPHANUMERIC DISPLAY"
 letter: "A"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:51a700d2baa0096c5abd4f38461d3250589998ef375ef35e7fd09219ff1f6c3a"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:5c8ad3cfa0fc913afe294dff638896de4ca5d3c49e4e39a57e14331fdaefcfc5"
 generated: true
 title: "ALPHANUMERIC DISPLAY"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # ALPHANUMERIC DISPLAY
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#ALPHANUMERIC_DISPLAY)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-a.html#pcg-alphanumeric-display)
 
 ## Official Text
 
-ALPHANUMERIC DISPLAY- Letters and numerals used to show identification, altitude, beacon code, and other information concerning a target on a radar display.
+ALPHANUMERIC DISPLAY– Letters and numerals used to show identification, altitude, beacon code, and other information concerning a target on a radar display.

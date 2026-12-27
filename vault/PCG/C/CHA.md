@@ -4,9 +4,9 @@ type: "glossary"
 term: "CHA"
 letter: "C"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:5e63bd547642c3694f64877b0c3eb6648a9d75d601dc6f4b85d768addf1d288c"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:788478ac824fe2aaf719775058ecd65b6189b046dc0331e85c3d34b72ab97434"
 generated: true
 title: "CHA"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # CHA
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html#pcg-cha)
 
 ## Official Text
 
-CHA
+CHA–
 
 ## See Also
 

@@ -4,9 +4,9 @@ type: "glossary"
 term: "DEBRIS RESPONSE AREA (DRA)"
 letter: "D"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:7ec6910894919d465c00707dcd5ebe6b19f573a961875b404723cc753ea48a66"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:95b86b73c003dba69d18f9deb180ae3cc2ff010fb1d7b61e069bdb6bff464daf"
 generated: true
 title: "DEBRIS RESPONSE AREA (DRA)"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # DEBRIS RESPONSE AREA (DRA)
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-d.html#DEBRIS_RESPONSE_AREA_DRA)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-d.html#pcg-debris-response-area-dra)
 
 ## Official Text
 
-DEBRIS RESPONSE AREA (DRA)- Used by ATC. Areas of airspace that may be activated in response to unplanned falling debris in the NAS.
+DEBRIS RESPONSE AREA (DRA)– Used by ATC. Areas of airspace that may be activated in response to unplanned falling debris in the NAS.

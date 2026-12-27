@@ -4,9 +4,9 @@ type: "glossary"
 term: "CROSSWIND COMPONENT"
 letter: "C"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:396f1a3080a52d445a65c82e56b62714a9d8c5baed014368edf219c748e90889"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:796095feb8a08026cef5ecf8a0fe5899673a452ad1fd7459b6dc329774b8f1f0"
 generated: true
 title: "CROSSWIND COMPONENT"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # CROSSWIND COMPONENT
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html#CROSSWIND_COMPONENT)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-c.html#pcg-crosswind-component)
 
 ## Official Text
 
-CROSSWIND COMPONENT- The wind component measured in knots at 90 degrees to the longitudinal axis of the runway.
+CROSSWIND COMPONENT– The wind component measured in knots at 90 degrees to the longitudinal axis of the runway.

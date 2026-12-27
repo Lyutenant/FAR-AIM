@@ -4,9 +4,9 @@ type: "glossary"
 term: "TORA"
 letter: "T"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:17bd7c393a2039026b6f4dffed0552344727e4cead9f81e9e842a8c6bfe71510"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:8b8a0b292e4d7f45743d12d3ca0f42ed73753f9f694cb92170d6baba1f2e935f"
 generated: true
 title: "TORA"
 tags:
@@ -18,11 +18,11 @@ cssclasses:
 # TORA
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#TORA)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-t.html#pcg-tora)
 
 ## Official Text
 
-TORA-
+TORA– –
 
 ## See Also
 

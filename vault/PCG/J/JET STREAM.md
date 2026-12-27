@@ -4,9 +4,9 @@ type: "glossary"
 term: "JET STREAM"
 letter: "J"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:822d436c82e75c69c47b2328453d020c9309dad1c8ebcca2c1b9d7c00e687e44"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:1f76710516b99e3a7704663531e1b161a1d5f848ee1adc21f13f4dfdfd66b47d"
 generated: true
 title: "JET STREAM"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # JET STREAM
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-j.html#JET_STREAM)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-j.html#pcg-jet-stream)
 
 ## Official Text
 
-JET STREAM- A migrating stream of high‐speed winds present at high altitudes.
+JET STREAM– A migrating stream of high-speed winds present at high altitudes.

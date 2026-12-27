@@ -4,9 +4,9 @@ type: "glossary"
 term: "PREARRANGED COORDINATION"
 letter: "P"
 source: "faa"
-effective_date: "2026-07-09"
-change: 3
-canonical_hash: "sha256:de8bf06c34e04e0e91609b6b3a178f29fe46ce95302633a874df83c5802a4773"
+effective_date: "2026-12-24"
+change: 0
+canonical_hash: "sha256:f0f3d63d3305d0928ac6e6ced2114d25c57b816bc83e81ab323874ec817f683c"
 generated: true
 title: "PREARRANGED COORDINATION"
 tags:
@@ -18,8 +18,8 @@ cssclasses:
 # PREARRANGED COORDINATION
 
 > [!info] Source
-> FAA Pilot/Controller Glossary, Basic with Change 1, 2 and 3 (effective 2026-07-09) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-p.html#PREARRANGED_COORDINATION)
+> FAA Pilot/Controller Glossary, Basic (effective 2026-12-24) — [view on FAA](https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-p.html#pcg-prearranged-coordination)
 
 ## Official Text
 
-PREARRANGED COORDINATION- A standardized procedure which permits an air traffic controller to enter the airspace assigned to another air traffic controller without verbal coordination. The procedures are defined in a facility directive which ensures approved separation between aircraft.
+PREARRANGED COORDINATION– A standardized procedure which permits an air traffic controller to enter the airspace assigned to another air traffic controller without verbal coordination. The procedures are defined in a facility directive which ensures approved separation between aircraft.
