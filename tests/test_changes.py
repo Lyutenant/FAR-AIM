@@ -291,6 +291,25 @@ def test_change_note_grammar_defects():
     assert note.categories == ("Entire Publication",)
 
 
+def test_change_note_reads_minus_sign_paragraph_numbers():
+    """The 2026-12-24 edition writes ``a. 1−1−18. WIDE AREA …`` with U+2212."""
+    note = changes.read_aim_change_note(
+        {
+            "section": 0,
+            "content": [
+                {"type": "text", "text": "Effective: December 24, 2026"},
+                {"type": "text", "text": "a. 1\u22121\u221218. WIDE AREA AUGMENTATION SYSTEM"},
+                {"type": "text", "text": "5\u22121\u22123. NOTICE TO AIRMEN (NOTAM) SERVICE"},
+                {"type": "text", "text": "This updates TBL 5\u22121\u22121 in 5\u22121\u22123."},
+            ],
+        }
+    )
+    assert isinstance(note, ChangeNote)
+    assert note.announced == ("1-1-18",)
+    assert ("paragraph", "5-1-3") in note.mentioned
+    assert note.categories == ()
+
+
 def _aim_rec(paragraph: str, chapter: int = 4, section: int = 1) -> NoteRecord:
     return _rec(paragraph, "aim", chapter=chapter, section=section, paragraph=paragraph)
 
